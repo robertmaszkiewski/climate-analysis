@@ -3,6 +3,8 @@
 **Stan: pierwsze przejście obliczeń, 21 grudnia 2026. Wyniki robocze, przed recenzją.**
 Każda liczba poniżej pochodzi z plików `data/processed/findings_*.json`, które generują skrypty z folderu `scripts/`.
 
+**Strona z wykresami:** [rmportfolio.co.uk/case-studies/climate-forests-carbon.html](https://rmportfolio.co.uk/case-studies/climate-forests-carbon.html). 35 wykresów, w tym zestawienie wszystkich serii na wspólnej osi lat z zapisem temperatury; w każdej sekcji źródła danych, uzasadnienie metody i wynik, który obaliłby tezę. Serie i liczby na stronie generuje `scripts/08_export_site_data.py` (patrz „Jak odtworzyć").
+
 ## Pytanie badawcze
 
 > Skoro Ziemia ma lasy i oceany, które pochłaniają CO₂, to dokąd trafia węgiel, który emitujemy, i co o tym mówią pomiary? Jak wycinka i zalesianie wpływają na CO₂ i na temperaturę, lokalnie i globalnie? Czy widać to w lodzie i poziomie mórz? Kto dąży do net zero i co to do tej pory dało?
@@ -48,6 +50,7 @@ Każda liczba poniżej pochodzi z plików `data/processed/findings_*.json`, któ
 Źródła: NOAA GML (pomiar CO₂), Scripps O₂ Program (pomiar O₂), emisje wg Our World in Data / Global Carbon Budget 2026 (raport; emisje ze zmian użytkowania ziemi to model). Skrypt `01_carbon_budget.py`.
 
 - CO₂: 336,86 ppm (1979) → 425,63 ppm (2025). Ani jednego roku spadku od 1959.
+- Przed 1959 nie ma pomiarów w powietrzu, więc dla 1850 źródłem jest powietrze uwięzione w lodzie (rdzenie Law Dome, Antarktyda; pomiar): średnio 287 ppm w 6 próbkach datowanych na lata 1845–1855. Wobec średniej z Mauna Loa z lat 2021–2025 to +135 ppm. Według opisu w pliku źródłowym powietrze w jednej próbce z rdzeni DE08 pochodzi z okresu 10–12 lat, a niepewność datowania jest mniejsza niż ±3 lata (DE08) i ±5 lat (DSS), więc to wartość dla okolic 1850, nie dla konkretnego roku.
 - Średnia 2015–2024, w gigatonach węgla na rok (GtC): paliwa kopalne 10,02, zmiany użytkowania ziemi 1,39 (model), razem 11,41. Przyrost w atmosferze 5,57 (pomiar).
 - „Pochłonięte przez lądy i oceany" 5,85 GtC/rok to **różnica** między emisjami a przyrostem w powietrzu, nie osobny pomiar. Błąd w szacunku emisji przenosi się na tę liczbę.
 - Ta różnica **rośnie**: 3,16 GtC/rok w latach 60. → 5,85 w latach 2015–2024. Przyroda nie „przestała działać". Emisje rosną szybciej.
@@ -139,7 +142,7 @@ Czy Arktyka „przestała topnieć"? Zależy od roku startowego, dlatego pokazuj
 | Trend | −0,63 | −0,45 | −0,26 | −0,03 | −0,01 | +0,04 |
 | Błąd | ±0,14 | ±0,16 | ±0,16 | ±0,17 | ±0,21 | ±0,27 |
 
-Od 2000–2004 trend jest wyraźnie ujemny. Od 2005 w górę nie da się go odróżnić od zera, ale przy takim błędzie nie da się też odróżnić „zatrzymania" od wolniejszego spadku. Dla lutowego minimum Antarktyki trend jest ujemny dla każdego startu 2000–2012.
+Od 2000–2004 trend jest wyraźnie ujemny. Od 2005 w górę nie da się go odróżnić od zera, ale przy takim błędzie nie da się też odróżnić „zatrzymania" od wolniejszego spadku. Dla lutowego minimum Antarktyki trend do 2026 jest ujemny dla każdego roku startowego 1979–2014 i tym silniejszy, im późniejszy start. Skrypt liczy trendy dla wszystkich lat startowych 1979–2014; strona pokazuje je na wykresie razem z pasmem ±2 błędy standardowe.
 
 ### 6. Poziom mórz i lądolody
 
@@ -149,6 +152,7 @@ Od 2000–2004 trend jest wyraźnie ujemny. Od 2005 w górę nie da się go odr�
 - Te same 53 stacje: 1,25 mm/rok (1900–1959) → 1,97 mm/rok (od 1960). Przyspieszyło 86,8% z nich.
 - Od 1993 (536 stacji): mediana +3,42 mm/rok.
 - Satelity: +3,23 mm/rok w latach 1993–2025, łącznie +104 mm. Pierwsza połowa okresu 2,64, druga 3,98 mm/rok.
+- **Próba, która się nie udała:** jedna krzywa „poziom mórz świata" z samych mareografów, policzona najprostszym przepisem (mediana zmian rok do roku). Dla lat 1993–2024, gdzie można ją porównać z satelitami (3,23 mm/rok), dała 0,60 mm/rok (68 stacji ze 100 latami danych), 1,14 (95 stacji), 1,22 (135 stacji) i 3,11 (218 stacji z 60 latami od 1950). Wynik zależy od doboru stacji, bo 82–90% stacji o długim zapisie stoi na północ od 30°N, a tylko 3–6% na półkuli południowej. Dlatego strona nie pokazuje globalnej krzywej sprzed 1993, tylko surowe zapisy sześciu portów (Brest od 1807) i rozkład trendów wszystkich stacji. Rekonstrukcje innych autorów istnieją, ale są opracowaniami, nie pomiarem.
 
 Lądolody 2002–2026 (ubytek masy, Gt/rok):
 
@@ -268,11 +272,11 @@ Powierzchnia lasów, ranking krajów, pozyskanie drewna, utrata koron i udział 
 4. Lądolody: przerwa między misjami i krótki okres; warto dodać niezależne źródło (altimetria lodu).
 5. Związek CO₂ z temperaturą: nietestowany.
 6. Błędy trendów nie uwzględniają autokorelacji, więc są zaniżone.
-7. Licencje: warunki FAO i Global Forest Watch dla udostępniania danych nie zostały potwierdzone. Surowe pliki nie są w repozytorium; tabele krajowe w `data/processed/` to wyliczenia pochodne i mogą wymagać korekty lub usunięcia po sprawdzeniu warunków. Dane Net Zero Tracker są na licencji niekomercyjnej (CC BY-NC 4.0).
+7. Licencje, stan na 21 grudnia 2026. Potwierdzone na stronie wydawcy: bazy statystyczne FAO (FAOSTAT i FRA) są na licencji CC BY 4.0 z dodatkowymi warunkami FAO dla baz danych (https://www.fao.org/contact-us/terms/db-terms-of-use/en/); NSIDC wymaga cytowania zbioru i podaje, że większość jego danych jest w domenie publicznej; PSMSL prosi o cytowanie i nie podaje licencji. **Niepotwierdzone:** Global Forest Watch / UMD i GFZ GravIS (strony z warunkami nie dały się odczytać), dlatego na stronie są z nich tylko sumy i lista dziesięciu krajów, a tabele krajowe GFW w `data/processed/` mogą wymagać usunięcia. Wpisy licencji w `manifest.json` pokazują stan z dnia pobrania. Surowe pliki nie są w repozytorium. Dane Net Zero Tracker są na licencji niekomercyjnej (CC BY-NC 4.0). Do zrobienia: pełne cytowania w brzmieniu, o które prosi każdy wydawca.
 
 ## Źródła danych
 
-NOAA GML (CO₂), Scripps O₂ Program (CC BY 4.0), FAO Global Forest Resources Assessment 2025, FAOSTAT, Global Forest Watch / UMD GLAD, Our World in Data i Global Carbon Budget 2026 (emisje), Copernicus ERA5 za Our World in Data (temperatura krajów), Met Office HadCRUT5, NOAA CPC (El Niño), NSIDC Sea Ice Index v4, PSMSL, NOAA Laboratory for Satellite Altimetry, GFZ GravIS (doi:10.5880/COST-G.GRAVIS_02_L3_ICE), Net Zero Tracker za Our World in Data (CC BY-NC 4.0), Duveiller i in. 2018 (doi:10.1038/sdata.2018.14, CC0), Natural Earth. Dokładne adresy, daty pobrania i licencje: `data/raw/manifest.json`.
+NOAA GML (CO₂), rdzenie lodowe Law Dome (Etheridge i in., wydanie 2010, NOAA World Data Center for Paleoclimatology), Scripps O₂ Program (CC BY 4.0), FAO Global Forest Resources Assessment 2025, FAOSTAT, Global Forest Watch / UMD GLAD, Our World in Data i Global Carbon Budget 2026 (emisje), Copernicus ERA5 za Our World in Data (temperatura krajów), Met Office HadCRUT5, NOAA CPC (El Niño), NSIDC Sea Ice Index v4, PSMSL, NOAA Laboratory for Satellite Altimetry, GFZ GravIS (doi:10.5880/COST-G.GRAVIS_02_L3_ICE), Net Zero Tracker za Our World in Data (CC BY-NC 4.0), Duveiller i in. 2018 (doi:10.1038/sdata.2018.14, CC0), Natural Earth. Dokładne adresy, daty pobrania i licencje: `data/raw/manifest.json`.
 
 ## Jak odtworzyć
 
@@ -288,6 +292,11 @@ python -I -X utf8 scripts/04_ice_sealevel.py
 python -I -X utf8 scripts/05_correlations.py
 python -I -X utf8 scripts/06_net_zero_outcomes.py
 python -I -X utf8 scripts/07_local_temperature.py
+python -I -X utf8 scripts/08_export_site_data.py [folder assets/js strony]
 ```
 
 Skrypty 05 i 06 czytają wyniki skryptów 01–04, więc kolejność ma znaczenie. Pobranie surowych danych to około 190 MB.
+
+Skrypt 08 niczego nie liczy od nowa: zbiera serie i liczby z plików wynikowych do `data/processed/site_research_data.json`, a z podanym folderem zapisuje też `research-data.js` dla strony. Wykresy i liczby pomiarowe w tekście strony (znaczniki `data-n`) czytają ten jeden plik, więc nie mogą się rozjechać. Lata, progi i stałe przeliczeniowe są w tekście strony wpisane ręcznie. Skrypt zatrzymuje się z błędem, gdy coś się nie zgadza (liczba krajów na wykresie rozrzutu inna niż w korelacji, brakująca liczba, inny układ pliku z rdzeni lodowych). Ręcznie przepisane są też trzy liczby na karcie projektu na stronie głównej (49%, −4,7%, +9,9%).
+
+Dwie różnice między stroną a tym plikiem, obie celowe: temperatura globalna na stronie jest liczona względem średniej 1850–1900 tej samej serii HadCRUT5, a CO₂ na osi czasu to Mauna Loa (427 ppm w 2025), nie średnia globalna NOAA (425,63 ppm).

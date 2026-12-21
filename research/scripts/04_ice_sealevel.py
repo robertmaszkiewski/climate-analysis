@@ -71,7 +71,7 @@ for key, label in (("N_09", "Arctic September (yearly minimum)"), ("N_03", "Arct
                                      pct_per_decade_vs_1981_2010=round(100 * slope * 10 / base, 2), n=n)
     # a trend "since year X" depends on X; show every start year so none can be cherry-picked
     out["start_year_sensitivity"] = {}
-    for a in range(2000, 2013):
+    for a in range(1979, 2015):
         slope, se, n = ols(s.loc[a:].index, s.loc[a:].values)
         out["start_year_sensitivity"][a] = dict(mkm2_per_decade=round(slope * 10, 3), se=round(se * 10, 3), n=n)
     ice_stats[key] = out
@@ -128,7 +128,7 @@ tbl = stations.set_index("id").join(pd.DataFrame({"trend_1950_on": long, "trend_
 tbl["first_year"] = [int(series[i].index.min()) for i in tbl.index]
 tbl["n_years"] = [len(series[i]) for i in tbl.index]
 tbl.round(3).to_csv(OUT / "tide_gauge_trends_mm_yr.csv")
-named = {}
+named, named_series = {}, {}
 for name in ("BREST", "SWINOUJSCIE", "STOCKHOLM", "NEW YORK (THE BATTERY)", "SAN FRANCISCO", "FREMANTLE", "SYDNEY, FORT DENISON 2", "CUXHAVEN 2"):
     hit = tbl[tbl.name == name]
     if len(hit):
@@ -137,6 +137,24 @@ for name in ("BREST", "SWINOUJSCIE", "STOCKHOLM", "NEW YORK (THE BATTERY)", "SAN
         slope, se, n = ols(s.index, s.values)
         named[name] = dict(lat=round(float(r.lat), 1), years=[int(s.index.min()), int(s.index.max())], n=n,
                            whole_record_mm_yr=round(float(slope), 2), since_1993_mm_yr=None if pd.isna(r.trend_1993_on) else round(float(r.trend_1993_on), 2))
+        named_series[name] = s
+pd.DataFrame(named_series).sort_index().to_csv(OUT / "tide_gauges_named_annual_mm.csv")
+
+# Can the gauges alone give one world curve? Test the simplest recipe: the median
+# year-to-year change across long-record gauges, added up. If the answer depends on
+# which gauges are let in, the recipe is not a measurement of global sea level.
+M = pd.DataFrame(series)
+composite_test = {}
+for y0, min_years in ((1900, 100), (1900, 90), (1900, 80), (1950, 60)):
+    S = M.loc[y0:last_gauge_year]
+    S = S.loc[:, S.notna().sum() >= min_years]
+    index = S.diff().median(axis=1).fillna(0).cumsum()
+    lat = stations.set_index("id").lat.reindex(S.columns)
+    composite_test[f"from_{y0}_min_{min_years}_years"] = dict(
+        gauges=int(S.shape[1]), share_north_of_30N_pct=round(100 * float((lat > 30).mean()), 0),
+        share_south_of_equator_pct=round(100 * float((lat < 0).mean()), 0),
+        trend_1993_2024_mm_yr=round(ols(index.loc[1993:2024].index, index.loc[1993:2024].values)[0], 2))
+gauges["simple_composite_test"] = composite_test
 
 # ================================================================ altimetry
 alt = pd.read_csv(RAW / "sealevel" / "slr_sla_gbl_free_all_66.csv", comment="#")
@@ -159,7 +177,7 @@ alt_annual[alt_annual["count"] >= 30]["mean"].round(2).rename("gmsl_mm").to_csv(
 # model of post-glacial land rebound removed (ICE-6G_D), so this is a satellite
 # measurement plus one modelled correction - noted in the findings.
 GT_PER_MM_SEA_LEVEL = 361.8          # 1 mm over the 361.8 million km2 of ocean
-sheets, sheet_series = {}, {}
+sheets, sheet_series, sheet_monthly = {}, {}, {}
 for key, fname in (("antarctica", "GRAVIS-3_COSTG_0200_AIS_BAVE_AWI_0001.asc"),
                    ("greenland", "GRAVIS-3_COSTG_0200_GIS_BAVE_AWI_0001.asc")):
     g = pd.read_csv(RAW / "icesheets" / fname, comment="#", sep=r"\s+", header=None)
@@ -187,7 +205,9 @@ for key, fname in (("antarctica", "GRAVIS-3_COSTG_0200_AIS_BAVE_AWI_0001.asc"),
                        sea_level_mm_per_year=round(-slope / GT_PER_MM_SEA_LEVEL, 3),
                        total_change_gt=round(float(slope * (t.max() - t.min())), 0))
     sheet_series[key] = g.assign(y=np.floor(t).astype(int)).groupby("y")[1].agg(["mean", "count"])
+    sheet_monthly[key] = pd.Series(mass.values, index=t.round(3).values)
 pd.DataFrame({k: v[v["count"] >= 6]["mean"] for k, v in sheet_series.items()}).round(1).to_csv(OUT / "icesheet_mass_annual_gt.csv")
+pd.DataFrame(sheet_monthly).rename_axis("decimal_year").round(1).to_csv(OUT / "icesheet_mass_monthly_gt.csv")
 
 findings = dict(sea_ice=ice_stats, sea_ice_sensor_switch_year=sensor_switch, tide_gauges=gauges,
                 named_gauges=named, altimetry=altimetry, ice_sheets=sheets,

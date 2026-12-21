@@ -123,6 +123,17 @@ for grp, names in nz.groupby("group").country.apply(list).items():
         emissions_falling=int(len(falling)), emissions_still_rising=int((t.status == "still rising (peak in last 3 yrs)").sum()),
         median_peak_year_of_falling=float(falling.peak_year.median()) if len(falling) else None)
 targets = pd.DataFrame(target_rows).T
+# the same groups year by year, so the page can draw them (MtCO2; long-term targets only)
+GROUPS = {"In law, long-term (2040+)": "in_law", "In policy document, long-term (2040+)": "in_policy_document",
+          "Declaration / pledge, long-term (2040+)": "pledge",
+          "Proposed / in discussion, long-term (2040+)": "proposed", "No target": "no_target"}
+missing = [g for g in GROUPS if not (nz.group == g).any()]
+if missing:
+    raise SystemExit(f"target groups not found in the status file: {missing}")
+by_year = pd.DataFrame({short: co2.loc[1990:LAST, list(nz[nz.group == grp].country)].sum(axis=1)
+                        for grp, short in GROUPS.items()})
+by_year["world"] = w.loc[1990:LAST]
+by_year.round(1).to_csv(OUT / "netzero_groups_annual_mt.csv")
 law = T.reindex(nz[nz.group == "In law, long-term (2040+)"].country).dropna(subset=["peak_year"])
 law_top = law.sort_values("recent_mt", ascending=False).head(12)[["peak_year", "change_since_peak_pct", "share_of_world_pct", "status"]]
 

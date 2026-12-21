@@ -614,5 +614,16 @@
   "source_last_modified": "Mon, 21 Dec 2026 11:25:26 GMT",
   "bytes": 8503,
   "sha256": "2fbc38e5292f5b26b6f7485c40c4a1354a04b37b91404f01a5f517a6dcc65b59"
+ },
+ "co2_ice_core_law_dome": {
+  "file": "co2/law2006.txt",
+  "url": "https://www.ncei.noaa.gov/pub/data/paleo/icecore/antarctica/law/law2006.txt",
+  "kind": "measured",
+  "publisher": "Law Dome ice cores, Etheridge et al. 2010 (NOAA WDC Paleoclimatology)",
+  "licence": "US public domain; cite the original reference",
+  "retrieved_utc": "2026-12-21T12:00:40+00:00",
+  "source_last_modified": "Fri, 23 Jul 2010 17:35:49 GMT",
+  "bytes": 251543,
+  "sha256": "19ac7863487268e9ebf046cfc0c4fc481858469d82b6388ceee786181b1b5f05"
  }
 }
