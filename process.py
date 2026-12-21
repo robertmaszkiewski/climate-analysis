@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Compute per-country warming metrics + global series -> site_data.json, with validation."""
 import pandas as pd, numpy as np, json, datetime
+from pathlib import Path
 
-DATA = "/sessions/confident-gallant-babbage/mnt/outputs/data"
-OUT  = "/sessions/confident-gallant-babbage/mnt/outputs"
+OUT  = Path(__file__).resolve().parent
+DATA = OUT / "data"
 
 c = pd.read_csv(f"{DATA}/country_year_anomalies.csv")
 g = pd.read_csv(f"{DATA}/global_anomaly_1850_2025.csv")

@@ -5,3 +5,6 @@ desktop.ini
 __pycache__/
 *.pyc
 *.tmp
+
+# process.py output (the published copy lives in data/)
+/site_data.json

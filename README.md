@@ -66,7 +66,7 @@ klimat-analiza/
 
 Otwórz `index.html` w przeglądarce — wystarczy dwuklik. Strona jest **w pełni samowystarczalna i działa offline**: biblioteki D3/topojson, geometria świata oraz wszystkie dane są wbudowane w plik (nie wymaga połączenia z internetem ani serwera lokalnego).
 
-Aby przeliczyć dane od zera: `python process.py` (wymaga `pandas`, `numpy`, `pycountry`).
+Aby przeliczyć metryki od zera: `python process.py` (wymaga `pandas`, `numpy`, `pycountry`). Skrypt zapisuje `site_data.json` w katalogu głównym i odtwarza 1:1 trendy, rankingi i serię globalną z `data/site_data.json` (sprawdzone: 181/181 krajów). Pola temperatury bezwzględnej w opublikowanym pliku (`base`, `worldAbs`) zostały dołączone osobnym krokiem z `country_baseline.json` — ten skrypt ich nie generuje.
 
 ---
 *Dane: Our World in Data, Copernicus/ECMWF (ERA5), Met Office Hadley Centre (HadCRUT5), Berkeley Earth, WMO. Wizualizacja: D3.js, world-atlas (Natural Earth).*
