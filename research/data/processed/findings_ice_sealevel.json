@@ -636,14 +636,9 @@
     "2010-2017": -185.6,
     "2018-2026": -44.4
    },
-   "last_month_before_gap": [
-    2017.44,
-    -677.0
-   ],
-   "first_month_after_gap": [
-    2018.45,
-    -1127.0
-   ],
+   "mean_12_months_before_gap_gt": -951.0,
+   "mean_12_months_after_gap_gt": -1317.0,
+   "years_between_those_means": 2.18,
    "sea_level_mm_per_year": 0.367,
    "total_change_gt": -3246.0
   },
@@ -662,14 +657,9 @@
     "2010-2017": -239.6,
     "2018-2026": -167.8
    },
-   "last_month_before_gap": [
-    2017.44,
-    -1531.0
-   ],
-   "first_month_after_gap": [
-    2018.45,
-    -1579.0
-   ],
+   "mean_12_months_before_gap_gt": -1498.0,
+   "mean_12_months_after_gap_gt": -1732.0,
+   "years_between_those_means": 2.18,
    "sea_level_mm_per_year": 0.602,
    "total_change_gt": -5320.0
   }

@@ -179,8 +179,11 @@ for key, fname in (("antarctica", "GRAVIS-3_COSTG_0200_AIS_BAVE_AWI_0001.asc"),
                        change_in_rate_se=round(float(2 * np.sqrt(cov[0, 0])), 2),
                        gt_per_year_by_era={f"{a}-{b - 1}": round(ols(t[(t >= a) & (t < b)], mass[(t >= a) & (t < b)])[0], 1)
                                            for a, b in eras},
-                       last_month_before_gap=[round(float(t[t < 2018].max()), 2), round(float(mass[t < 2018].iloc[-1]), 0)],
-                       first_month_after_gap=[round(float(t[t >= 2018].min()), 2), round(float(mass[t >= 2018].iloc[0]), 0)],
+                       # single months swing by a couple of hundred Gt, so the step across the
+                       # gap is taken between 12-month means on each side
+                       mean_12_months_before_gap_gt=round(float(mass[t < 2018].iloc[-12:].mean()), 0),
+                       mean_12_months_after_gap_gt=round(float(mass[t >= 2018].iloc[:12].mean()), 0),
+                       years_between_those_means=round(float(t[t >= 2018].iloc[:12].mean() - t[t < 2018].iloc[-12:].mean()), 2),
                        sea_level_mm_per_year=round(-slope / GT_PER_MM_SEA_LEVEL, 3),
                        total_change_gt=round(float(slope * (t.max() - t.min())), 0))
     sheet_series[key] = g.assign(y=np.floor(t).astype(int)).groupby("y")[1].agg(["mean", "count"])

@@ -159,7 +159,7 @@ Lądolody 2002–2026 (ubytek masy, Gt/rok):
 
 - Razem około 0,97 mm poziomu mórz rocznie.
 - Tempo nie rośnie w sposób ciągły. Kto porówna pierwszy okres z drugim, zobaczy przyspieszenie; kto drugi z trzecim, zobaczy hamowanie. Krzywizna dopasowania dla całego okresu wskazuje na hamowanie (Antarktyda +2,3, Grenlandia +5,2 Gt/rok²), ale 24 lata to krótko, a błędy tych liczb są zaniżone.
-- Między misjami satelitarnymi jest 11 miesięcy przerwy (połowa 2017 – połowa 2018). Seria Antarktydy spada w tym czasie o około 450 Gt. Z tego pliku nie da się stwierdzić, ile z tego to realny ubytek, a ile różnica między misjami.
+- Między misjami satelitarnymi jest 11 miesięcy przerwy (połowa 2017 – połowa 2018). Średnia z 12 miesięcy przed przerwą i 12 po niej: Antarktyda −951 → −1 317 Gt w 2,2 roku, czyli −168 Gt/rok, zgodnie z tempem lat 2010–2017. Nie widać skoku między misjami.
 
 ### 7. Korelacje: wycinka a lód i morze
 
@@ -200,27 +200,34 @@ Ostatnie dwa wiersze są ważne dla obu stron sporu. Z roku na rok przyrost CO�
 **Czy ktoś już doszedł do celu.**
 
 - Trzy kraje deklarujące osiągnięcie nadal emitują: Bhutan 1,84 Mt CO₂ rocznie (w 2015: 1,44), Gabon 4,53 Mt, Surinam 2,66 Mt. Lasy zajmują w nich 70%, 91% i 94% powierzchni (FAO). Bilansują emisje pochłanianiem lasu; deklaracje są własne, bez zewnętrznej weryfikacji. Razem to 0,02% emisji świata.
-- Żaden duży emitent nie jest blisko zera. Najdalej poniżej własnego szczytu (kraje z emisją co najmniej 20 Mt):
+- Żaden duży emitent nie jest blisko zera **w emisjach CO₂ z paliw kopalnych**. Piętnaście krajów najdalej poniżej własnego szczytu (wszystkie z emisją co najmniej 20 Mt, w kolejności):
 
 | Kraj | Szczyt | Zmiana od szczytu | Zmiana „skonsumowanych" od 1990 | Ton CO₂ na osobę |
 |---|---|---|---|---|
 | Ukraina | 1986 | −81% | −69% | 3,6 |
 | Rumunia | 1988 | −69% | −53% | 3,3 |
+| Korea Północna | 1988 | −68% | brak danych | 2,3 |
 | Bułgaria | 1986 | −62% | −44% | 5,0 |
 | Dania | 1996 | −61% | −21% | 4,1 |
 | Czechy | 1985 | −57% | −38% | 7,3 |
+| Syria | 2008 | −56% | brak danych | 1,1 |
 | Finlandia | 2003 | −56% | −48% | 5,2 |
+| Węgry | 1979 | −56% | −37% | 4,0 |
 | Szwecja | 1971 | −55% | −44% | 3,8 |
+| Grecja | 2006 | −53% | −28% | 5,4 |
 | Wielka Brytania | 1972 | −53% | −26% | 4,6 |
+| Białoruś | 1987 | −52% | −4% | 5,9 |
+| Słowacja | 1985 | −51% | −52% | 5,2 |
 | Francja | 1973 | −51% | −18% | 3,8 |
 
-  Średnia świata to 4,74 tony na osobę, więc liderzy redukcji są mniej więcej na poziomie średniej światowej, nie blisko zera. Dziesięć z piętnastu krajów na czele listy miało szczyt w latach 1971–1988; w krajach byłego bloku wschodniego spadek zaczął się od upadku przemysłu, na Ukrainie doszła wojna. Z listy tylko Dania i Finlandia mają szczyt na tyle późny, że spadek przypada na okres polityki klimatycznej.
+  Średnia świata to 4,74 tony na osobę, więc większość liderów redukcji jest w okolicach średniej światowej, nie blisko zera. Jedenaście z piętnastu miało szczyt w latach 1971–1988, cztery później (Dania 1996, Finlandia 2003, Grecja 2006, Syria 2008). Przyczyn spadków ten projekt nie badał.
+- **Nierówna miara, do naprawy:** trzy kraje „z osiągniętym celem" liczą bilans razem z pochłanianiem lasów, a tabela wyżej pokazuje same emisje z paliw kopalnych, bez pochłaniania przez lądy i bez innych gazów. Uczciwe porównanie wymaga bilansu netto dla wszystkich krajów (otwarta sprawa nr 3).
 
 **Czy widać to w powietrzu i w temperaturze.**
 
-- Wszystkie 34 kraje z celem w prawie obniżyły emisje od 2015 łącznie o 736 Mt, czyli o 1,9% emisji świata.
+- 34 kraje z celem w prawie obniżyły emisje od 2015 łącznie netto o 736 Mt, czyli o 1,9% emisji świata (dwa z nich wciąż zwiększają emisje; suma obejmuje też Rosję i Ukrainę).
 - Przeliczone na atmosferę to o 0,046 ppm mniejszy roczny przyrost CO₂. Średni przyrost w ostatniej dekadzie to 2,53 ppm rocznie, a naturalne wahania rok do roku to ±0,49 ppm. Efekt jest dziesięć razy mniejszy od tych wahań, więc w pomiarach go nie widać.
-- W tym samym czasie reszta świata zwiększyła emisje o kilka razy więcej, więc przyrost CO₂ w powietrzu nie zwolnił, tylko przyspieszył (2,38 → 2,53 ppm/rok).
+- W tym samym czasie reszta świata zwiększyła emisje o kilka razy więcej, więc przyrost CO₂ w powietrzu nie zwolnił: 2,38 ppm/rok w latach 2010–2019 i 2,53 w latach 2016–2025 (okresy częściowo się nakładają).
 - Temperatura: nie ma czego mierzyć. CO₂ miesza się w całej atmosferze, więc kraj, który tnie emisje, nie dostaje własnego chłodniejszego powietrza. To rozumowanie, nie test z tego projektu.
 
 **Emisje świata.**
@@ -257,10 +264,11 @@ Powierzchnia lasów, ranking krajów, pozyskanie drewna, utrata koron i udział 
 
 1. Lokalny efekt wycinki na surowych pikselach MODIS (para: wycięte i nietknięte), na temperaturze powietrza i na faktycznej wycince w czasie.
 2. Wymiana tlenu z oceanem: potrzebna cytowana wartość, żeby zawęzić podział lądy / oceany.
-3. Net zero: daty przyjęcia celów (dane za formularzem), żeby porównać tempo emisji przed i po. Oceny skutków konkretnych polityk.
+3. Net zero: bilans netto każdego kraju (emisje minus pochłanianie przez lądy wg raportów krajowych), żeby mierzyć wszystkich jedną miarą. Daty przyjęcia celów (dane za formularzem), żeby porównać tempo emisji przed i po. Oceny skutków konkretnych polityk.
 4. Lądolody: przerwa między misjami i krótki okres; warto dodać niezależne źródło (altimetria lodu).
 5. Związek CO₂ z temperaturą: nietestowany.
 6. Błędy trendów nie uwzględniają autokorelacji, więc są zaniżone.
+7. Licencje: warunki FAO i Global Forest Watch dla udostępniania danych nie zostały potwierdzone. Surowe pliki nie są w repozytorium; tabele krajowe w `data/processed/` to wyliczenia pochodne i mogą wymagać korekty lub usunięcia po sprawdzeniu warunków. Dane Net Zero Tracker są na licencji niekomercyjnej (CC BY-NC 4.0).
 
 ## Źródła danych
 
