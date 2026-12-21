@@ -197,6 +197,32 @@ Ostatnie dwa wiersze są ważne dla obu stron sporu. Z roku na rok przyrost CO�
 - Kraje bez celu też obniżyły emisje (−5,5%).
 - **Tych liczb nie wolno czytać jako dowodu, że cel działa albo nie działa.** Plik nie zawiera dat przyjęcia celów, więc nie da się porównać tempa przed i po. To jest opis, nie test przyczyny.
 
+**Czy ktoś już doszedł do celu.**
+
+- Trzy kraje deklarujące osiągnięcie nadal emitują: Bhutan 1,84 Mt CO₂ rocznie (w 2015: 1,44), Gabon 4,53 Mt, Surinam 2,66 Mt. Lasy zajmują w nich 70%, 91% i 94% powierzchni (FAO). Bilansują emisje pochłanianiem lasu; deklaracje są własne, bez zewnętrznej weryfikacji. Razem to 0,02% emisji świata.
+- Żaden duży emitent nie jest blisko zera. Najdalej poniżej własnego szczytu (kraje z emisją co najmniej 20 Mt):
+
+| Kraj | Szczyt | Zmiana od szczytu | Zmiana „skonsumowanych" od 1990 | Ton CO₂ na osobę |
+|---|---|---|---|---|
+| Ukraina | 1986 | −81% | −69% | 3,6 |
+| Rumunia | 1988 | −69% | −53% | 3,3 |
+| Bułgaria | 1986 | −62% | −44% | 5,0 |
+| Dania | 1996 | −61% | −21% | 4,1 |
+| Czechy | 1985 | −57% | −38% | 7,3 |
+| Finlandia | 2003 | −56% | −48% | 5,2 |
+| Szwecja | 1971 | −55% | −44% | 3,8 |
+| Wielka Brytania | 1972 | −53% | −26% | 4,6 |
+| Francja | 1973 | −51% | −18% | 3,8 |
+
+  Średnia świata to 4,74 tony na osobę, więc liderzy redukcji są mniej więcej na poziomie średniej światowej, nie blisko zera. Dziesięć z piętnastu krajów na czele listy miało szczyt w latach 1971–1988; w krajach byłego bloku wschodniego spadek zaczął się od upadku przemysłu, na Ukrainie doszła wojna. Z listy tylko Dania i Finlandia mają szczyt na tyle późny, że spadek przypada na okres polityki klimatycznej.
+
+**Czy widać to w powietrzu i w temperaturze.**
+
+- Wszystkie 34 kraje z celem w prawie obniżyły emisje od 2015 łącznie o 736 Mt, czyli o 1,9% emisji świata.
+- Przeliczone na atmosferę to o 0,046 ppm mniejszy roczny przyrost CO₂. Średni przyrost w ostatniej dekadzie to 2,53 ppm rocznie, a naturalne wahania rok do roku to ±0,49 ppm. Efekt jest dziesięć razy mniejszy od tych wahań, więc w pomiarach go nie widać.
+- W tym samym czasie reszta świata zwiększyła emisje o kilka razy więcej, więc przyrost CO₂ w powietrzu nie zwolnił, tylko przyspieszył (2,38 → 2,53 ppm/rok).
+- Temperatura: nie ma czego mierzyć. CO₂ miesza się w całej atmosferze, więc kraj, który tnie emisje, nie dostaje własnego chłodniejszego powietrza. To rozumowanie, nie test z tego projektu.
+
 **Emisje świata.**
 
 - Paliwa kopalne: 22,8 Gt CO₂ (1990) → 35,5 (2015, porozumienie paryskie) → 39,0 (2025). Od 2015 **+9,9%**.

@@ -126,7 +126,35 @@ targets = pd.DataFrame(target_rows).T
 law = T.reindex(nz[nz.group == "In law, long-term (2040+)"].country).dropna(subset=["peak_year"])
 law_top = law.sort_values("recent_mt", ascending=False).head(12)[["peak_year", "change_since_peak_pct", "share_of_world_pct", "status"]]
 
+# ---- how far along is anyone, and can the air tell? ------------------------------
+# Net zero means emissions cut down to what removals can balance. Fossil CO2 per
+# person shows how far a country still is from zero on the emissions side alone.
+prog = T.join(nz.set_index("country")[["group"]]).rename(columns={"group": "target"})
+prog["consumed_change_1990_pct"] = 100 * (cons.loc[CONS_LAST] / cons.loc[1990] - 1)
+furthest = (prog[prog.recent_mt >= 20].sort_values("change_since_peak_pct").head(15)
+            [["peak_year", "change_since_peak_pct", "consumed_change_1990_pct", "per_capita_t", "share_of_world_pct", "target"]])
+declared = list(nz[nz.kind == "Achieved (self-declared)"].country)
+self_declared = pd.DataFrame({"co2_2015_mt": co2.loc[2015, declared], "co2_last_mt": co2.loc[LAST, declared],
+                              "per_capita_t": co2.loc[LAST, declared] * 1e6 / pop.loc[LAST, declared]})
+# the cut made since 2015 by every country with a long-term target in law, turned into
+# its effect on the yearly rise of CO2 in the air (1 ppm = 2.1247 GtC = 7.785 GtCO2;
+# about half of what is emitted stays in the air)
+law_all = list(nz[nz.group == "In law, long-term (2040+)"].country)
+law_cut_mt = float(co2.loc[LAST, law_all].sum() - co2.loc[2015, law_all].sum())
+stays_in_air = float(budget.atm_growth_gtc / budget.emitted_gtc)
+progress = dict(
+    furthest_below_peak_among_emitters_of_20mt_or_more=furthest.round(1).to_dict("index"),
+    self_declared_net_zero=self_declared.round(2).to_dict("index"),
+    world_per_capita_t=round(float(w[LAST] * 1e6 / world.population[LAST]), 2),
+    effect_in_the_air=dict(
+        in_law_group_change_since_2015_mt=round(law_cut_mt, 0),
+        as_share_of_world_emissions_pct=round(100 * law_cut_mt / float(w[LAST]), 1),
+        effect_on_yearly_co2_rise_ppm=round(law_cut_mt / 1000 / 3.664 / 2.1247 * stays_in_air, 3),
+        yearly_co2_rise_last_10yr_mean_ppm=round(float(gr.loc[LAST - 9:LAST].mean()), 2),
+        yearly_co2_rise_last_10yr_sd_ppm=round(float(gr.loc[LAST - 9:LAST].std()), 2)))
+
 findings = dict(last_year=LAST, consumption_last_year=CONS_LAST, gdp_last_year=GDP_LAST,
+                progress=progress,
                 targets=dict(countries_matched=int(len(nz)), by_status_and_horizon=targets.round(1).to_dict("index"),
                              largest_emitters_with_long_term_target_in_law=law_top.round(1).to_dict("index"),
                              in_law_long_term_peak_before_2015=int((law.peak_year < 2015).sum()),
@@ -166,3 +194,7 @@ print(f"\n--- target status (Net Zero Tracker via OWID) against emissions, {len(
 print(targets.round(1).to_string())
 print(f"\n--- largest emitters with a long-term target in law (peak before 2015: {(law.peak_year < 2015).sum()} of {len(law)}) ---")
 print(law_top.round(1).to_string())
+print("\n--- furthest below their own peak (emitters of 20 Mt or more); world per person:", progress["world_per_capita_t"], "t ---")
+print(furthest.round(1).to_string())
+print("\n--- countries that declare net zero achieved ---"); print(self_declared.round(2).to_string())
+print("\n--- what the 'in law' group's cuts mean for the air ---"); print(progress["effect_in_the_air"])

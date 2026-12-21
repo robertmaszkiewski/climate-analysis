@@ -2,6 +2,155 @@
  "last_year": 2025,
  "consumption_last_year": 2024,
  "gdp_last_year": 2022,
+ "progress": {
+  "furthest_below_peak_among_emitters_of_20mt_or_more": {
+   "Ukraine": {
+    "peak_year": 1986,
+    "change_since_peak_pct": -81.2,
+    "consumed_change_1990_pct": -69.2,
+    "per_capita_t": 3.6,
+    "share_of_world_pct": 0.4,
+    "target": "In law, long-term (2040+)"
+   },
+   "Romania": {
+    "peak_year": 1988,
+    "change_since_peak_pct": -69.2,
+    "consumed_change_1990_pct": -52.5,
+    "per_capita_t": 3.3,
+    "share_of_world_pct": 0.2,
+    "target": "In policy document, long-term (2040+)"
+   },
+   "North Korea": {
+    "peak_year": 1988,
+    "change_since_peak_pct": -68.4,
+    "consumed_change_1990_pct": NaN,
+    "per_capita_t": 2.3,
+    "share_of_world_pct": 0.2,
+    "target": "In policy document, before 2040"
+   },
+   "Bulgaria": {
+    "peak_year": 1986,
+    "change_since_peak_pct": -61.8,
+    "consumed_change_1990_pct": -44.4,
+    "per_capita_t": 5.0,
+    "share_of_world_pct": 0.1,
+    "target": "In law, long-term (2040+)"
+   },
+   "Denmark": {
+    "peak_year": 1996,
+    "change_since_peak_pct": -61.0,
+    "consumed_change_1990_pct": -21.3,
+    "per_capita_t": 4.1,
+    "share_of_world_pct": 0.1,
+    "target": "In policy document, long-term (2040+)"
+   },
+   "Czechia": {
+    "peak_year": 1985,
+    "change_since_peak_pct": -57.3,
+    "consumed_change_1990_pct": -37.5,
+    "per_capita_t": 7.3,
+    "share_of_world_pct": 0.2,
+    "target": "In law, long-term (2040+)"
+   },
+   "Syria": {
+    "peak_year": 2008,
+    "change_since_peak_pct": -56.1,
+    "consumed_change_1990_pct": NaN,
+    "per_capita_t": 1.1,
+    "share_of_world_pct": 0.1,
+    "target": "No target"
+   },
+   "Finland": {
+    "peak_year": 2003,
+    "change_since_peak_pct": -56.0,
+    "consumed_change_1990_pct": -47.9,
+    "per_capita_t": 5.2,
+    "share_of_world_pct": 0.1,
+    "target": "In law, before 2040"
+   },
+   "Hungary": {
+    "peak_year": 1979,
+    "change_since_peak_pct": -55.8,
+    "consumed_change_1990_pct": -36.8,
+    "per_capita_t": 4.0,
+    "share_of_world_pct": 0.1,
+    "target": "In law, long-term (2040+)"
+   },
+   "Sweden": {
+    "peak_year": 1971,
+    "change_since_peak_pct": -55.4,
+    "consumed_change_1990_pct": -43.6,
+    "per_capita_t": 3.8,
+    "share_of_world_pct": 0.1,
+    "target": "In law, long-term (2040+)"
+   },
+   "Greece": {
+    "peak_year": 2006,
+    "change_since_peak_pct": -53.2,
+    "consumed_change_1990_pct": -27.7,
+    "per_capita_t": 5.4,
+    "share_of_world_pct": 0.1,
+    "target": "In law, long-term (2040+)"
+   },
+   "United Kingdom": {
+    "peak_year": 1972,
+    "change_since_peak_pct": -52.8,
+    "consumed_change_1990_pct": -25.9,
+    "per_capita_t": 4.6,
+    "share_of_world_pct": 0.8,
+    "target": "In law, long-term (2040+)"
+   },
+   "Belarus": {
+    "peak_year": 1987,
+    "change_since_peak_pct": -52.1,
+    "consumed_change_1990_pct": -4.3,
+    "per_capita_t": 5.9,
+    "share_of_world_pct": 0.1,
+    "target": "In policy document, before 2040"
+   },
+   "Slovakia": {
+    "peak_year": 1985,
+    "change_since_peak_pct": -51.4,
+    "consumed_change_1990_pct": -52.0,
+    "per_capita_t": 5.2,
+    "share_of_world_pct": 0.1,
+    "target": "In law, long-term (2040+)"
+   },
+   "France": {
+    "peak_year": 1973,
+    "change_since_peak_pct": -50.5,
+    "consumed_change_1990_pct": -18.0,
+    "per_capita_t": 3.8,
+    "share_of_world_pct": 0.7,
+    "target": "In law, long-term (2040+)"
+   }
+  },
+  "self_declared_net_zero": {
+   "Bhutan": {
+    "co2_2015_mt": 1.44,
+    "co2_last_mt": 1.84,
+    "per_capita_t": 2.31
+   },
+   "Gabon": {
+    "co2_2015_mt": 5.15,
+    "co2_last_mt": 4.53,
+    "per_capita_t": 1.75
+   },
+   "Suriname": {
+    "co2_2015_mt": 2.72,
+    "co2_last_mt": 2.66,
+    "per_capita_t": 4.15
+   }
+  },
+  "world_per_capita_t": 4.74,
+  "effect_in_the_air": {
+   "in_law_group_change_since_2015_mt": -736.0,
+   "as_share_of_world_emissions_pct": -1.9,
+   "effect_on_yearly_co2_rise_ppm": -0.046,
+   "yearly_co2_rise_last_10yr_mean_ppm": 2.53,
+   "yearly_co2_rise_last_10yr_sd_ppm": 0.49
+  }
+ },
  "targets": {
   "countries_matched": 193,
   "by_status_and_horizon": {
