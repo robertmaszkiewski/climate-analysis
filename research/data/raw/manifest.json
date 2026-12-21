@@ -625,5 +625,126 @@
   "source_last_modified": "Fri, 23 Jul 2010 17:35:49 GMT",
   "bytes": 251543,
   "sha256": "19ac7863487268e9ebf046cfc0c4fc481858469d82b6388ceee786181b1b5f05"
+ },
+ "temp_northern_hemisphere_hadcrut5": {
+  "file": "temperature/HadCRUT.5.1.0.0.analysis.summary_series.northern_hemisphere.annual.csv",
+  "url": "https://www.metoffice.gov.uk/hadobs/hadcrut5/data/HadCRUT.5.1.0.0/analysis/diagnostics/HadCRUT.5.1.0.0.analysis.summary_series.northern_hemisphere.annual.csv",
+  "kind": "measured",
+  "publisher": "Met Office Hadley Centre / UEA CRU (stations + ship and buoy SST)",
+  "licence": "Open Government Licence v3",
+  "retrieved_utc": "2026-12-21T22:18:53+00:00",
+  "source_last_modified": "Thu, 17 Dec 2026 19:00:49 GMT",
+  "bytes": 7045,
+  "sha256": "e0858baebbb98bbb853adbedb7c15b51174f542cc305f2e482f366f64ae0f91a"
+ },
+ "temp_southern_hemisphere_hadcrut5": {
+  "file": "temperature/HadCRUT.5.1.0.0.analysis.summary_series.southern_hemisphere.annual.csv",
+  "url": "https://www.metoffice.gov.uk/hadobs/hadcrut5/data/HadCRUT.5.1.0.0/analysis/diagnostics/HadCRUT.5.1.0.0.analysis.summary_series.southern_hemisphere.annual.csv",
+  "kind": "measured",
+  "publisher": "Met Office Hadley Centre / UEA CRU (stations + ship and buoy SST)",
+  "licence": "Open Government Licence v3",
+  "retrieved_utc": "2026-12-21T22:18:53+00:00",
+  "source_last_modified": "Thu, 17 Dec 2026 19:00:49 GMT",
+  "bytes": 7056,
+  "sha256": "0dbae8c861b5c1bde5ce3d140c65ea35e31077f721ab7ab7926e9a6e04561661"
+ },
+ "temp_global_gistemp": {
+  "file": "temperature/gistemp_v4_global.csv",
+  "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+  "kind": "measured",
+  "publisher": "NASA GISS, GISTEMP v4",
+  "licence": "US public domain; citation requested",
+  "retrieved_utc": "2026-12-21T22:18:53+00:00",
+  "source_last_modified": "Wed, 09 Dec 2026 02:45:27 GMT",
+  "bytes": 12890,
+  "sha256": "013cf13e48b738c7a15e702c780d85bcc35bb16903e3ad98e88c74850d739b6a"
+ },
+ "temp_global_noaa": {
+  "file": "temperature/noaa_globaltemp_annual.csv",
+  "url": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/global/time-series/globe/land_ocean/tavg/12/12/1850-2025.csv",
+  "kind": "measured",
+  "publisher": "NOAA NCEI, NOAAGlobalTemp",
+  "licence": "US public domain",
+  "retrieved_utc": "2026-12-21T22:18:54+00:00",
+  "source_last_modified": null,
+  "bytes": 2000,
+  "sha256": "06200176b022c216283e3ad50fc2283cb38873c68bc4523c01a28f6303d43af6"
+ },
+ "temp_global_berkeley": {
+  "file": "temperature/berkeley_land_and_ocean_summary.txt",
+  "url": "https://berkeley-earth-temperature.s3.us-west-1.amazonaws.com/Global/Land_and_Ocean_summary.txt",
+  "kind": "measured",
+  "publisher": "Berkeley Earth, land and ocean summary",
+  "licence": "CC BY-NC 4.0 (stated on berkeleyearth.org/data)",
+  "retrieved_utc": "2026-12-21T22:18:54+00:00",
+  "source_last_modified": "Fri, 10 Jan 2025 04:48:46 GMT",
+  "bytes": 25710,
+  "sha256": "8f4b3f37846f0aacc270a3cf0090c1d94e857c8b2c7b8d8cdb081134781e819f"
+ },
+ "temp_satellite_uah": {
+  "file": "temperature/uah_v6.1_tlt.txt",
+  "url": "https://www.nsstc.uah.edu/data/msu/v6.1/tlt/uahncdc_lt_6.1.txt",
+  "kind": "satellite",
+  "publisher": "University of Alabama in Huntsville, lower troposphere v6.1",
+  "licence": "no licence stated; citation expected",
+  "retrieved_utc": "2026-12-21T22:18:55+00:00",
+  "source_last_modified": "Tue, 01 Dec 2026 20:53:42 GMT",
+  "bytes": 102871,
+  "sha256": "6cbbe4ec0e56370401e093d7305acbe3b886786c55c1fbd0ef3d2f261004aab4"
+ },
+ "temp_country_monthly_era5": {
+  "file": "temperature/average-monthly-surface-temperature.csv",
+  "url": "https://ourworldindata.org/grapher/average-monthly-surface-temperature.csv?v=1&csvType=full&useColumnShortNames=true",
+  "kind": "modelled",
+  "publisher": "Copernicus ERA5 reanalysis via Our World in Data",
+  "licence": "CC BY 4.0",
+  "retrieved_utc": "2026-12-21T22:18:56+00:00",
+  "source_last_modified": "Mon, 21 Dec 2026 22:18:56 GMT",
+  "bytes": 7279777,
+  "sha256": "e6a688372b16e777295f8bfbc9b3d44872ba0ab3a720c8bde87ff399ba9806b2"
+ },
+ "temp_cet_mean": {
+  "file": "temperature/hadcet_meantemp_monthly.txt",
+  "url": "https://www.metoffice.gov.uk/hadobs/hadcet/data/meantemp_monthly_totals.txt",
+  "kind": "measured",
+  "publisher": "Met Office Hadley Centre, Central England Temperature",
+  "licence": "Open Government Licence v3",
+  "retrieved_utc": "2026-12-21T22:18:56+00:00",
+  "source_last_modified": "Mon, 21 Dec 2026 11:02:36 GMT",
+  "bytes": 36713,
+  "sha256": "add2815d9a0d37f73a76b882ffa06f3ced2bf5db90166433cd3ef6a275dd1ad1"
+ },
+ "temp_cet_max": {
+  "file": "temperature/hadcet_maxtemp_monthly.txt",
+  "url": "https://www.metoffice.gov.uk/hadobs/hadcet/data/maxtemp_monthly_totals.txt",
+  "kind": "measured",
+  "publisher": "Met Office Hadley Centre, Central England Temperature",
+  "licence": "Open Government Licence v3",
+  "retrieved_utc": "2026-12-21T22:18:56+00:00",
+  "source_last_modified": "Mon, 21 Dec 2026 11:02:30 GMT",
+  "bytes": 15031,
+  "sha256": "eb5909e4f13885ec3f2b2ac64f2a3aab4e855c1335196346b02097a79fba2242"
+ },
+ "temp_cet_min": {
+  "file": "temperature/hadcet_mintemp_monthly.txt",
+  "url": "https://www.metoffice.gov.uk/hadobs/hadcet/data/mintemp_monthly_totals.txt",
+  "kind": "measured",
+  "publisher": "Met Office Hadley Centre, Central England Temperature",
+  "licence": "Open Government Licence v3",
+  "retrieved_utc": "2026-12-21T22:18:56+00:00",
+  "source_last_modified": "Mon, 21 Dec 2026 11:02:32 GMT",
+  "bytes": 15031,
+  "sha256": "4be9cf6dc182066cc8cb9d715ccc173ebabb4ec81d4b6109c1fe09987c1af2a5"
+ },
+ "sunspots_annual": {
+  "file": "temperature/silso_sunspots_annual_v2.csv",
+  "url": "https://www.sidc.be/SILSO/INFO/snytotcsv.php",
+  "kind": "measured",
+  "publisher": "SILSO, Royal Observatory of Belgium, sunspot number v2.0",
+  "licence": "CC BY-NC 4.0",
+  "retrieved_utc": "2026-12-21T22:18:56+00:00",
+  "source_last_modified": null,
+  "bytes": 9454,
+  "sha256": "0ccb2104b03f2f0c4ad151c97f8721139414cae288a039cdeb37ee36c9e35b6d"
  }
 }

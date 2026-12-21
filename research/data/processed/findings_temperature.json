@@ -1,0 +1,471 @@
+{
+ "numbers": {
+  "temp_2024": 1.53,
+  "temp_2025": 1.41,
+  "warmest": 2024,
+  "band_1850": 0.15,
+  "band_now": 0.03,
+  "tr75": 0.21,
+  "tr75_se": 0.03,
+  "tr1910": 0.15,
+  "tr1945": -0.01,
+  "tr98_12": 0.12,
+  "tr98_12_se": 0.1,
+  "tr98_25": 0.24,
+  "tr98_25_se": 0.06,
+  "r2_75": 90.0,
+  "nh_dec": 1.6,
+  "sh_dec": 0.96,
+  "starts_above0": 162,
+  "starts_n": 162,
+  "src_last": 2024,
+  "surf_lo": 0.2,
+  "surf_hi": 0.21,
+  "uah_tr": 0.15,
+  "surf_gap": 0.05,
+  "dec_last": 1.33,
+  "dec_prev": 1.09,
+  "dec_first": 0.03,
+  "dec_last_n": 6,
+  "cet_first": 9.08,
+  "cet_now": 10.45,
+  "cet_diff": 1.37,
+  "cet_warm": 2025,
+  "cet_warm_v": 11.2,
+  "cet_cold": 1740,
+  "cet_cold_v": 6.9,
+  "cet50_now": 0.32,
+  "cet50_max": 0.38,
+  "cet50_max_end": 1737,
+  "cet50_max_start": 1688,
+  "cet50_early": 0.38,
+  "cet50_early_end": 1737,
+  "cet50_early_start": 1688,
+  "cet30_early": 9.5,
+  "cet30_early_end": 1739,
+  "cet30_early_start": 1710,
+  "cet30_now": 10.4,
+  "cet_jan": 1.8,
+  "cet_jun": 0.6,
+  "cet_mmax": 1.9,
+  "cet_mmin": 0.6,
+  "day": 2.0,
+  "night": 1.5,
+  "n_c": 194,
+  "n_pos": 193,
+  "n_up": 194,
+  "k_hi": 0.58,
+  "k_lo": 0.07,
+  "k_med": 0.25,
+  "k_ratio": 8.0,
+  "lat_r": 0.65,
+  "n_north": 137,
+  "n_lat": 171,
+  "hi60": 0.42,
+  "n60": 6,
+  "trop": 0.23,
+  "ntrop": 82,
+  "n_season": 79,
+  "n_winter": 21,
+  "n_summer": 40,
+  "n_spring": 13,
+  "n_autumn": 5,
+  "pol": 0.37,
+  "gbr": 0.28,
+  "r_co2_all": 0.95,
+  "per_doubling": 2.4,
+  "co2_first": 286.0,
+  "co2_last": 427.0,
+  "err_co2": 0.14,
+  "err_last5": 0.27,
+  "err_line": 0.5,
+  "fit_to": 1990,
+  "sun_peak": 1954,
+  "sun_peak_v": 136.0,
+  "sun_now": 61.0,
+  "sun_now_y": 2020,
+  "sun_drop": 55.0,
+  "t_since_peak": 1.01,
+  "r_enso": 0.62,
+  "n_enso": 51,
+  "enso_span": 0.26,
+  "old_mean": 0.289,
+  "new_mean": 0.27,
+  "old_nor": 0.53,
+  "new_nor": 0.58,
+  "r_co2_raw": 0.96,
+  "r_co2_detr": 0.51,
+  "r_co2_diff": 0.36,
+  "r_sun_raw": -0.11,
+  "r_sun_detr": 0.17,
+  "r_sun_diff": 0.06,
+  "r_enso_raw": 0.18,
+  "r_enso_detr": 0.55,
+  "r_enso_diff": 0.64,
+  "r_placebo_raw": 0.94,
+  "r_placebo_detr": 0.28,
+  "r_placebo_diff": 0.02
+ },
+ "windows": {
+  "1910-1945": [
+   0.155,
+   0.037,
+   0.776
+  ],
+  "1945-1975": [
+   -0.009,
+   0.045,
+   0.008
+  ],
+  "1975-2025": [
+   0.207,
+   0.025,
+   0.898
+  ],
+  "1998-2012": [
+   0.122,
+   0.101,
+   0.309
+  ],
+  "1998-2025": [
+   0.238,
+   0.062,
+   0.789
+  ]
+ },
+ "corr": {
+  "co2": [
+   0.96,
+   0.51,
+   0.36
+  ],
+  "sun": [
+   -0.11,
+   0.17,
+   0.06
+  ],
+  "enso": [
+   0.18,
+   0.55,
+   0.64
+  ],
+  "placebo": [
+   0.94,
+   0.28,
+   0.02
+  ],
+  "first": 1961,
+  "last": 2024
+ },
+ "season_count": {
+  "summer": 40,
+  "winter": 21,
+  "spring": 13,
+  "autumn": 5
+ },
+ "co2_file_vs_noaa_max_gap_ppm": 0.05,
+ "sources": {
+  "HadCRUT5": {
+   "trend": 0.203,
+   "se": 0.03,
+   "first": 1850,
+   "last": 2025
+  },
+  "GISTEMP": {
+   "trend": 0.202,
+   "se": 0.033,
+   "first": 1880,
+   "last": 2025
+  },
+  "NOAA": {
+   "trend": 0.197,
+   "se": 0.034,
+   "first": 1850,
+   "last": 2025
+  },
+  "Berkeley": {
+   "trend": 0.206,
+   "se": 0.031,
+   "first": 1850,
+   "last": 2024
+  },
+  "UAH": {
+   "trend": 0.152,
+   "se": 0.041,
+   "first": 1979,
+   "last": 2025
+  }
+ },
+ "fastest": [
+  [
+   "Norway",
+   0.577,
+   0.125
+  ],
+  [
+   "Iceland",
+   0.522,
+   0.092
+  ],
+  [
+   "Saudi Arabia",
+   0.473,
+   0.066
+  ],
+  [
+   "Iraq",
+   0.437,
+   0.089
+  ],
+  [
+   "Austria",
+   0.437,
+   0.091
+  ],
+  [
+   "Iran",
+   0.436,
+   0.103
+  ],
+  [
+   "Belarus",
+   0.436,
+   0.138
+  ],
+  [
+   "Tunisia",
+   0.428,
+   0.062
+  ],
+  [
+   "Switzerland",
+   0.427,
+   0.068
+  ],
+  [
+   "Bosnia and Herzegovina",
+   0.424,
+   0.103
+  ],
+  [
+   "Russia",
+   0.419,
+   0.085
+  ],
+  [
+   "Moldova",
+   0.417,
+   0.126
+  ]
+ ],
+ "slowest": [
+  [
+   "Anguilla",
+   0.12,
+   0.044
+  ],
+  [
+   "United States Virgin Islands",
+   0.119,
+   0.046
+  ],
+  [
+   "Antigua and Barbuda",
+   0.119,
+   0.049
+  ],
+  [
+   "Seychelles",
+   0.115,
+   0.031
+  ],
+  [
+   "American Samoa",
+   0.111,
+   0.035
+  ],
+  [
+   "Cook Islands",
+   0.111,
+   0.043
+  ],
+  [
+   "Heard Island and McDonald Islands",
+   0.103,
+   0.052
+  ],
+  [
+   "Samoa",
+   0.099,
+   0.031
+  ],
+  [
+   "French Polynesia",
+   0.089,
+   0.033
+  ],
+  [
+   "Saint Helena",
+   0.085,
+   0.038
+  ],
+  [
+   "Kiribati",
+   0.083,
+   0.083
+  ],
+  [
+   "Falkland Islands",
+   0.069,
+   0.045
+  ]
+ ],
+ "bands": [
+  [
+   -40,
+   -30,
+   0.149,
+   0.121,
+   0.188,
+   4
+  ],
+  [
+   -30,
+   -20,
+   0.195,
+   0.123,
+   0.263,
+   8
+  ],
+  [
+   -20,
+   -10,
+   0.198,
+   0.12,
+   0.25,
+   11
+  ],
+  [
+   -10,
+   0,
+   0.238,
+   0.153,
+   0.303,
+   10
+  ],
+  [
+   0,
+   10,
+   0.226,
+   0.161,
+   0.382,
+   23
+  ],
+  [
+   10,
+   20,
+   0.244,
+   0.138,
+   0.38,
+   29
+  ],
+  [
+   20,
+   30,
+   0.274,
+   0.132,
+   0.473,
+   18
+  ],
+  [
+   30,
+   40,
+   0.33,
+   0.241,
+   0.437,
+   21
+  ],
+  [
+   40,
+   50,
+   0.347,
+   0.244,
+   0.437,
+   28
+  ],
+  [
+   50,
+   60,
+   0.349,
+   0.159,
+   0.436,
+   12
+  ],
+  [
+   60,
+   70,
+   0.439,
+   0.36,
+   0.577,
+   5
+  ]
+ ],
+ "old_vs_new": {
+  "mean_old": 0.289,
+  "mean_new": 0.27,
+  "n": 181,
+  "old_higher_in": 145,
+  "biggest": [
+   [
+    "Paraguay",
+    0.28,
+    0.2
+   ],
+   [
+    "Japan",
+    0.38,
+    0.3
+   ],
+   [
+    "Kazakhstan",
+    0.44,
+    0.37
+   ],
+   [
+    "Slovakia",
+    0.47,
+    0.39
+   ],
+   [
+    "Hungary",
+    0.37,
+    0.29
+   ]
+  ]
+ },
+ "no_latitude": [
+  "Anguilla",
+  "Andorra",
+  "American Samoa",
+  "Antigua and Barbuda",
+  "Bahrain",
+  "Cook Islands",
+  "Comoros",
+  "Cape Verde",
+  "Cayman Islands",
+  "Faroe Islands",
+  "Hong Kong",
+  "Heard Island and McDonald Islands",
+  "Isle of Man",
+  "Kiribati",
+  "Mauritius",
+  "French Polynesia",
+  "South Georgia and the South Sandwich Islands",
+  "Saint Helena",
+  "Sao Tome and Principe",
+  "Seychelles",
+  "Saint Vincent and the Grenadines",
+  "United States Virgin Islands",
+  "Samoa"
+ ]
+}
