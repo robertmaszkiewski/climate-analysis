@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""Tree cover loss seen from orbit - Global Forest Watch / UMD (Landsat), 2001-2025.
+
+This is the independent check on the government-reported FAO figures. It
+measures something different: "tree cover" is any vegetation taller than 5 m
+(natural forest or plantation) and "loss" is any removal or death of canopy,
+including fire and routine harvest in a managed forest that will regrow. So
+loss here is NOT deforestation, and the file has no matching annual gain
+series - it can show where canopy disappeared, not the net change.
+
+All figures use the 30% canopy-density threshold.
+"""
+import json
+from pathlib import Path
+
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parent.parent
+XLSX = ROOT / "data" / "raw" / "forests" / "gfw_global_2025.xlsx"
+OUT = ROOT / "data" / "processed"
+sheet = lambda name: pd.read_excel(XLSX, sheet_name=name)
+
+loss = sheet("Country tree cover loss")
+# China, India and Pakistan appear on several rows (disputed territories are listed
+# separately under the same name), so rows are summed per country
+loss = loss[loss.threshold == 30].groupby("country").sum(numeric_only=True)
+ycols = [c for c in loss.columns if c.startswith("tc_loss_ha_")]
+years = [int(c[-4:]) for c in ycols]
+world = (loss[ycols].sum() / 1e6).set_axis(years)
+extent_2000 = loss.extent_2000_ha.sum() / 1e6
+
+prim = sheet("Country primary loss").groupby("country").sum(numeric_only=True)
+pcols = [c for c in prim.columns if c.startswith("tc_loss_ha_")]
+prim_world = (prim[pcols].sum() / 1e6).set_axis([int(c[-4:]) for c in pcols])
+
+drv = sheet("Country drivers")
+drv_year = drv.pivot_table(index="year", columns="driver", values="tc_loss_ha", aggfunc="sum") / 1e6
+assert abs(drv_year.sum(axis=1) - world).max() < 0.6, "driver classes should add up to total loss"
+
+annual = pd.DataFrame({"tree_cover_loss_mha": world, "tropical_primary_loss_mha": prim_world}).join(drv_year.add_prefix("driver_"))
+annual.index.name = "year"
+annual.round(3).to_csv(OUT / "gfw_world_annual.csv")
+
+c = pd.DataFrame({
+    "tree_cover_2000_mha": loss.extent_2000_ha / 1e6,
+    "loss_2001_2025_mha": loss[ycols].sum(axis=1) / 1e6,
+    "loss_2016_2025_mha_per_yr": loss[[f"tc_loss_ha_{y}" for y in range(2016, 2026)]].mean(axis=1) / 1e6,
+    "loss_2025_mha": loss.tc_loss_ha_2025 / 1e6,
+})
+c["loss_pct_of_2000_cover"] = 100 * c.loss_2001_2025_mha / c.tree_cover_2000_mha
+c["tropical_primary_loss_2002_2025_mha"] = prim[pcols].sum(axis=1) / 1e6
+fire_share = drv.pivot_table(index="country", columns="driver", values="tc_loss_ha", aggfunc="sum")
+c["wildfire_pct_of_loss"] = 100 * fire_share.get("Wildfire", 0) / fire_share.sum(axis=1)
+c["permanent_agriculture_pct_of_loss"] = 100 * fire_share.get("Permanent agriculture", 0) / fire_share.sum(axis=1)
+c.round(4).to_csv(OUT / "gfw_countries.csv")
+
+carbon = sheet("Country carbon data")
+carbon = carbon[carbon.iloc[:, 1] == 30]
+flux = {k: round(float(carbon[col].sum() / 1e9), 2) for k, col in
+        (("gross_emissions_gtco2e_per_yr", next(c_ for c_ in carbon.columns if "gross_emissions" in c_ and "yr-1" in c_)),
+         ("gross_removals_gtco2_per_yr", next(c_ for c_ in carbon.columns if "gross_removals" in c_)),
+         ("net_flux_gtco2e_per_yr", next(c_ for c_ in carbon.columns if "net_flux" in c_)))}
+
+drv_total = drv_year.sum()
+findings = dict(
+    threshold_pct=30, tree_cover_2000_mha=round(float(extent_2000), 1),
+    loss_total_2001_2025_mha=round(float(world.sum()), 1),
+    loss_pct_of_2000_cover=round(100 * float(world.sum()) / float(extent_2000), 1),
+    world_annual_mha={int(k): round(float(v), 2) for k, v in world.items()},
+    mean_2001_2010=round(float(world.loc[2001:2010].mean()), 2), mean_2016_2025=round(float(world.loc[2016:2025].mean()), 2),
+    tropical_primary_annual_mha={int(k): round(float(v), 2) for k, v in prim_world.items()},
+    drivers_share_2001_2025_pct=(100 * drv_total / drv_total.sum()).round(1).to_dict(),
+    drivers_share_2025_pct=(100 * drv_year.loc[2025] / drv_year.loc[2025].sum()).round(1).to_dict(),
+    top_loss_2001_2025=c.sort_values("loss_2001_2025_mha", ascending=False).head(12).round(2).to_dict("index"),
+    modelled_forest_carbon_flux_2001_2025=flux,
+)
+(OUT / "findings_forests_satellite.json").write_text(json.dumps(findings, indent=1), encoding="utf-8")
+
+pd.set_option("display.width", 240); pd.set_option("display.max_columns", 30)
+print(f"tree cover in 2000 (>=30% canopy): {extent_2000:,.0f} Mha; lost 2001-2025: {world.sum():,.0f} Mha ({findings['loss_pct_of_2000_cover']}%)")
+print("annual loss, Mha:", {k: round(float(v), 1) for k, v in world.items()})
+print(f"mean 2001-2010: {findings['mean_2001_2010']} Mha/yr; mean 2016-2025: {findings['mean_2016_2025']} Mha/yr")
+print("tropical primary forest loss, Mha:", {k: round(float(v), 2) for k, v in prim_world.items()})
+print("\ndominant driver, share of loss 2001-2025 (%):", findings["drivers_share_2001_2025_pct"])
+print("dominant driver, share of loss in 2025 (%):  ", findings["drivers_share_2025_pct"])
+print("\n--- top countries by canopy lost 2001-2025 ---")
+print(c.sort_values("loss_2001_2025_mha", ascending=False).head(12).round(2).to_string())
+print("\nGFW modelled forest carbon flux, 2001-2025 average:", flux)

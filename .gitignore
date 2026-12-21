@@ -8,3 +8,8 @@ __pycache__/
 
 # process.py output (the published copy lives in data/)
 /site_data.json
+
+# research: raw downloads are re-fetched by research/scripts/fetch_raw.py;
+# only the provenance manifest is kept
+/research/data/raw/*
+!/research/data/raw/manifest.json

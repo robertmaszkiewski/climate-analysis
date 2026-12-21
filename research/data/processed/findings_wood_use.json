@@ -1,0 +1,237 @@
+{
+ "latest_year": 2024,
+ "units": {
+  "industrial_roundwood": [
+   "m3"
+  ],
+  "other_industrial_roundwood": [
+   "m3"
+  ],
+  "paper_paperboard": [
+   "t"
+  ],
+  "pulpwood": [
+   "m3"
+  ],
+  "roundwood": [
+   "m3"
+  ],
+  "sawlogs_veneer_logs": [
+   "m3"
+  ],
+  "sawnwood": [
+   "m3"
+  ],
+  "wood_based_panels": [
+   "m3"
+  ],
+  "wood_fuel": [
+   "m3"
+  ],
+  "wood_pulp": [
+   "t"
+  ]
+ },
+ "world_latest": {
+  "industrial_roundwood": 1955.74,
+  "other_industrial_roundwood": 155.81,
+  "paper_paperboard": 423.02,
+  "pulpwood": 700.47,
+  "roundwood": 3904.79,
+  "sawlogs_veneer_logs": 1099.45,
+  "sawnwood": 444.97,
+  "wood_based_panels": 393.41,
+  "wood_fuel": 1949.05,
+  "wood_pulp": 189.11,
+  "wood_fuel_share_pct": 49.91
+ },
+ "world_1961": {
+  "industrial_roundwood": 1017.36,
+  "other_industrial_roundwood": 167.25,
+  "paper_paperboard": 77.07,
+  "pulpwood": NaN,
+  "roundwood": 2515.97,
+  "sawlogs_veneer_logs": 636.5,
+  "sawnwood": 323.49,
+  "wood_based_panels": 25.13,
+  "wood_fuel": 1498.61,
+  "wood_pulp": 61.54,
+  "wood_fuel_share_pct": 59.56
+ },
+ "by_continent": {
+  "Africa": {
+   "industrial_roundwood": 78.99,
+   "roundwood": 820.65,
+   "wood_fuel": 741.66,
+   "wood_fuel_share_pct": 90.37
+  },
+  "Americas": {
+   "industrial_roundwood": 740.92,
+   "roundwood": 1082.49,
+   "wood_fuel": 341.57,
+   "wood_fuel_share_pct": 31.55
+  },
+  "Asia": {
+   "industrial_roundwood": 480.5,
+   "roundwood": 1163.26,
+   "wood_fuel": 682.75,
+   "wood_fuel_share_pct": 58.69
+  },
+  "Europe": {
+   "industrial_roundwood": 591.23,
+   "roundwood": 764.29,
+   "wood_fuel": 173.06,
+   "wood_fuel_share_pct": 22.64
+  },
+  "Oceania": {
+   "industrial_roundwood": 64.1,
+   "roundwood": 74.1,
+   "wood_fuel": 10.01,
+   "wood_fuel_share_pct": 13.51
+  }
+ },
+ "top_wood_fuel": {
+  "India": {
+   "wood_fuel": 296.8,
+   "roundwood": 346.7,
+   "wood_fuel_share_pct": 85.6
+  },
+  "China, mainland": {
+   "wood_fuel": 145.7,
+   "roundwood": 336.6,
+   "wood_fuel_share_pct": 43.3
+  },
+  "Brazil": {
+   "wood_fuel": 132.2,
+   "roundwood": 331.9,
+   "wood_fuel_share_pct": 39.8
+  },
+  "Ethiopia": {
+   "wood_fuel": 119.7,
+   "roundwood": 123.3,
+   "wood_fuel_share_pct": 97.1
+  },
+  "Democratic Republic of the Congo": {
+   "wood_fuel": 92.5,
+   "roundwood": 96.9,
+   "wood_fuel_share_pct": 95.4
+  },
+  "Nigeria": {
+   "wood_fuel": 68.4,
+   "roundwood": 78.4,
+   "wood_fuel_share_pct": 87.2
+  },
+  "United States of America": {
+   "wood_fuel": 64.0,
+   "roundwood": 383.1,
+   "wood_fuel_share_pct": 16.7
+  },
+  "Ghana": {
+   "wood_fuel": 55.5,
+   "roundwood": 58.2,
+   "wood_fuel_share_pct": 95.3
+  },
+  "Uganda": {
+   "wood_fuel": 46.5,
+   "roundwood": 51.8,
+   "wood_fuel_share_pct": 89.7
+  },
+  "Myanmar": {
+   "wood_fuel": 38.3,
+   "roundwood": 42.6,
+   "wood_fuel_share_pct": 89.8
+  }
+ },
+ "top_industrial": {
+  "United States of America": {
+   "industrial_roundwood": 319.1,
+   "roundwood": 383.1,
+   "wood_fuel_share_pct": 16.7
+  },
+  "Brazil": {
+   "industrial_roundwood": 199.7,
+   "roundwood": 331.9,
+   "wood_fuel_share_pct": 39.8
+  },
+  "Russian Federation": {
+   "industrial_roundwood": 193.1,
+   "roundwood": 205.5,
+   "wood_fuel_share_pct": 6.0
+  },
+  "China, mainland": {
+   "industrial_roundwood": 190.9,
+   "roundwood": 336.6,
+   "wood_fuel_share_pct": 43.3
+  },
+  "Canada": {
+   "industrial_roundwood": 114.9,
+   "roundwood": 116.1,
+   "wood_fuel_share_pct": 1.0
+  },
+  "Indonesia": {
+   "industrial_roundwood": 91.8,
+   "roundwood": 123.8,
+   "wood_fuel_share_pct": 25.9
+  },
+  "Sweden": {
+   "industrial_roundwood": 64.9,
+   "roundwood": 70.5,
+   "wood_fuel_share_pct": 7.9
+  },
+  "Finland": {
+   "industrial_roundwood": 54.6,
+   "roundwood": 64.5,
+   "wood_fuel_share_pct": 15.2
+  },
+  "India": {
+   "industrial_roundwood": 49.9,
+   "roundwood": 346.7,
+   "wood_fuel_share_pct": 85.6
+  },
+  "Germany": {
+   "industrial_roundwood": 47.3,
+   "roundwood": 70.8,
+   "wood_fuel_share_pct": 33.2
+  }
+ },
+ "wood_fuel_value_by_flag_pct": {
+  "A": 16.4,
+  "E": 83.6
+ },
+ "industrial_value_by_flag_pct": {
+  "A": 46.1,
+  "E": 53.9
+ },
+ "carbon_gtc_low_mid_high": {
+  "roundwood": [
+   0.78,
+   0.98,
+   1.17
+  ],
+  "wood_fuel": [
+   0.39,
+   0.49,
+   0.58
+  ],
+  "industrial_roundwood": [
+   0.39,
+   0.49,
+   0.59
+  ],
+  "sawnwood": [
+   0.09,
+   0.11,
+   0.13
+  ],
+  "wood_based_panels": [
+   0.08,
+   0.1,
+   0.12
+  ]
+ },
+ "tc_per_m3_assumed": [
+  0.2,
+  0.25,
+  0.3
+ ]
+}

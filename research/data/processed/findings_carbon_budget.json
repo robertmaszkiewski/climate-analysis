@@ -1,0 +1,229 @@
+{
+ "constants": {
+  "gtc_per_ppm": 2.1247,
+  "mol_o2_per_per_meg": 37042860000000.0
+ },
+ "co2_ppm": {
+  "first_year": 1979,
+  "first": 336.86,
+  "last_year": 2025,
+  "last": 425.63
+ },
+ "mean_2015_2024": {
+  "fossil_gtc": 10.022,
+  "luc_gtc_modelled": 1.391,
+  "atm_growth_ppm": 2.62,
+  "atm_growth_gtc": 5.567,
+  "emitted_gtc": 11.413,
+  "absorbed_by_nature_gtc": 5.846,
+  "airborne_fraction": 0.487,
+  "airborne_fraction_fossil_only": 0.555
+ },
+ "latest_year": {
+  "year": 2025,
+  "fossil_gtc": 10.643,
+  "luc_gtc_modelled": 1.188,
+  "atm_growth_ppm": 2.02,
+  "atm_growth_gtc": 4.292,
+  "emitted_gtc": 11.83,
+  "absorbed_by_nature_gtc": 7.538,
+  "airborne_fraction": 0.363,
+  "airborne_fraction_fossil_only": 0.403
+ },
+ "years_with_falling_co2": 0,
+ "years_total": 67,
+ "by_period": {
+  "1960-1969": {
+   "fossil_gtc": 3.061,
+   "luc_gtc_modelled": 1.849,
+   "atm_growth_ppm": 0.823,
+   "atm_growth_gtc": 1.749,
+   "emitted_gtc": 4.911,
+   "absorbed_by_nature_gtc": 3.162,
+   "airborne_fraction": 0.353,
+   "airborne_fraction_fossil_only": 0.566
+  },
+  "1970-1979": {
+   "fossil_gtc": 4.653,
+   "luc_gtc_modelled": 1.685,
+   "atm_growth_ppm": 1.302,
+   "atm_growth_gtc": 2.766,
+   "emitted_gtc": 6.338,
+   "absorbed_by_nature_gtc": 3.572,
+   "airborne_fraction": 0.433,
+   "airborne_fraction_fossil_only": 0.589
+  },
+  "1980-1989": {
+   "fossil_gtc": 5.468,
+   "luc_gtc_modelled": 1.642,
+   "atm_growth_ppm": 1.586,
+   "atm_growth_gtc": 3.37,
+   "emitted_gtc": 7.11,
+   "absorbed_by_nature_gtc": 3.74,
+   "airborne_fraction": 0.472,
+   "airborne_fraction_fossil_only": 0.613
+  },
+  "1990-1999": {
+   "fossil_gtc": 6.436,
+   "luc_gtc_modelled": 1.799,
+   "atm_growth_ppm": 1.477,
+   "atm_growth_gtc": 3.138,
+   "emitted_gtc": 8.235,
+   "absorbed_by_nature_gtc": 5.097,
+   "airborne_fraction": 0.378,
+   "airborne_fraction_fossil_only": 0.485
+  },
+  "2000-2009": {
+   "fossil_gtc": 7.887,
+   "luc_gtc_modelled": 1.662,
+   "atm_growth_ppm": 1.903,
+   "atm_growth_gtc": 4.043,
+   "emitted_gtc": 9.548,
+   "absorbed_by_nature_gtc": 5.505,
+   "airborne_fraction": 0.425,
+   "airborne_fraction_fossil_only": 0.516
+  },
+  "2010-2019": {
+   "fossil_gtc": 9.676,
+   "luc_gtc_modelled": 1.638,
+   "atm_growth_ppm": 2.38,
+   "atm_growth_gtc": 5.057,
+   "emitted_gtc": 11.313,
+   "absorbed_by_nature_gtc": 6.257,
+   "airborne_fraction": 0.447,
+   "airborne_fraction_fossil_only": 0.523
+  },
+  "2015-2024": {
+   "fossil_gtc": 10.022,
+   "luc_gtc_modelled": 1.391,
+   "atm_growth_ppm": 2.62,
+   "atm_growth_gtc": 5.567,
+   "emitted_gtc": 11.413,
+   "absorbed_by_nature_gtc": 5.846,
+   "airborne_fraction": 0.487,
+   "airborne_fraction_fossil_only": 0.555
+  }
+ },
+ "o2_trend_per_meg_per_year": {
+  "alt": -21.41,
+  "ljo": -21.65,
+  "cgo": -21.7,
+  "mlo": -21.9,
+  "spo": -21.92,
+  "global3": -21.88
+ },
+ "o2_station_years": {
+  "alt": [
+   1989,
+   2025
+  ],
+  "ljo": [
+   1989,
+   2025
+  ],
+  "cgo": [
+   1991,
+   2025
+  ],
+  "mlo": [
+   1991,
+   2025
+  ],
+  "spo": [
+   1991,
+   2025
+  ]
+ },
+ "o2_split_gtc_per_year": {
+  "1991-2000": {
+   "fossil": 6.495,
+   "atm": 3.201,
+   "net_land": 1.616,
+   "ocean": 1.677,
+   "d_o2_per_meg_yr": -16.167,
+   "o2_drop_vs_burn": 0.802,
+   "net_land_range": [
+    0.12,
+    2.12
+   ],
+   "luc_modelled": 1.817
+  },
+  "2000-2010": {
+   "fossil": 7.993,
+   "atm": 4.205,
+   "net_land": 1.683,
+   "ocean": 2.106,
+   "d_o2_per_meg_yr": -20.431,
+   "o2_drop_vs_burn": 0.831,
+   "net_land_range": [
+    0.09,
+    2.28
+   ],
+   "luc_modelled": 1.66
+  },
+  "2010-2020": {
+   "fossil": 9.7,
+   "atm": 5.034,
+   "net_land": 1.778,
+   "ocean": 2.889,
+   "d_o2_per_meg_yr": -25.209,
+   "o2_drop_vs_burn": 0.852,
+   "net_land_range": [
+    0.09,
+    2.49
+   ],
+   "luc_modelled": 1.591
+  },
+  "2015-2025": {
+   "fossil": 10.07,
+   "atm": 5.52,
+   "net_land": 1.77,
+   "ocean": 2.78,
+   "d_o2_per_meg_yr": -26.519,
+   "o2_drop_vs_burn": 0.858,
+   "net_land_range": [
+    0.05,
+    2.51
+   ],
+   "luc_modelled": 1.332
+  }
+ },
+ "seasonal_breathing": {
+  "Utqiagvik (Barrow) 71N": {
+   "1976-1985": {
+    "swing_ppm": 14.53,
+    "peak_month": 5,
+    "trough_month": 8
+   },
+   "2015-2024": {
+    "swing_ppm": 18.46,
+    "peak_month": 4,
+    "trough_month": 8
+   }
+  },
+  "Mauna Loa 20N": {
+   "1976-1985": {
+    "swing_ppm": 6.36,
+    "peak_month": 5,
+    "trough_month": 10
+   },
+   "2015-2024": {
+    "swing_ppm": 6.7,
+    "peak_month": 5,
+    "trough_month": 9
+   }
+  },
+  "South Pole 90S": {
+   "1976-1985": {
+    "swing_ppm": 0.94,
+    "peak_month": 9,
+    "trough_month": 4
+   },
+   "2015-2024": {
+    "swing_ppm": 1.27,
+    "peak_month": 9,
+    "trough_month": 3
+   }
+  }
+ }
+}

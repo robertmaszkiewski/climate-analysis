@@ -17,6 +17,12 @@ Interaktywna analiza zmian temperatury powierzchni Ziemi w **181 krajach (1940�
 - **Dzień i noc (UK, 1878 vs 2025):** najwcześniejszy rok z danymi max/min (1878, bo wtedy zaczęto mierzyć ekstrema) vs 2025. Dzień (śr. max) **+2,5 °C**, noc (śr. min) **+1,4 °C**, najmocniej zimą. Uczciwie: dwa pojedyncze lata zawierają zmienność pogodową — trwały sygnał widać w 366-letnim CET.
 - **Aktywność słoneczna (1700–2024):** plamy słoneczne szczytowały ~1950–60 (Modern Maximum) i od ~1980 są płaskie/spadają (cykl 24 w 2014 — najsłabszy od stulecia), a TSI ma w erze satelitarnej lekko ujemny trend. W tym czasie temperatura rośnie ostro. Słońce i temperatura **rozchodzą się po 1980** → to wyklucza Słońce jako przyczynę współczesnego ocieplenia.
 
+## Rozszerzenie: lasy, węgiel, lód, poziom mórz, net zero
+
+Folder [`research/`](research/) to druga część projektu, w toku. Pytanie: dokąd trafia emitowany węgiel, jak wycinka i zalesianie wpływają na CO₂ i temperaturę, co pokazują lód i poziom mórz, i co do tej pory dało net zero. Dziesięć hipotez, każda z wynikiem, który by ją obalił; dane pobierane skryptem ze źródeł pierwotnych z zapisanym pochodzeniem.
+
+**Stan: pierwsze przejście obliczeń (grudzień 2026), wyniki robocze przed recenzją.** Werdykty, liczby i ograniczenia: [research/README.md](research/README.md).
+
 ## Źródła danych
 
 | Zakres | Źródło | Okres | Uwagi |

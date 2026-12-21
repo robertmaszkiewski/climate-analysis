@@ -1,0 +1,769 @@
+{
+ "source": "Duveiller, Hooker & Cescatti 2018, Scientific Data, doi:10.1038/sdata.2018.14 (CC0); MODIS Aqua, 2008-2012",
+ "measures": "land surface temperature difference between neighbouring pixels, K; positive = cleared land warmer than forest",
+ "not_measured": [
+  "2 m air temperature",
+  "cloudy conditions",
+  "any CO2 effect",
+  "effects beyond the cleared patch"
+ ],
+ "forest_to_crops_grass_annual": {
+  "north of 50N | day": {
+   "cells": 1817.0,
+   "mean_k": 0.71,
+   "median_k": 0.52,
+   "p25_k": 0.09,
+   "p75_k": 1.07,
+   "share_warmer_pct": 78.92
+  },
+  "20N-50N | day": {
+   "cells": 1479.0,
+   "mean_k": 2.4,
+   "median_k": 2.16,
+   "p25_k": 1.34,
+   "p75_k": 3.1,
+   "share_warmer_pct": 98.99
+  },
+  "20S-20N | day": {
+   "cells": 1646.0,
+   "mean_k": 2.48,
+   "median_k": 2.48,
+   "p25_k": 1.3,
+   "p75_k": 3.48,
+   "share_warmer_pct": 97.21
+  },
+  "20S-50S | day": {
+   "cells": 376.0,
+   "mean_k": 2.98,
+   "median_k": 2.8,
+   "p25_k": 2.12,
+   "p75_k": 3.56,
+   "share_warmer_pct": 99.47
+  },
+  "north of 50N | night": {
+   "cells": 626.0,
+   "mean_k": -0.18,
+   "median_k": -0.05,
+   "p25_k": -0.52,
+   "p75_k": 0.38,
+   "share_warmer_pct": 46.01
+  },
+  "20N-50N | night": {
+   "cells": 224.0,
+   "mean_k": -0.74,
+   "median_k": -0.77,
+   "p25_k": -1.19,
+   "p75_k": -0.38,
+   "share_warmer_pct": 12.5
+  },
+  "20S-20N | night": {
+   "cells": 438.0,
+   "mean_k": 0.11,
+   "median_k": 0.06,
+   "p25_k": -0.3,
+   "p75_k": 0.46,
+   "share_warmer_pct": 54.57
+  },
+  "20S-50S | night": {
+   "cells": 8.0,
+   "mean_k": 0.32,
+   "median_k": 0.43,
+   "p25_k": -0.04,
+   "p75_k": 0.76,
+   "share_warmer_pct": 62.5
+  },
+  "north of 50N | daily_mean": {
+   "cells": 603.0,
+   "mean_k": 0.18,
+   "median_k": 0.15,
+   "p25_k": -0.12,
+   "p75_k": 0.46,
+   "share_warmer_pct": 64.51
+  },
+  "20N-50N | daily_mean": {
+   "cells": 220.0,
+   "mean_k": 0.61,
+   "median_k": 0.52,
+   "p25_k": 0.19,
+   "p75_k": 0.84,
+   "share_warmer_pct": 85.91
+  },
+  "20S-20N | daily_mean": {
+   "cells": 427.0,
+   "mean_k": 1.01,
+   "median_k": 0.89,
+   "p25_k": 0.35,
+   "p75_k": 1.58,
+   "share_warmer_pct": 90.63
+  },
+  "20S-50S | daily_mean": {
+   "cells": 7.0,
+   "mean_k": 1.16,
+   "median_k": 1.15,
+   "p25_k": 1.02,
+   "p75_k": 1.83,
+   "share_warmer_pct": 85.71
+  }
+ },
+ "forest_to_crops_grass_annual_four_ways": {
+  "north of 50N | day": {
+   "lowest_k": 0.71,
+   "highest_k": 0.81,
+   "all_12_months_by_area": [
+    0.71,
+    1817
+   ],
+   "all_12_months_by_pixel_pairs": [
+    0.81,
+    1817
+   ],
+   "at_least_6_months_by_area": [
+    0.73,
+    2133
+   ],
+   "monthly_band_means": [
+    0.74,
+    2057
+   ]
+  },
+  "20N-50N | day": {
+   "lowest_k": 2.14,
+   "highest_k": 2.71,
+   "all_12_months_by_area": [
+    2.4,
+    1479
+   ],
+   "all_12_months_by_pixel_pairs": [
+    2.14,
+    1479
+   ],
+   "at_least_6_months_by_area": [
+    2.71,
+    1943
+   ],
+   "monthly_band_means": [
+    2.68,
+    1834
+   ]
+  },
+  "20S-20N | day": {
+   "lowest_k": 2.37,
+   "highest_k": 2.66,
+   "all_12_months_by_area": [
+    2.48,
+    1646
+   ],
+   "all_12_months_by_pixel_pairs": [
+    2.37,
+    1646
+   ],
+   "at_least_6_months_by_area": [
+    2.66,
+    1948
+   ],
+   "monthly_band_means": [
+    2.64,
+    1874
+   ]
+  },
+  "20S-50S | day": {
+   "lowest_k": 2.86,
+   "highest_k": 3.17,
+   "all_12_months_by_area": [
+    2.98,
+    376
+   ],
+   "all_12_months_by_pixel_pairs": [
+    2.86,
+    376
+   ],
+   "at_least_6_months_by_area": [
+    3.17,
+    525
+   ],
+   "monthly_band_means": [
+    3.15,
+    478
+   ]
+  },
+  "north of 50N | night": {
+   "lowest_k": -0.59,
+   "highest_k": -0.18,
+   "all_12_months_by_area": [
+    -0.18,
+    626
+   ],
+   "all_12_months_by_pixel_pairs": [
+    -0.24,
+    626
+   ],
+   "at_least_6_months_by_area": [
+    -0.59,
+    1886
+   ],
+   "monthly_band_means": [
+    -0.54,
+    1234
+   ]
+  },
+  "20N-50N | night": {
+   "lowest_k": -0.79,
+   "highest_k": -0.45,
+   "all_12_months_by_area": [
+    -0.74,
+    224
+   ],
+   "all_12_months_by_pixel_pairs": [
+    -0.79,
+    224
+   ],
+   "at_least_6_months_by_area": [
+    -0.47,
+    968
+   ],
+   "monthly_band_means": [
+    -0.45,
+    786
+   ]
+  },
+  "20S-20N | night": {
+   "lowest_k": 0.04,
+   "highest_k": 0.16,
+   "all_12_months_by_area": [
+    0.11,
+    438
+   ],
+   "all_12_months_by_pixel_pairs": [
+    0.04,
+    438
+   ],
+   "at_least_6_months_by_area": [
+    0.14,
+    1394
+   ],
+   "monthly_band_means": [
+    0.16,
+    1102
+   ]
+  },
+  "20S-50S | night": {
+   "lowest_k": -0.09,
+   "highest_k": 0.5,
+   "all_12_months_by_area": [
+    0.32,
+    8
+   ],
+   "all_12_months_by_pixel_pairs": [
+    0.5,
+    8
+   ],
+   "at_least_6_months_by_area": [
+    0.06,
+    90
+   ],
+   "monthly_band_means": [
+    -0.09,
+    39
+   ]
+  },
+  "north of 50N | daily_mean": {
+   "lowest_k": -0.05,
+   "highest_k": 0.18,
+   "all_12_months_by_area": [
+    0.18,
+    603
+   ],
+   "all_12_months_by_pixel_pairs": [
+    0.18,
+    603
+   ],
+   "at_least_6_months_by_area": [
+    -0.05,
+    1854
+   ],
+   "monthly_band_means": [
+    0.03,
+    1227
+   ]
+  },
+  "20N-50N | daily_mean": {
+   "lowest_k": 0.54,
+   "highest_k": 0.81,
+   "all_12_months_by_area": [
+    0.61,
+    220
+   ],
+   "all_12_months_by_pixel_pairs": [
+    0.54,
+    220
+   ],
+   "at_least_6_months_by_area": [
+    0.81,
+    950
+   ],
+   "monthly_band_means": [
+    0.81,
+    763
+   ]
+  },
+  "20S-20N | daily_mean": {
+   "lowest_k": 0.91,
+   "highest_k": 1.16,
+   "all_12_months_by_area": [
+    1.01,
+    427
+   ],
+   "all_12_months_by_pixel_pairs": [
+    0.91,
+    427
+   ],
+   "at_least_6_months_by_area": [
+    1.14,
+    1377
+   ],
+   "monthly_band_means": [
+    1.16,
+    1081
+   ]
+  },
+  "20S-50S | daily_mean": {
+   "lowest_k": 1.16,
+   "highest_k": 1.72,
+   "all_12_months_by_area": [
+    1.16,
+    7
+   ],
+   "all_12_months_by_pixel_pairs": [
+    1.4,
+    7
+   ],
+   "at_least_6_months_by_area": [
+    1.72,
+    89
+   ],
+   "monthly_band_means": [
+    1.4,
+    38
+   ]
+  }
+ },
+ "forest_to_crops_grass_dec_feb": {
+  "north of 50N | day": {
+   "cells": 2005.0,
+   "mean_k": -0.38,
+   "median_k": -0.38,
+   "p25_k": -1.12,
+   "p75_k": 0.51,
+   "share_warmer_pct": 38.35
+  },
+  "20N-50N | day": {
+   "cells": 1706.0,
+   "mean_k": 1.58,
+   "median_k": 1.22,
+   "p25_k": 0.21,
+   "p75_k": 2.66,
+   "share_warmer_pct": 79.31
+  },
+  "20S-20N | day": {
+   "cells": 1819.0,
+   "mean_k": 2.45,
+   "median_k": 2.17,
+   "p25_k": 1.17,
+   "p75_k": 3.52,
+   "share_warmer_pct": 94.94
+  },
+  "20S-50S | day": {
+   "cells": 465.0,
+   "mean_k": 3.66,
+   "median_k": 3.35,
+   "p25_k": 2.27,
+   "p75_k": 4.95,
+   "share_warmer_pct": 98.49
+  },
+  "north of 50N | night": {
+   "cells": 1578.0,
+   "mean_k": -0.56,
+   "median_k": -0.48,
+   "p25_k": -1.33,
+   "p75_k": 0.53,
+   "share_warmer_pct": 37.07
+  },
+  "20N-50N | night": {
+   "cells": 854.0,
+   "mean_k": -0.87,
+   "median_k": -0.8,
+   "p25_k": -1.55,
+   "p75_k": -0.18,
+   "share_warmer_pct": 17.8
+  },
+  "20S-20N | night": {
+   "cells": 939.0,
+   "mean_k": 0.07,
+   "median_k": 0.06,
+   "p25_k": -0.34,
+   "p75_k": 0.51,
+   "share_warmer_pct": 54.42
+  },
+  "20S-50S | night": {
+   "cells": 120.0,
+   "mean_k": 0.07,
+   "median_k": 0.02,
+   "p25_k": -0.38,
+   "p75_k": 0.43,
+   "share_warmer_pct": 51.67
+  },
+  "north of 50N | daily_mean": {
+   "cells": 1545.0,
+   "mean_k": -0.42,
+   "median_k": -0.4,
+   "p25_k": -1.09,
+   "p75_k": 0.49,
+   "share_warmer_pct": 36.76
+  },
+  "20N-50N | daily_mean": {
+   "cells": 829.0,
+   "mean_k": -0.09,
+   "median_k": -0.15,
+   "p25_k": -0.7,
+   "p75_k": 0.45,
+   "share_warmer_pct": 42.58
+  },
+  "20S-20N | daily_mean": {
+   "cells": 930.0,
+   "mean_k": 1.08,
+   "median_k": 0.96,
+   "p25_k": 0.44,
+   "p75_k": 1.65,
+   "share_warmer_pct": 88.92
+  },
+  "20S-50S | daily_mean": {
+   "cells": 116.0,
+   "mean_k": 1.71,
+   "median_k": 1.61,
+   "p25_k": 1.11,
+   "p75_k": 2.22,
+   "share_warmer_pct": 95.69
+  }
+ },
+ "forest_to_crops_grass_jun_aug": {
+  "north of 50N | day": {
+   "cells": 2040.0,
+   "mean_k": 1.76,
+   "median_k": 1.34,
+   "p25_k": 0.42,
+   "p75_k": 2.45,
+   "share_warmer_pct": 84.71
+  },
+  "20N-50N | day": {
+   "cells": 1772.0,
+   "mean_k": 3.16,
+   "median_k": 2.69,
+   "p25_k": 1.77,
+   "p75_k": 4.26,
+   "share_warmer_pct": 97.8
+  },
+  "20S-20N | day": {
+   "cells": 1846.0,
+   "mean_k": 2.73,
+   "median_k": 2.45,
+   "p25_k": 1.25,
+   "p75_k": 3.99,
+   "share_warmer_pct": 96.86
+  },
+  "20S-50S | day": {
+   "cells": 455.0,
+   "mean_k": 2.44,
+   "median_k": 2.08,
+   "p25_k": 1.29,
+   "p75_k": 3.09,
+   "share_warmer_pct": 97.58
+  },
+  "north of 50N | night": {
+   "cells": 896.0,
+   "mean_k": -0.39,
+   "median_k": -0.33,
+   "p25_k": -0.74,
+   "p75_k": 0.04,
+   "share_warmer_pct": 27.23
+  },
+  "20N-50N | night": {
+   "cells": 645.0,
+   "mean_k": -0.01,
+   "median_k": -0.02,
+   "p25_k": -0.69,
+   "p75_k": 0.48,
+   "share_warmer_pct": 49.15
+  },
+  "20S-20N | night": {
+   "cells": 964.0,
+   "mean_k": 0.16,
+   "median_k": 0.08,
+   "p25_k": -0.35,
+   "p75_k": 0.61,
+   "share_warmer_pct": 54.77
+  },
+  "20S-50S | night": {
+   "cells": 20.0,
+   "mean_k": -0.17,
+   "median_k": -0.13,
+   "p25_k": -0.29,
+   "p75_k": 0.1,
+   "share_warmer_pct": 40.0
+  },
+  "north of 50N | daily_mean": {
+   "cells": 874.0,
+   "mean_k": 0.39,
+   "median_k": 0.24,
+   "p25_k": -0.13,
+   "p75_k": 0.73,
+   "share_warmer_pct": 66.59
+  },
+  "20N-50N | daily_mean": {
+   "cells": 627.0,
+   "mean_k": 1.23,
+   "median_k": 1.15,
+   "p25_k": 0.78,
+   "p75_k": 1.61,
+   "share_warmer_pct": 96.17
+  },
+  "20S-20N | daily_mean": {
+   "cells": 946.0,
+   "mean_k": 1.05,
+   "median_k": 0.92,
+   "p25_k": 0.4,
+   "p75_k": 1.63,
+   "share_warmer_pct": 89.96
+  },
+  "20S-50S | daily_mean": {
+   "cells": 17.0,
+   "mean_k": 0.96,
+   "median_k": 0.87,
+   "p25_k": 0.72,
+   "p75_k": 1.22,
+   "share_warmer_pct": 88.24
+  }
+ },
+ "other_transitions_annual_daily_mean_k": {
+  "forest -> shrubland": {
+   "north of 50N": 0.16,
+   "20N-50N": 0.05,
+   "20S-20N": 1.62,
+   "20S-50S": NaN
+  },
+  "forest -> savanna": {
+   "north of 50N": -0.07,
+   "20N-50N": 0.08,
+   "20S-20N": 1.32,
+   "20S-50S": 1.44
+  }
+ },
+ "profile_10deg_annual": [
+  {
+   "lat_from": -50,
+   "lat_to": -40,
+   "day_mean_k": 2.25,
+   "day_cells": 10,
+   "night_mean_k": -0.1,
+   "night_cells": 1,
+   "daily_mean_mean_k": NaN,
+   "daily_mean_cells": 0
+  },
+  {
+   "lat_from": -40,
+   "lat_to": -30,
+   "day_mean_k": 2.83,
+   "day_cells": 108,
+   "night_mean_k": -0.02,
+   "night_cells": 1,
+   "daily_mean_mean_k": 1.15,
+   "daily_mean_cells": 1
+  },
+  {
+   "lat_from": -30,
+   "lat_to": -20,
+   "day_mean_k": 3.06,
+   "day_cells": 258,
+   "night_mean_k": 0.43,
+   "night_cells": 6,
+   "daily_mean_mean_k": 1.16,
+   "daily_mean_cells": 6
+  },
+  {
+   "lat_from": -20,
+   "lat_to": -10,
+   "day_mean_k": 3.26,
+   "day_cells": 441,
+   "night_mean_k": 0.28,
+   "night_cells": 30,
+   "daily_mean_mean_k": 1.64,
+   "daily_mean_cells": 28
+  },
+  {
+   "lat_from": -10,
+   "lat_to": 0,
+   "day_mean_k": 2.06,
+   "day_cells": 590,
+   "night_mean_k": -0.09,
+   "night_cells": 133,
+   "daily_mean_mean_k": 0.63,
+   "daily_mean_cells": 133
+  },
+  {
+   "lat_from": 0,
+   "lat_to": 10,
+   "day_mean_k": 1.83,
+   "day_cells": 387,
+   "night_mean_k": 0.12,
+   "night_cells": 220,
+   "daily_mean_mean_k": 1.05,
+   "daily_mean_cells": 216
+  },
+  {
+   "lat_from": 10,
+   "lat_to": 20,
+   "day_mean_k": 3.2,
+   "day_cells": 228,
+   "night_mean_k": 0.45,
+   "night_cells": 55,
+   "daily_mean_mean_k": 1.55,
+   "daily_mean_cells": 50
+  },
+  {
+   "lat_from": 20,
+   "lat_to": 30,
+   "day_mean_k": 2.92,
+   "day_cells": 354,
+   "night_mean_k": 0.3,
+   "night_cells": 18,
+   "daily_mean_mean_k": 1.63,
+   "daily_mean_cells": 18
+  },
+  {
+   "lat_from": 30,
+   "lat_to": 40,
+   "day_mean_k": 2.38,
+   "day_cells": 382,
+   "night_mean_k": 0.3,
+   "night_cells": 3,
+   "daily_mean_mean_k": 1.68,
+   "daily_mean_cells": 3
+  },
+  {
+   "lat_from": 40,
+   "lat_to": 50,
+   "day_mean_k": 2.09,
+   "day_cells": 743,
+   "night_mean_k": -0.89,
+   "night_cells": 203,
+   "daily_mean_mean_k": 0.46,
+   "daily_mean_cells": 199
+  },
+  {
+   "lat_from": 50,
+   "lat_to": 60,
+   "day_mean_k": 1.0,
+   "day_cells": 1068,
+   "night_mean_k": -0.72,
+   "night_cells": 167,
+   "daily_mean_mean_k": 0.21,
+   "daily_mean_cells": 162
+  },
+  {
+   "lat_from": 60,
+   "lat_to": 70,
+   "day_mean_k": 0.16,
+   "day_cells": 636,
+   "night_mean_k": 0.12,
+   "night_cells": 347,
+   "daily_mean_mean_k": 0.18,
+   "daily_mean_cells": 332
+  }
+ ],
+ "northern_latitude_where_daily_mean_effect_changes_sign": null,
+ "claim_to_test_li_2015": [
+  {
+   "band": "north of 50N",
+   "quantity": "day",
+   "this_file_mean_k": 0.71,
+   "li_2015_k": -0.51,
+   "same_sign": false
+  },
+  {
+   "band": "north of 50N",
+   "quantity": "night",
+   "this_file_mean_k": -0.18,
+   "li_2015_k": -1.08,
+   "same_sign": true
+  },
+  {
+   "band": "north of 50N",
+   "quantity": "daily_mean",
+   "this_file_mean_k": 0.18,
+   "li_2015_k": -0.79,
+   "same_sign": false
+  },
+  {
+   "band": "20N-50N",
+   "quantity": "day",
+   "this_file_mean_k": 2.4,
+   "li_2015_k": 1.82,
+   "same_sign": true
+  },
+  {
+   "band": "20N-50N",
+   "quantity": "night",
+   "this_file_mean_k": -0.74,
+   "li_2015_k": -1.29,
+   "same_sign": true
+  },
+  {
+   "band": "20N-50N",
+   "quantity": "daily_mean",
+   "this_file_mean_k": 0.61,
+   "li_2015_k": 0.27,
+   "same_sign": true
+  },
+  {
+   "band": "20S-20N",
+   "quantity": "day",
+   "this_file_mean_k": 2.48,
+   "li_2015_k": 4.4,
+   "same_sign": true
+  },
+  {
+   "band": "20S-20N",
+   "quantity": "night",
+   "this_file_mean_k": 0.11,
+   "li_2015_k": 0.42,
+   "same_sign": true
+  },
+  {
+   "band": "20S-20N",
+   "quantity": "daily_mean",
+   "this_file_mean_k": 1.01,
+   "li_2015_k": 2.41,
+   "same_sign": true
+  },
+  {
+   "band": "20S-50S",
+   "quantity": "day",
+   "this_file_mean_k": 2.98,
+   "li_2015_k": 3.02,
+   "same_sign": true
+  },
+  {
+   "band": "20S-50S",
+   "quantity": "night",
+   "this_file_mean_k": 0.32,
+   "li_2015_k": -1.08,
+   "same_sign": false
+  },
+  {
+   "band": "20S-50S",
+   "quantity": "daily_mean",
+   "this_file_mean_k": 1.16,
+   "li_2015_k": 0.97,
+   "same_sign": true
+  }
+ ]
+}

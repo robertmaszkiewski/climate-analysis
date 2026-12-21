@@ -1,0 +1,109 @@
+transition,code,quantity,season,band,cells,mean_k,median_k,p25_k,p75_k,share_warmer_pct
+forest -> crops/grass,13,day,annual,north of 50N,1817,0.714,0.521,0.094,1.066,78.921
+forest -> crops/grass,13,day,annual,20N-50N,1479,2.398,2.158,1.343,3.101,98.986
+forest -> crops/grass,13,day,annual,20S-20N,1646,2.478,2.48,1.3,3.475,97.205
+forest -> crops/grass,13,day,annual,20S-50S,376,2.979,2.8,2.117,3.557,99.468
+forest -> crops/grass,13,day,dec_feb,north of 50N,2005,-0.38,-0.379,-1.12,0.513,38.354
+forest -> crops/grass,13,day,dec_feb,20N-50N,1706,1.577,1.217,0.206,2.658,79.308
+forest -> crops/grass,13,day,dec_feb,20S-20N,1819,2.447,2.174,1.168,3.522,94.942
+forest -> crops/grass,13,day,dec_feb,20S-50S,465,3.658,3.347,2.274,4.947,98.495
+forest -> crops/grass,13,day,jun_aug,north of 50N,2040,1.764,1.336,0.421,2.446,84.706
+forest -> crops/grass,13,day,jun_aug,20N-50N,1772,3.161,2.687,1.772,4.264,97.799
+forest -> crops/grass,13,day,jun_aug,20S-20N,1846,2.726,2.453,1.252,3.992,96.858
+forest -> crops/grass,13,day,jun_aug,20S-50S,455,2.439,2.085,1.285,3.089,97.582
+forest -> crops/grass,13,night,annual,north of 50N,626,-0.179,-0.049,-0.523,0.383,46.006
+forest -> crops/grass,13,night,annual,20N-50N,224,-0.744,-0.765,-1.19,-0.383,12.5
+forest -> crops/grass,13,night,annual,20S-20N,438,0.106,0.06,-0.3,0.46,54.566
+forest -> crops/grass,13,night,annual,20S-50S,8,0.323,0.427,-0.042,0.758,62.5
+forest -> crops/grass,13,night,dec_feb,north of 50N,1578,-0.56,-0.477,-1.326,0.528,37.072
+forest -> crops/grass,13,night,dec_feb,20N-50N,854,-0.872,-0.795,-1.545,-0.182,17.799
+forest -> crops/grass,13,night,dec_feb,20S-20N,939,0.075,0.063,-0.342,0.511,54.42
+forest -> crops/grass,13,night,dec_feb,20S-50S,120,0.066,0.024,-0.378,0.425,51.667
+forest -> crops/grass,13,night,jun_aug,north of 50N,896,-0.393,-0.332,-0.744,0.036,27.232
+forest -> crops/grass,13,night,jun_aug,20N-50N,645,-0.012,-0.025,-0.694,0.479,49.147
+forest -> crops/grass,13,night,jun_aug,20S-20N,964,0.164,0.079,-0.346,0.606,54.772
+forest -> crops/grass,13,night,jun_aug,20S-50S,20,-0.174,-0.135,-0.291,0.096,40.0
+forest -> crops/grass,13,daily_mean,annual,north of 50N,603,0.177,0.15,-0.117,0.464,64.511
+forest -> crops/grass,13,daily_mean,annual,20N-50N,220,0.609,0.515,0.192,0.843,85.909
+forest -> crops/grass,13,daily_mean,annual,20S-20N,427,1.011,0.891,0.353,1.584,90.632
+forest -> crops/grass,13,daily_mean,annual,20S-50S,7,1.16,1.152,1.016,1.829,85.714
+forest -> crops/grass,13,daily_mean,dec_feb,north of 50N,1545,-0.424,-0.404,-1.089,0.491,36.764
+forest -> crops/grass,13,daily_mean,dec_feb,20N-50N,829,-0.09,-0.148,-0.698,0.445,42.581
+forest -> crops/grass,13,daily_mean,dec_feb,20S-20N,930,1.079,0.958,0.443,1.647,88.925
+forest -> crops/grass,13,daily_mean,dec_feb,20S-50S,116,1.713,1.605,1.112,2.225,95.69
+forest -> crops/grass,13,daily_mean,jun_aug,north of 50N,874,0.393,0.24,-0.126,0.731,66.59
+forest -> crops/grass,13,daily_mean,jun_aug,20N-50N,627,1.234,1.147,0.78,1.612,96.172
+forest -> crops/grass,13,daily_mean,jun_aug,20S-20N,946,1.052,0.92,0.403,1.627,89.958
+forest -> crops/grass,13,daily_mean,jun_aug,20S-50S,17,0.96,0.873,0.722,1.221,88.235
+forest -> shrubland,12,day,annual,north of 50N,1616,0.191,0.151,-0.261,0.579,60.644
+forest -> shrubland,12,day,annual,20N-50N,349,2.732,2.319,0.78,4.602,90.258
+forest -> shrubland,12,day,annual,20S-20N,765,2.561,2.508,1.54,3.615,95.033
+forest -> shrubland,12,day,annual,20S-50S,298,2.349,2.287,1.415,3.304,96.644
+forest -> shrubland,12,day,dec_feb,north of 50N,1789,0.15,0.097,-0.626,1.022,53.549
+forest -> shrubland,12,day,dec_feb,20N-50N,470,1.785,1.472,0.097,3.224,75.745
+forest -> shrubland,12,day,dec_feb,20S-20N,906,2.374,2.252,1.266,3.443,91.28
+forest -> shrubland,12,day,dec_feb,20S-50S,368,2.872,2.712,1.434,4.234,92.663
+forest -> shrubland,12,day,jun_aug,north of 50N,1830,0.801,0.576,-0.199,1.503,69.672
+forest -> shrubland,12,day,jun_aug,20N-50N,454,3.674,3.624,1.25,6.265,88.767
+forest -> shrubland,12,day,jun_aug,20S-20N,942,3.005,2.912,1.538,4.401,92.781
+forest -> shrubland,12,day,jun_aug,20S-50S,362,1.914,1.717,0.926,2.773,90.884
+forest -> shrubland,12,night,annual,north of 50N,949,0.16,0.123,-0.29,0.586,57.429
+forest -> shrubland,12,night,annual,20N-50N,34,-0.62,-0.618,-1.102,-0.176,11.765
+forest -> shrubland,12,night,annual,20S-20N,68,0.314,0.316,-0.001,0.736,75.0
+forest -> shrubland,12,night,annual,20S-50S,0,,,,,
+forest -> shrubland,12,night,dec_feb,north of 50N,1531,0.37,0.348,-0.449,1.375,62.051
+forest -> shrubland,12,night,dec_feb,20N-50N,130,-0.988,-0.956,-1.891,-0.182,23.077
+forest -> shrubland,12,night,dec_feb,20S-20N,349,0.329,0.367,-0.099,0.786,70.487
+forest -> shrubland,12,night,dec_feb,20S-50S,77,-0.197,-0.119,-0.645,0.247,40.26
+forest -> shrubland,12,night,jun_aug,north of 50N,1220,-0.043,-0.058,-0.549,0.425,46.148
+forest -> shrubland,12,night,jun_aug,20N-50N,94,-0.32,-0.301,-1.024,0.244,31.915
+forest -> shrubland,12,night,jun_aug,20S-20N,231,0.304,0.308,-0.253,0.811,65.368
+forest -> shrubland,12,night,jun_aug,20S-50S,7,-0.746,-0.622,-0.85,-0.23,28.571
+forest -> shrubland,12,daily_mean,annual,north of 50N,916,0.16,0.122,-0.15,0.445,61.026
+forest -> shrubland,12,daily_mean,annual,20N-50N,30,0.048,-0.033,-0.359,0.356,46.667
+forest -> shrubland,12,daily_mean,annual,20S-20N,65,1.622,1.543,1.061,1.991,96.923
+forest -> shrubland,12,daily_mean,annual,20S-50S,0,,,,,
+forest -> shrubland,12,daily_mean,dec_feb,north of 50N,1499,0.288,0.24,-0.444,1.08,58.239
+forest -> shrubland,12,daily_mean,dec_feb,20N-50N,123,-0.471,-0.613,-1.233,0.225,29.268
+forest -> shrubland,12,daily_mean,dec_feb,20S-20N,344,1.333,1.305,0.722,1.814,94.767
+forest -> shrubland,12,daily_mean,dec_feb,20S-50S,74,1.41,1.489,0.977,1.926,90.541
+forest -> shrubland,12,daily_mean,jun_aug,north of 50N,1208,0.286,0.256,-0.158,0.644,65.646
+forest -> shrubland,12,daily_mean,jun_aug,20N-50N,94,0.373,0.33,-0.102,0.855,69.149
+forest -> shrubland,12,daily_mean,jun_aug,20S-20N,222,1.358,1.38,0.626,2.093,89.189
+forest -> shrubland,12,daily_mean,jun_aug,20S-50S,5,-0.401,-0.209,-0.921,0.116,40.0
+forest -> savanna,14,day,annual,north of 50N,2141,0.285,0.186,-0.234,0.625,61.326
+forest -> savanna,14,day,annual,20N-50N,411,1.125,1.048,0.282,1.841,80.535
+forest -> savanna,14,day,annual,20S-20N,993,1.952,1.94,1.182,2.701,92.951
+forest -> savanna,14,day,annual,20S-50S,256,1.837,1.731,0.824,2.731,89.844
+forest -> savanna,14,day,dec_feb,north of 50N,2391,-0.137,-0.125,-0.903,0.692,45.462
+forest -> savanna,14,day,dec_feb,20N-50N,508,0.76,0.449,-0.464,1.776,61.22
+forest -> savanna,14,day,dec_feb,20S-20N,1122,1.847,1.655,0.781,2.916,87.522
+forest -> savanna,14,day,dec_feb,20S-50S,325,2.234,2.233,0.649,3.716,85.846
+forest -> savanna,14,day,jun_aug,north of 50N,2513,0.974,0.76,-0.024,1.711,74.333
+forest -> savanna,14,day,jun_aug,20N-50N,631,1.566,1.466,0.215,2.811,77.655
+forest -> savanna,14,day,jun_aug,20S-20N,1162,2.05,1.942,0.765,3.281,88.382
+forest -> savanna,14,day,jun_aug,20S-50S,312,1.463,1.146,0.413,2.235,83.974
+forest -> savanna,14,night,annual,north of 50N,950,-0.248,-0.186,-0.592,0.171,37.263
+forest -> savanna,14,night,annual,20N-50N,87,-0.605,-0.665,-1.007,-0.116,21.839
+forest -> savanna,14,night,annual,20S-20N,137,0.181,0.137,-0.18,0.615,62.774
+forest -> savanna,14,night,annual,20S-50S,7,0.351,0.319,0.034,0.586,71.429
+forest -> savanna,14,night,dec_feb,north of 50N,1825,-0.318,-0.208,-1.115,0.664,43.178
+forest -> savanna,14,night,dec_feb,20N-50N,210,-0.705,-0.727,-1.734,0.146,28.095
+forest -> savanna,14,night,dec_feb,20S-20N,531,0.019,0.035,-0.427,0.503,51.977
+forest -> savanna,14,night,dec_feb,20S-50S,74,0.12,0.166,-0.292,0.595,56.757
+forest -> savanna,14,night,jun_aug,north of 50N,1307,-0.27,-0.235,-0.745,0.206,35.578
+forest -> savanna,14,night,jun_aug,20N-50N,220,-0.48,-0.374,-1.125,0.21,33.182
+forest -> savanna,14,night,jun_aug,20S-20N,435,0.081,0.019,-0.414,0.549,51.494
+forest -> savanna,14,night,jun_aug,20S-50S,22,-0.277,-0.156,-0.668,0.167,40.909
+forest -> savanna,14,daily_mean,annual,north of 50N,921,-0.068,-0.067,-0.357,0.237,42.78
+forest -> savanna,14,daily_mean,annual,20N-50N,80,0.079,0.015,-0.274,0.397,52.5
+forest -> savanna,14,daily_mean,annual,20S-20N,130,1.323,1.321,0.683,1.783,97.692
+forest -> savanna,14,daily_mean,annual,20S-50S,6,1.439,1.772,0.794,2.225,83.333
+forest -> savanna,14,daily_mean,dec_feb,north of 50N,1775,-0.188,-0.126,-0.806,0.508,44.394
+forest -> savanna,14,daily_mean,dec_feb,20N-50N,193,-0.414,-0.435,-1.133,0.247,33.161
+forest -> savanna,14,daily_mean,dec_feb,20S-20N,520,0.964,0.87,0.414,1.447,90.192
+forest -> savanna,14,daily_mean,dec_feb,20S-50S,70,1.497,1.466,0.675,2.136,91.429
+forest -> savanna,14,daily_mean,jun_aug,north of 50N,1285,0.265,0.193,-0.217,0.618,62.49
+forest -> savanna,14,daily_mean,jun_aug,20N-50N,217,0.139,0.24,-0.357,0.791,60.369
+forest -> savanna,14,daily_mean,jun_aug,20S-20N,425,0.827,0.715,0.139,1.449,83.529
+forest -> savanna,14,daily_mean,jun_aug,20S-50S,18,0.677,0.335,-0.204,1.477,61.111

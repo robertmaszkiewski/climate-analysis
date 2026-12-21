@@ -1,0 +1,350 @@
+{
+ "last_year": 2025,
+ "consumption_last_year": 2024,
+ "gdp_last_year": 2022,
+ "targets": {
+  "countries_matched": 193,
+  "by_status_and_horizon": {
+   "Achieved (self-declared), long-term (2040+)": {
+    "countries": 3.0,
+    "share_of_world_co2_pct": 0.0,
+    "change_since_2015_mt": -0.3,
+    "change_since_2015_pct": -3.1,
+    "emissions_falling": 0.0,
+    "emissions_still_rising": 0.0,
+    "median_peak_year_of_falling": NaN
+   },
+   "Declaration / pledge, before 2040": {
+    "countries": 3.0,
+    "share_of_world_co2_pct": 0.1,
+    "change_since_2015_mt": 12.3,
+    "change_since_2015_pct": 81.8,
+    "emissions_falling": 0.0,
+    "emissions_still_rising": 2.0,
+    "median_peak_year_of_falling": NaN
+   },
+   "Declaration / pledge, long-term (2040+)": {
+    "countries": 17.0,
+    "share_of_world_co2_pct": 5.0,
+    "change_since_2015_mt": 428.5,
+    "change_since_2015_pct": 28.0,
+    "emissions_falling": 4.0,
+    "emissions_still_rising": 5.0,
+    "median_peak_year_of_falling": 2009.5
+   },
+   "In law, before 2040": {
+    "countries": 2.0,
+    "share_of_world_co2_pct": 0.1,
+    "change_since_2015_mt": -9.1,
+    "change_since_2015_pct": -15.4,
+    "emissions_falling": 1.0,
+    "emissions_still_rising": 1.0,
+    "median_peak_year_of_falling": 2003.0
+   },
+   "In law, long-term (2040+)": {
+    "countries": 34.0,
+    "share_of_world_co2_pct": 16.4,
+    "change_since_2015_mt": -735.7,
+    "change_since_2015_pct": -10.3,
+    "emissions_falling": 24.0,
+    "emissions_still_rising": 2.0,
+    "median_peak_year_of_falling": 1988.5
+   },
+   "In policy document, before 2040": {
+    "countries": 43.0,
+    "share_of_world_co2_pct": 7.0,
+    "change_since_2015_mt": 430.8,
+    "change_since_2015_pct": 18.8,
+    "emissions_falling": 8.0,
+    "emissions_still_rising": 16.0,
+    "median_peak_year_of_falling": 1989.0
+   },
+   "In policy document, long-term (2040+)": {
+    "countries": 61.0,
+    "share_of_world_co2_pct": 52.8,
+    "change_since_2015_mt": 3558.5,
+    "change_since_2015_pct": 20.9,
+    "emissions_falling": 12.0,
+    "emissions_still_rising": 21.0,
+    "median_peak_year_of_falling": 1990.5
+   },
+   "No target": {
+    "countries": 5.0,
+    "share_of_world_co2_pct": 13.3,
+    "change_since_2015_mt": -301.4,
+    "change_since_2015_pct": -5.5,
+    "emissions_falling": 2.0,
+    "emissions_still_rising": 2.0,
+    "median_peak_year_of_falling": 2007.0
+   },
+   "Proposed / in discussion, before 2040": {
+    "countries": 3.0,
+    "share_of_world_co2_pct": 0.1,
+    "change_since_2015_mt": 11.6,
+    "change_since_2015_pct": 43.7,
+    "emissions_falling": 1.0,
+    "emissions_still_rising": 2.0,
+    "median_peak_year_of_falling": 2009.0
+   },
+   "Proposed / in discussion, long-term (2040+)": {
+    "countries": 22.0,
+    "share_of_world_co2_pct": 1.2,
+    "change_since_2015_mt": 71.4,
+    "change_since_2015_pct": 18.2,
+    "emissions_falling": 3.0,
+    "emissions_still_rising": 4.0,
+    "median_peak_year_of_falling": 2011.0
+   }
+  },
+  "largest_emitters_with_long_term_target_in_law": {
+   "Russia": {
+    "peak_year": 1989.0,
+    "change_since_peak_pct": -28.5,
+    "share_of_world_pct": 4.5,
+    "status": "falling (>=10% below a peak 10+ yrs ago)"
+   },
+   "South Korea": {
+    "peak_year": 2018.0,
+    "change_since_peak_pct": -11.0,
+    "share_of_world_pct": 1.5,
+    "status": "in between"
+   },
+   "Germany": {
+    "peak_year": 1979.0,
+    "change_since_peak_pct": -47.8,
+    "share_of_world_pct": 1.5,
+    "status": "falling (>=10% below a peak 10+ yrs ago)"
+   },
+   "Canada": {
+    "peak_year": 2007.0,
+    "change_since_peak_pct": -6.2,
+    "share_of_world_pct": 1.4,
+    "status": "in between"
+   },
+   "Australia": {
+    "peak_year": 2018.0,
+    "change_since_peak_pct": -7.6,
+    "share_of_world_pct": 1.0,
+    "status": "in between"
+   },
+   "United Kingdom": {
+    "peak_year": 1972.0,
+    "change_since_peak_pct": -52.8,
+    "share_of_world_pct": 0.8,
+    "status": "falling (>=10% below a peak 10+ yrs ago)"
+   },
+   "Italy": {
+    "peak_year": 2005.0,
+    "change_since_peak_pct": -39.8,
+    "share_of_world_pct": 0.8,
+    "status": "falling (>=10% below a peak 10+ yrs ago)"
+   },
+   "Kazakhstan": {
+    "peak_year": 2017.0,
+    "change_since_peak_pct": -6.6,
+    "share_of_world_pct": 0.8,
+    "status": "in between"
+   },
+   "France": {
+    "peak_year": 1973.0,
+    "change_since_peak_pct": -50.5,
+    "share_of_world_pct": 0.7,
+    "status": "falling (>=10% below a peak 10+ yrs ago)"
+   },
+   "Spain": {
+    "peak_year": 2006.0,
+    "change_since_peak_pct": -42.3,
+    "share_of_world_pct": 0.5,
+    "status": "falling (>=10% below a peak 10+ yrs ago)"
+   },
+   "Ukraine": {
+    "peak_year": 1986.0,
+    "change_since_peak_pct": -81.2,
+    "share_of_world_pct": 0.4,
+    "status": "falling (>=10% below a peak 10+ yrs ago)"
+   },
+   "Nigeria": {
+    "peak_year": 2025.0,
+    "change_since_peak_pct": -2.9,
+    "share_of_world_pct": 0.4,
+    "status": "still rising (peak in last 3 yrs)"
+   }
+  },
+  "in_law_long_term_peak_before_2015": 24,
+  "in_law_long_term_with_peak": 31
+ },
+ "world_fossil_gtco2": {
+  "1990": 22.78,
+  "2000": 25.51,
+  "2010": 33.32,
+  "2015": 35.49,
+  "2019": 37.06,
+  "2020": 35.1,
+  "2021": 36.89,
+  "2025": 39.0
+ },
+ "world_change_since_2015_pct": 9.9,
+ "status_counts": {
+  "falling (>=10% below a peak 10+ yrs ago)": {
+   "countries": 56,
+   "share_of_world_pct": 29.3
+  },
+  "in between": {
+   "countries": 23,
+   "share_of_world_pct": 13.8
+  },
+  "still rising (peak in last 3 yrs)": {
+   "countries": 55,
+   "share_of_world_pct": 53.4
+  }
+ },
+ "since_2015_mt": {
+  "sum_of_cuts": -1819.0,
+  "sum_of_increases": 5226.0,
+  "international_transport_and_residual": 102.0,
+  "world_net": 3509.0
+ },
+ "biggest_cuts_since_2015": {
+  "United States": -331.0,
+  "Japan": -258.0,
+  "Germany": -225.0,
+  "United Kingdom": -103.0,
+  "Ukraine": -85.0,
+  "Venezuela": -79.0,
+  "France": -77.0,
+  "Italy": -66.0,
+  "Spain": -56.0,
+  "South Korea": -54.0
+ },
+ "biggest_increases_since_2015": {
+  "China": 2476.0,
+  "India": 973.0,
+  "Indonesia": 273.0,
+  "Iran": 217.0,
+  "Vietnam": 157.0,
+  "Russia": 129.0,
+  "Turkey": 96.0,
+  "Iraq": 91.0,
+  "Malaysia": 69.0,
+  "Pakistan": 66.0
+ },
+ "produced_vs_consumed": {
+  "United Kingdom": {
+   "produced_1990": 601.9,
+   "produced_last": 317.5,
+   "produced_change_pct": -47.2,
+   "consumed_1990": 666.6,
+   "consumed_last": 494.2,
+   "consumed_change_pct": -25.9,
+   "net_imported_share_of_consumed_pct": 35.8
+  },
+  "Germany": {
+   "produced_1990": 1054.8,
+   "produced_last": 573.9,
+   "produced_change_pct": -45.6,
+   "consumed_1990": 1200.5,
+   "consumed_last": 756.2,
+   "consumed_change_pct": -37.0,
+   "net_imported_share_of_consumed_pct": 24.1
+  },
+  "France": {
+   "produced_1990": 395.7,
+   "produced_last": 261.3,
+   "produced_change_pct": -34.0,
+   "consumed_1990": 486.2,
+   "consumed_last": 398.7,
+   "consumed_change_pct": -18.0,
+   "net_imported_share_of_consumed_pct": 34.5
+  },
+  "Poland": {
+   "produced_1990": 376.3,
+   "produced_last": 278.5,
+   "produced_change_pct": -26.0,
+   "consumed_1990": 324.5,
+   "consumed_last": 277.5,
+   "consumed_change_pct": -14.5,
+   "net_imported_share_of_consumed_pct": -0.4
+  },
+  "United States": {
+   "produced_1990": 5130.0,
+   "produced_last": 4911.7,
+   "produced_change_pct": -4.3,
+   "consumed_1990": 5050.4,
+   "consumed_last": 5446.7,
+   "consumed_change_pct": 7.8,
+   "net_imported_share_of_consumed_pct": 9.8
+  },
+  "Japan": {
+   "produced_1990": 1154.2,
+   "produced_last": 969.6,
+   "produced_change_pct": -16.0,
+   "consumed_1990": 1364.9,
+   "consumed_last": 1153.1,
+   "consumed_change_pct": -15.5,
+   "net_imported_share_of_consumed_pct": 15.9
+  },
+  "China": {
+   "produced_1990": 2488.3,
+   "produced_last": 12401.1,
+   "produced_change_pct": 398.4,
+   "consumed_1990": 2365.3,
+   "consumed_last": 10892.7,
+   "consumed_change_pct": 360.5,
+   "net_imported_share_of_consumed_pct": -13.8
+  },
+  "India": {
+   "produced_1990": 584.1,
+   "produced_last": 3175.6,
+   "produced_change_pct": 443.7,
+   "consumed_1990": 589.1,
+   "consumed_last": 2659.9,
+   "consumed_change_pct": 351.5,
+   "net_imported_share_of_consumed_pct": -19.4
+  },
+  "European Union (27)": {
+   "produced_1990": 3868.6,
+   "produced_last": 2412.0,
+   "produced_change_pct": -37.7,
+   "consumed_1990": 4360.5,
+   "consumed_last": 3260.9,
+   "consumed_change_pct": -25.2,
+   "net_imported_share_of_consumed_pct": 26.0
+  }
+ },
+ "decoupling": {
+  "since": 2005,
+  "to": 2022,
+  "countries_tested": 114,
+  "gdp_up_and_produced_co2_down": 42,
+  "of_which_consumed_co2_also_down": 29,
+  "their_share_of_world_co2_pct": 24.8
+ },
+ "covid_test": {
+  "fossil_2019_gt": 37.06,
+  "fossil_2020_gt": 35.1,
+  "drop_pct": -5.3,
+  "co2_growth_ppm": {
+   "2017": 2.14,
+   "2018": 2.4,
+   "2019": 2.48,
+   "2020": 2.34,
+   "2021": 2.38,
+   "2022": 2.23
+  }
+ },
+ "stabilisation_arithmetic": {
+  "period": "2015-2024",
+  "emitted_gtc": 11.41,
+  "absorbed_by_nature_gtc": 5.85,
+  "cut_needed_to_stop_co2_rising_now_pct": 49.0
+ },
+ "co2_growth_ppm_per_yr_by_decade": {
+  "1960-1969": 0.82,
+  "1970-1979": 1.3,
+  "1980-1989": 1.59,
+  "1990-1999": 1.48,
+  "2000-2009": 1.9,
+  "2010-2019": 2.38,
+  "2016-2025": 2.53
+ }
+}

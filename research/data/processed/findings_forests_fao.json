@@ -1,0 +1,562 @@
+{
+ "countries": 236,
+ "desk_studies": 42,
+ "world": {
+  "1990": {
+   "forest_mha": 4344.49,
+   "land_mha": 13033.18,
+   "natural_mha_panel": 4144.93,
+   "planted_mha_panel": 184.4,
+   "forest_pct_of_land": 33.33
+  },
+  "2000": {
+   "forest_mha": 4237.21,
+   "land_mha": 13031.94,
+   "natural_mha_panel": 4005.9,
+   "planted_mha_panel": 215.9,
+   "forest_pct_of_land": 32.51
+  },
+  "2010": {
+   "forest_mha": 4201.15,
+   "land_mha": 13030.75,
+   "natural_mha_panel": 3926.26,
+   "planted_mha_panel": 259.07,
+   "forest_pct_of_land": 32.24
+  },
+  "2015": {
+   "forest_mha": 4181.31,
+   "land_mha": 13030.94,
+   "natural_mha_panel": 3888.9,
+   "planted_mha_panel": 276.34,
+   "forest_pct_of_land": 32.09
+  },
+  "2020": {
+   "forest_mha": 4165.11,
+   "land_mha": 13031.2,
+   "natural_mha_panel": 3853.8,
+   "planted_mha_panel": 295.0,
+   "forest_pct_of_land": 31.96
+  },
+  "2025": {
+   "forest_mha": 4140.58,
+   "land_mha": 13031.19,
+   "natural_mha_panel": 3819.88,
+   "planted_mha_panel": 304.34,
+   "forest_pct_of_land": 31.77
+  }
+ },
+ "world_net_mha_per_yr": {
+  "1990-2000": -10.728,
+  "2000-2010": -3.605,
+  "2010-2015": -3.968,
+  "2015-2020": -3.241,
+  "2020-2025": -4.906,
+  "2015-2025": -4.073,
+  "1990-2025": -5.826
+ },
+ "natural_planted_panel_countries": 225,
+ "regions": {
+  "Africa": {
+   "area_1990_mha": 779.54,
+   "area_2000_mha": 746.76,
+   "area_2010_mha": 712.9,
+   "area_2015_mha": 692.24,
+   "area_2020_mha": 676.86,
+   "area_2025_mha": 662.63,
+   "net_mha_per_yr_1990-2000": -3.28,
+   "net_mha_per_yr_2000-2010": -3.39,
+   "net_mha_per_yr_2010-2015": -4.13,
+   "net_mha_per_yr_2015-2020": -3.08,
+   "net_mha_per_yr_2020-2025": -2.85,
+   "net_mha_per_yr_2015-2025": -2.96,
+   "net_mha_per_yr_1990-2025": -3.34,
+   "pct_change_1990_2025": -15.0
+  },
+  "Asia": {
+   "area_1990_mha": 582.0,
+   "area_2000_mha": 577.73,
+   "area_2010_mha": 605.36,
+   "area_2015_mha": 613.79,
+   "area_2020_mha": 623.93,
+   "area_2025_mha": 630.27,
+   "net_mha_per_yr_1990-2000": -0.43,
+   "net_mha_per_yr_2000-2010": 2.76,
+   "net_mha_per_yr_2010-2015": 1.69,
+   "net_mha_per_yr_2015-2020": 2.03,
+   "net_mha_per_yr_2020-2025": 1.27,
+   "net_mha_per_yr_2015-2025": 1.65,
+   "net_mha_per_yr_1990-2025": 1.38,
+   "pct_change_1990_2025": 8.29
+  },
+  "Europe": {
+   "area_1990_mha": 997.76,
+   "area_2000_mha": 1005.96,
+   "area_2010_mha": 1020.63,
+   "area_2015_mha": 1024.56,
+   "area_2020_mha": 1033.1,
+   "area_2025_mha": 1038.95,
+   "net_mha_per_yr_1990-2000": 0.82,
+   "net_mha_per_yr_2000-2010": 1.47,
+   "net_mha_per_yr_2010-2015": 0.79,
+   "net_mha_per_yr_2015-2020": 1.71,
+   "net_mha_per_yr_2020-2025": 1.17,
+   "net_mha_per_yr_2015-2025": 1.44,
+   "net_mha_per_yr_1990-2025": 1.18,
+   "pct_change_1990_2025": 4.13
+  },
+  "North and Central America": {
+   "area_1990_mha": 772.35,
+   "area_2000_mha": 768.66,
+   "area_2010_mha": 775.65,
+   "area_2015_mha": 778.63,
+   "area_2020_mha": 777.49,
+   "area_2025_mha": 776.14,
+   "net_mha_per_yr_1990-2000": -0.37,
+   "net_mha_per_yr_2000-2010": 0.7,
+   "net_mha_per_yr_2010-2015": 0.6,
+   "net_mha_per_yr_2015-2020": -0.23,
+   "net_mha_per_yr_2020-2025": -0.27,
+   "net_mha_per_yr_2015-2025": -0.25,
+   "net_mha_per_yr_1990-2025": 0.11,
+   "pct_change_1990_2025": 0.49
+  },
+  "Oceania": {
+   "area_1990_mha": 184.42,
+   "area_2000_mha": 183.05,
+   "area_2010_mha": 181.12,
+   "area_2015_mha": 182.5,
+   "area_2020_mha": 183.3,
+   "area_2025_mha": 183.9,
+   "net_mha_per_yr_1990-2000": -0.14,
+   "net_mha_per_yr_2000-2010": -0.19,
+   "net_mha_per_yr_2010-2015": 0.28,
+   "net_mha_per_yr_2015-2020": 0.16,
+   "net_mha_per_yr_2020-2025": 0.12,
+   "net_mha_per_yr_2015-2025": 0.14,
+   "net_mha_per_yr_1990-2025": -0.01,
+   "pct_change_1990_2025": -0.28
+  },
+  "South America": {
+   "area_1990_mha": 1028.43,
+   "area_2000_mha": 955.04,
+   "area_2010_mha": 905.5,
+   "area_2015_mha": 889.6,
+   "area_2020_mha": 870.42,
+   "area_2025_mha": 848.68,
+   "net_mha_per_yr_1990-2000": -7.34,
+   "net_mha_per_yr_2000-2010": -4.95,
+   "net_mha_per_yr_2010-2015": -3.18,
+   "net_mha_per_yr_2015-2020": -3.83,
+   "net_mha_per_yr_2020-2025": -4.35,
+   "net_mha_per_yr_2015-2025": -4.09,
+   "net_mha_per_yr_1990-2025": -5.14,
+   "pct_change_1990_2025": -17.48
+  },
+  "WORLD": {
+   "area_1990_mha": 4344.49,
+   "area_2000_mha": 4237.21,
+   "area_2010_mha": 4201.15,
+   "area_2015_mha": 4181.31,
+   "area_2020_mha": 4165.11,
+   "area_2025_mha": 4140.58,
+   "net_mha_per_yr_1990-2000": -10.73,
+   "net_mha_per_yr_2000-2010": -3.61,
+   "net_mha_per_yr_2010-2015": -3.97,
+   "net_mha_per_yr_2015-2020": -3.24,
+   "net_mha_per_yr_2020-2025": -4.91,
+   "net_mha_per_yr_2015-2025": -4.07,
+   "net_mha_per_yr_1990-2025": -5.83,
+   "pct_change_1990_2025": -4.69
+  }
+ },
+ "gross_flows_reported": [
+  {
+   "flow": "deforestation",
+   "period": "1990-2000",
+   "mha_per_yr": 15.82,
+   "countries_reporting": 121,
+   "share_of_world_forest_covered_pct": 78.34
+  },
+  {
+   "flow": "deforestation",
+   "period": "2000-2010",
+   "mha_per_yr": 13.33,
+   "countries_reporting": 131,
+   "share_of_world_forest_covered_pct": 80.79
+  },
+  {
+   "flow": "deforestation",
+   "period": "2010-2015",
+   "mha_per_yr": 9.88,
+   "countries_reporting": 135,
+   "share_of_world_forest_covered_pct": 81.39
+  },
+  {
+   "flow": "deforestation",
+   "period": "2015-2020",
+   "mha_per_yr": 9.48,
+   "countries_reporting": 134,
+   "share_of_world_forest_covered_pct": 81.47
+  },
+  {
+   "flow": "deforestation",
+   "period": "2020-2025",
+   "mha_per_yr": 8.48,
+   "countries_reporting": 124,
+   "share_of_world_forest_covered_pct": 77.33
+  },
+  {
+   "flow": "expansion",
+   "period": "1990-2000",
+   "mha_per_yr": 6.21,
+   "countries_reporting": 117,
+   "share_of_world_forest_covered_pct": 80.43
+  },
+  {
+   "flow": "expansion",
+   "period": "2000-2010",
+   "mha_per_yr": 9.1,
+   "countries_reporting": 123,
+   "share_of_world_forest_covered_pct": 82.8
+  },
+  {
+   "flow": "expansion",
+   "period": "2010-2015",
+   "mha_per_yr": 6.58,
+   "countries_reporting": 125,
+   "share_of_world_forest_covered_pct": 82.77
+  },
+  {
+   "flow": "expansion",
+   "period": "2015-2020",
+   "mha_per_yr": 7.02,
+   "countries_reporting": 124,
+   "share_of_world_forest_covered_pct": 82.75
+  },
+  {
+   "flow": "expansion",
+   "period": "2020-2025",
+   "mha_per_yr": 5.37,
+   "countries_reporting": 117,
+   "share_of_world_forest_covered_pct": 78.94
+  },
+  {
+   "flow": "afforestation",
+   "period": "1990-2000",
+   "mha_per_yr": 1.96,
+   "countries_reporting": 112,
+   "share_of_world_forest_covered_pct": 63.43
+  },
+  {
+   "flow": "afforestation",
+   "period": "2000-2010",
+   "mha_per_yr": 2.8,
+   "countries_reporting": 120,
+   "share_of_world_forest_covered_pct": 64.99
+  },
+  {
+   "flow": "afforestation",
+   "period": "2010-2015",
+   "mha_per_yr": 2.33,
+   "countries_reporting": 125,
+   "share_of_world_forest_covered_pct": 77.78
+  },
+  {
+   "flow": "afforestation",
+   "period": "2015-2020",
+   "mha_per_yr": 1.97,
+   "countries_reporting": 122,
+   "share_of_world_forest_covered_pct": 70.74
+  },
+  {
+   "flow": "afforestation",
+   "period": "2020-2025",
+   "mha_per_yr": 1.79,
+   "countries_reporting": 117,
+   "share_of_world_forest_covered_pct": 74.98
+  },
+  {
+   "flow": "natural_expansion",
+   "period": "1990-2000",
+   "mha_per_yr": 2.76,
+   "countries_reporting": 93,
+   "share_of_world_forest_covered_pct": 56.5
+  },
+  {
+   "flow": "natural_expansion",
+   "period": "2000-2010",
+   "mha_per_yr": 3.96,
+   "countries_reporting": 96,
+   "share_of_world_forest_covered_pct": 57.7
+  },
+  {
+   "flow": "natural_expansion",
+   "period": "2010-2015",
+   "mha_per_yr": 3.28,
+   "countries_reporting": 100,
+   "share_of_world_forest_covered_pct": 70.5
+  },
+  {
+   "flow": "natural_expansion",
+   "period": "2015-2020",
+   "mha_per_yr": 3.32,
+   "countries_reporting": 100,
+   "share_of_world_forest_covered_pct": 64.23
+  },
+  {
+   "flow": "natural_expansion",
+   "period": "2020-2025",
+   "mha_per_yr": 2.86,
+   "countries_reporting": 93,
+   "share_of_world_forest_covered_pct": 67.8
+  }
+ ],
+ "carbon_panel_countries": 210,
+ "carbon_panel_share_of_forest_2025_pct": 99.2,
+ "carbon": {
+  "1990": {
+   "living_biomass_gtc_panel": 308.44,
+   "forest_mha_same_countries": 4316.91,
+   "tc_per_ha": 71.45
+  },
+  "2000": {
+   "living_biomass_gtc_panel": 305.16,
+   "forest_mha_same_countries": 4206.85,
+   "tc_per_ha": 72.54
+  },
+  "2010": {
+   "living_biomass_gtc_panel": 306.99,
+   "forest_mha_same_countries": 4169.41,
+   "tc_per_ha": 73.63
+  },
+  "2015": {
+   "living_biomass_gtc_panel": 308.84,
+   "forest_mha_same_countries": 4149.69,
+   "tc_per_ha": 74.42
+  },
+  "2020": {
+   "living_biomass_gtc_panel": 310.35,
+   "forest_mha_same_countries": 4133.37,
+   "tc_per_ha": 75.08
+  },
+  "2025": {
+   "living_biomass_gtc_panel": 311.45,
+   "forest_mha_same_countries": 4108.83,
+   "tc_per_ha": 75.8
+  }
+ },
+ "top_net_losers_2015_2025": [
+  {
+   "name": "Brazil",
+   "regions": "South America",
+   "net_kha_per_yr_2015_2025": -2942.2,
+   "pct_change_1990_2025": -21.4,
+   "Desk study": "No"
+  },
+  {
+   "name": "Angola",
+   "regions": "Africa",
+   "net_kha_per_yr_2015_2025": -510.0,
+   "pct_change_1990_2025": -18.4,
+   "Desk study": "No"
+  },
+  {
+   "name": "United Republic of Tanzania",
+   "regions": "Africa",
+   "net_kha_per_yr_2015_2025": -469.0,
+   "pct_change_1990_2025": -25.4,
+   "Desk study": "No"
+  },
+  {
+   "name": "Myanmar",
+   "regions": "Asia",
+   "net_kha_per_yr_2015_2025": -289.7,
+   "pct_change_1990_2025": -30.9,
+   "Desk study": "Yes"
+  },
+  {
+   "name": "Democratic Republic of the Congo",
+   "regions": "Africa",
+   "net_kha_per_yr_2015_2025": -282.9,
+   "pct_change_1990_2025": -13.3,
+   "Desk study": "No"
+  },
+  {
+   "name": "Mozambique",
+   "regions": "Africa",
+   "net_kha_per_yr_2015_2025": -267.0,
+   "pct_change_1990_2025": -22.5,
+   "Desk study": "No"
+  },
+  {
+   "name": "Cambodia",
+   "regions": "Asia",
+   "net_kha_per_yr_2015_2025": -251.4,
+   "pct_change_1990_2025": -42.5,
+   "Desk study": "No"
+  },
+  {
+   "name": "Peru",
+   "regions": "South America",
+   "net_kha_per_yr_2015_2025": -239.5,
+   "pct_change_1990_2025": -12.8,
+   "Desk study": "No"
+  },
+  {
+   "name": "Bolivia (Plurinational State of)",
+   "regions": "South America",
+   "net_kha_per_yr_2015_2025": -231.7,
+   "pct_change_1990_2025": -12.0,
+   "Desk study": "No"
+  },
+  {
+   "name": "Paraguay",
+   "regions": "South America",
+   "net_kha_per_yr_2015_2025": -207.2,
+   "pct_change_1990_2025": -44.3,
+   "Desk study": "No"
+  },
+  {
+   "name": "Argentina",
+   "regions": "South America",
+   "net_kha_per_yr_2015_2025": -177.2,
+   "pct_change_1990_2025": -16.6,
+   "Desk study": "No"
+  },
+  {
+   "name": "Sudan",
+   "regions": "Africa",
+   "net_kha_per_yr_2015_2025": -174.1,
+   "pct_change_1990_2025": -21.7,
+   "Desk study": "No"
+  },
+  {
+   "name": "Colombia",
+   "regions": "South America",
+   "net_kha_per_yr_2015_2025": -150.7,
+   "pct_change_1990_2025": -8.7,
+   "Desk study": "No"
+  },
+  {
+   "name": "Cameroon",
+   "regions": "Africa",
+   "net_kha_per_yr_2015_2025": -147.7,
+   "pct_change_1990_2025": -14.9,
+   "Desk study": "No"
+  },
+  {
+   "name": "Chad",
+   "regions": "Africa",
+   "net_kha_per_yr_2015_2025": -127.9,
+   "pct_change_1990_2025": -46.3,
+   "Desk study": "No"
+  }
+ ],
+ "top_net_gainers_2015_2025": [
+  {
+   "name": "China",
+   "regions": "Asia",
+   "net_kha_per_yr_2015_2025": 1685.9,
+   "pct_change_1990_2025": 44.6,
+   "Desk study": "No"
+  },
+  {
+   "name": "Russian Federation",
+   "regions": "Europe",
+   "net_kha_per_yr_2015_2025": 942.4,
+   "pct_change_1990_2025": 2.6,
+   "Desk study": "No"
+  },
+  {
+   "name": "India",
+   "regions": "Asia",
+   "net_kha_per_yr_2015_2025": 191.1,
+   "pct_change_1990_2025": 13.8,
+   "Desk study": "No"
+  },
+  {
+   "name": "T\u00fcrkiye",
+   "regions": "Asia",
+   "net_kha_per_yr_2015_2025": 117.5,
+   "pct_change_1990_2025": 15.3,
+   "Desk study": "No"
+  },
+  {
+   "name": "Australia",
+   "regions": "Oceania",
+   "net_kha_per_yr_2015_2025": 105.4,
+   "pct_change_1990_2025": -0.8,
+   "Desk study": "No"
+  },
+  {
+   "name": "France",
+   "regions": "Europe",
+   "net_kha_per_yr_2015_2025": 95.9,
+   "pct_change_1990_2025": 23.3,
+   "Desk study": "No"
+  },
+  {
+   "name": "Indonesia",
+   "regions": "Asia",
+   "net_kha_per_yr_2015_2025": 94.1,
+   "pct_change_1990_2025": -17.5,
+   "Desk study": "No"
+  },
+  {
+   "name": "South Africa",
+   "regions": "Africa",
+   "net_kha_per_yr_2015_2025": 87.6,
+   "pct_change_1990_2025": 15.5,
+   "Desk study": "No"
+  },
+  {
+   "name": "Canada",
+   "regions": "North and Central America",
+   "net_kha_per_yr_2015_2025": 82.5,
+   "pct_change_1990_2025": 2.2,
+   "Desk study": "No"
+  },
+  {
+   "name": "Viet Nam",
+   "regions": "Asia",
+   "net_kha_per_yr_2015_2025": 72.8,
+   "pct_change_1990_2025": 57.7,
+   "Desk study": "No"
+  },
+  {
+   "name": "Greece",
+   "regions": "Europe",
+   "net_kha_per_yr_2015_2025": 66.5,
+   "pct_change_1990_2025": 28.4,
+   "Desk study": "Yes"
+  },
+  {
+   "name": "Spain",
+   "regions": "Europe",
+   "net_kha_per_yr_2015_2025": 55.7,
+   "pct_change_1990_2025": 37.6,
+   "Desk study": "No"
+  },
+  {
+   "name": "Kenya",
+   "regions": "Africa",
+   "net_kha_per_yr_2015_2025": 53.0,
+   "pct_change_1990_2025": 4.6,
+   "Desk study": "No"
+  },
+  {
+   "name": "Italy",
+   "regions": "Europe",
+   "net_kha_per_yr_2015_2025": 51.5,
+   "pct_change_1990_2025": 24.1,
+   "Desk study": "No"
+  },
+  {
+   "name": "New Zealand",
+   "regions": "Oceania",
+   "net_kha_per_yr_2015_2025": 45.6,
+   "pct_change_1990_2025": 9.9,
+   "Desk study": "No"
+  }
+ ]
+}
