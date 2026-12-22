@@ -25,13 +25,15 @@ ITEMS = {1861: "roundwood", 1864: "wood_fuel", 1865: "industrial_roundwood",
          1868: "sawlogs_veneer_logs", 2038: "pulpwood", 1871: "other_industrial_roundwood",
          1872: "sawnwood", 1873: "wood_based_panels", 1875: "wood_pulp", 1876: "paper_paperboard"}
 CONTINENTS = {5100: "Africa", 5200: "Americas", 5300: "Asia", 5400: "Europe", 5500: "Oceania"}
+# in the release of 21 December 2026 FAO renamed "Production" of felled wood to "Removals quantity"
+PRODUCED = ["Production", "Removals quantity"]
 TC_PER_M3 = (0.20, 0.25, 0.30)   # dry wood ~0.4-0.6 t/m3, about half of it carbon
 
 z = zipfile.ZipFile(RAW)
 parts = []
 for chunk in pd.read_csv(z.open("Forestry_E_All_Data_(Normalized).csv"), encoding="latin-1", chunksize=500_000,
                          usecols=["Area Code", "Area", "Item Code", "Element", "Year", "Unit", "Value", "Flag"]):
-    parts.append(chunk[(chunk.Element == "Production") & chunk["Item Code"].isin(ITEMS)])
+    parts.append(chunk[chunk.Element.isin(PRODUCED) & chunk["Item Code"].isin(ITEMS)])
 d = pd.concat(parts)
 d["item"] = d["Item Code"].map(ITEMS)
 units = d.groupby("item").Unit.unique().map(list).to_dict()

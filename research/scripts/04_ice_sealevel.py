@@ -12,6 +12,11 @@ PSMSL tide gauges (direct measurement, some since the 1800s) and NOAA satellite
 altimetry (1992-). A tide gauge measures the sea relative to the land it stands
 on, so a station on rising land (Scandinavia) records a falling sea. Nothing is
 corrected for that here: the spread of stations is shown as it is.
+
+Errors: every "se" is one standard error, widened for the fact that a high year
+tends to follow a high year (lag-1 autocorrelation, the rule of script 09). The
+satellite series with many points a year get their errors from yearly means: at
+10-day or monthly spacing the lag-1 rule still understates them several times.
 """
 import io
 import json
@@ -27,8 +32,14 @@ OUT = ROOT / "data" / "processed"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
+def widening(resid):
+    """How much lag-1 autocorrelation of the residuals widens a standard error."""
+    rho = max(0.0, float(np.corrcoef(resid[:-1], resid[1:])[0, 1]))
+    return np.sqrt((1 + rho) / (1 - rho))
+
+
 def ols(x, y):
-    """Slope, its standard error, and the number of points."""
+    """Slope, its standard error (widened for autocorrelation), and the number of points."""
     x, y = np.asarray(x, float), np.asarray(y, float)
     m = np.isfinite(x) & np.isfinite(y)
     x, y = x[m], y[m]
@@ -36,8 +47,16 @@ def ols(x, y):
         return np.nan, np.nan, len(x)
     b, a = np.polyfit(x, y, 1)
     resid = y - (a + b * x)
-    se = np.sqrt(resid @ resid / (len(x) - 2) / ((x - x.mean()) ** 2).sum())
+    se = np.sqrt(resid @ resid / (len(x) - 2) / ((x - x.mean()) ** 2).sum()) * widening(resid)
     return b, se, len(x)
+
+
+def curvature_se(yearly):
+    """Standard error of the yearly change in rate (twice the t^2 term), from yearly means."""
+    x, y = yearly.index.values.astype(float), yearly.values
+    x = x - x.mean()
+    coef, cov = np.polyfit(x, y, 2, cov=True)
+    return 2 * np.sqrt(cov[0, 0]) * widening(y - np.polyval(coef, x))
 
 
 # ================================================================ sea ice
@@ -160,17 +179,18 @@ gauges["simple_composite_test"] = composite_test
 alt = pd.read_csv(RAW / "sealevel" / "slr_sla_gbl_free_all_66.csv", comment="#")
 alt["mm"] = alt.drop(columns="year").mean(axis=1)
 alt = alt[["year", "mm"]].dropna()
-slope, se, n = ols(alt.year, alt.mm)
+slope, _, n = ols(alt.year, alt.mm)
+alt_annual = alt.assign(y=np.floor(alt.year).astype(int)).groupby("y").mm.agg(["mean", "count"])
+alt_annual = alt_annual[alt_annual["count"] >= 30]["mean"]
 quad = np.polyfit(alt.year - alt.year.mean(), alt.mm, 2)
 mid = alt.year.min() + (alt.year.max() - alt.year.min()) / 2
 h1, h2 = alt[alt.year < mid], alt[alt.year >= mid]
 altimetry = dict(first=round(float(alt.year.min()), 2), last=round(float(alt.year.max()), 2), points=int(n),
-                 trend_mm_yr=round(slope, 2), se=round(se, 3),
-                 acceleration_mm_yr2=round(2 * float(quad[0]), 4),
+                 trend_mm_yr=round(slope, 2), se=round(ols(alt_annual.index, alt_annual.values)[1], 3),
+                 acceleration_mm_yr2=round(2 * float(quad[0]), 4), acceleration_se=round(float(curvature_se(alt_annual)), 4),
                  first_half_mm_yr=round(ols(h1.year, h1.mm)[0], 2), second_half_mm_yr=round(ols(h2.year, h2.mm)[0], 2),
                  total_rise_mm=round(float(slope * (alt.year.max() - alt.year.min())), 1))
-alt_annual = alt.assign(y=np.floor(alt.year).astype(int)).groupby("y").mm.agg(["mean", "count"])
-alt_annual[alt_annual["count"] >= 30]["mean"].round(2).rename("gmsl_mm").to_csv(OUT / "altimetry_gmsl_annual_mm.csv")
+alt_annual.round(2).rename("gmsl_mm").to_csv(OUT / "altimetry_gmsl_annual_mm.csv")
 
 # ================================================================ ice sheets (land ice)
 # GRACE/GRACE-FO weigh the ice from orbit. The published series already has a
@@ -182,21 +202,24 @@ for key, fname in (("antarctica", "GRAVIS-3_COSTG_0200_AIS_BAVE_AWI_0001.asc"),
                    ("greenland", "GRAVIS-3_COSTG_0200_GIS_BAVE_AWI_0001.asc")):
     g = pd.read_csv(RAW / "icesheets" / fname, comment="#", sep=r"\s+", header=None)
     t, mass = g[0], g[1]
-    slope, se, n = ols(t, mass)
+    slope, _, n = ols(t, mass)
+    yearly = g.assign(y=np.floor(t).astype(int)).groupby("y")[1].agg(["mean", "count"])
+    yearly = yearly[yearly["count"] >= 6]["mean"]
     midp = 2014.5
     # Is the loss speeding up? Two halves can mislead when a fast episode straddles the
     # split, so the test is the curvature of a second-order fit (twice the t^2 term).
-    # Monthly values are serially correlated, so the standard errors here are too small.
-    coef, cov = np.polyfit(t - t.mean(), mass, 2, cov=True)
+    coef = np.polyfit(t - t.mean(), mass, 2)
     eras = ((2002, 2010), (2010, 2018), (2018, 2027))   # no data mid-2017 to mid-2018 (gap between satellites)
     sheets[key] = dict(first=round(float(t.min()), 2), last=round(float(t.max()), 2), months=int(n),
-                       gt_per_year=round(slope, 1), se=round(se, 1),
+                       gt_per_year=round(slope, 1), se=round(ols(yearly.index, yearly.values)[1], 1),
                        gt_per_year_before_2014_5=round(ols(t[t < midp], mass[t < midp])[0], 1),
                        gt_per_year_after_2014_5=round(ols(t[t >= midp], mass[t >= midp])[0], 1),
                        change_in_rate_gt_per_yr2=round(float(2 * coef[0]), 2),
-                       change_in_rate_se=round(float(2 * np.sqrt(cov[0, 0])), 2),
+                       change_in_rate_se=round(float(curvature_se(yearly)), 2),
                        gt_per_year_by_era={f"{a}-{b - 1}": round(ols(t[(t >= a) & (t < b)], mass[(t >= a) & (t < b)])[0], 1)
                                            for a, b in eras},
+                       gt_per_year_by_era_se={f"{a}-{b - 1}": round(float(ols(yearly.loc[a:b - 1].index, yearly.loc[a:b - 1].values)[1]), 1)
+                                              for a, b in eras},
                        # single months swing by a couple of hundred Gt, so the step across the
                        # gap is taken between 12-month means on each side
                        mean_12_months_before_gap_gt=round(float(mass[t < 2018].iloc[-12:].mean()), 0),
@@ -204,9 +227,9 @@ for key, fname in (("antarctica", "GRAVIS-3_COSTG_0200_AIS_BAVE_AWI_0001.asc"),
                        years_between_those_means=round(float(t[t >= 2018].iloc[:12].mean() - t[t < 2018].iloc[-12:].mean()), 2),
                        sea_level_mm_per_year=round(-slope / GT_PER_MM_SEA_LEVEL, 3),
                        total_change_gt=round(float(slope * (t.max() - t.min())), 0))
-    sheet_series[key] = g.assign(y=np.floor(t).astype(int)).groupby("y")[1].agg(["mean", "count"])
+    sheet_series[key] = yearly
     sheet_monthly[key] = pd.Series(mass.values, index=t.round(3).values)
-pd.DataFrame({k: v[v["count"] >= 6]["mean"] for k, v in sheet_series.items()}).round(1).to_csv(OUT / "icesheet_mass_annual_gt.csv")
+pd.DataFrame(sheet_series).round(1).to_csv(OUT / "icesheet_mass_annual_gt.csv")
 pd.DataFrame(sheet_monthly).rename_axis("decimal_year").round(1).to_csv(OUT / "icesheet_mass_monthly_gt.csv")
 
 findings = dict(sea_ice=ice_stats, sea_ice_sensor_switch_year=sensor_switch, tide_gauges=gauges,

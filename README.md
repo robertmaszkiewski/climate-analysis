@@ -9,7 +9,7 @@ A two-part data study built from raw public files. No conclusion is assumed: eve
 | **Part one** | [rmportfolio.co.uk/case-studies/climate.html](https://rmportfolio.co.uk/case-studies/climate.html) | How fast the surface warms, whether independent records agree, 194 countries and territories one by one, and the Sun, CO₂ and El Niño put through the same tests |
 | **Part two** | [rmportfolio.co.uk/case-studies/climate-forests-carbon.html](https://rmportfolio.co.uk/case-studies/climate-forests-carbon.html) | Where emitted carbon goes, what logging and planting do to CO₂ and local temperature, ice, sea level, and what net zero has delivered. Ten hypotheses, 35 charts. Details: [research/README.md](research/README.md) |
 
-Both pages are bilingual (EN/PL). Part one is also a [Kaggle notebook](https://www.kaggle.com/code/robertmaszkiewski/climate-7-claims-vs-raw-temperature-records) that downloads every file from its publisher and runs from start to finish.
+Both pages are bilingual (EN/PL). Both parts are also Kaggle notebooks ([part one](https://www.kaggle.com/code/robertmaszkiewski/climate-7-claims-vs-raw-temperature-records), [part two](https://www.kaggle.com/code/robertmaszkiewski/climate-ii-10-claims-on-forests-ice-and-net-zero)) that download every file from its publisher and run from start to finish. The notebook for part two holds the main charts; the page has all 35.
 
 **Author:** Robert Maszkiewski · [LinkedIn](https://www.linkedin.com/in/robert-maszkiewski) · [rmportfolio.co.uk](https://rmportfolio.co.uk)
 
@@ -70,7 +70,7 @@ Addresses, download dates, sizes and checksums of all files: [`research/data/raw
 ```
 ├── README.md
 ├── docs/figures/                  charts used in this README
-├── notebooks/                     part one as one notebook (the Kaggle version)
+├── notebooks/                     one notebook per part (the Kaggle versions)
 ├── research/                      both parts of the current study
 │   ├── README.md                  part two: hypotheses, results, open issues (EN/PL)
 │   ├── scripts/
@@ -113,7 +113,7 @@ Dwuczęściowe badanie danych zbudowane z surowych plików publicznych. Żaden w
 | **Część pierwsza** | [rmportfolio.co.uk/case-studies/climate.html](https://rmportfolio.co.uk/case-studies/climate.html) | Jak szybko ociepla się powierzchnia, czy niezależne zapisy są zgodne, 194 kraje i terytoria jeden po drugim oraz Słońce, CO₂ i El Niño sprawdzone tymi samymi testami |
 | **Część druga** | [rmportfolio.co.uk/case-studies/climate-forests-carbon.html](https://rmportfolio.co.uk/case-studies/climate-forests-carbon.html) | Dokąd trafia emitowany węgiel, co wycinka i sadzenie robią z CO₂ i lokalną temperaturą, lód, poziom mórz i co dało net zero. Dziesięć hipotez, 35 wykresów. Szczegóły: [research/README.md](research/README.md#wersja-polska) |
 
-Obie strony są dwujęzyczne (EN/PL). Część pierwsza jest też [notebookiem na Kaggle](https://www.kaggle.com/code/robertmaszkiewski/climate-7-claims-vs-raw-temperature-records), który pobiera każdy plik od wydawcy i uruchamia się od początku do końca.
+Obie strony są dwujęzyczne (EN/PL). Obie części są też notebookami na Kaggle ([część pierwsza](https://www.kaggle.com/code/robertmaszkiewski/climate-7-claims-vs-raw-temperature-records), [część druga](https://www.kaggle.com/code/robertmaszkiewski/climate-ii-10-claims-on-forests-ice-and-net-zero)), które pobierają każdy plik od wydawcy i uruchamiają się od początku do końca. Notebook części drugiej zawiera najważniejsze wykresy; strona ma wszystkie 35.
 
 **Autor:** Robert Maszkiewski · [LinkedIn](https://www.linkedin.com/in/robert-maszkiewski) · [rmportfolio.co.uk](https://rmportfolio.co.uk)
 
@@ -168,7 +168,7 @@ Adresy, daty pobrania, rozmiary i sumy kontrolne wszystkich plików: [`research/
 ```
 ├── README.md
 ├── docs/figures/                  wykresy użyte w tym README
-├── notebooks/                     część pierwsza jako jeden notebook (wersja z Kaggle)
+├── notebooks/                     po jednym notebooku na część (wersje z Kaggle)
 ├── research/                      obie części aktualnego badania
 │   ├── README.md                  część druga: hipotezy, wyniki, otwarte sprawy (EN/PL)
 │   ├── scripts/

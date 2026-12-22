@@ -251,13 +251,15 @@ numbers = {
     "arctic_since_2007": n09["start_year_sensitivity"]["2007"]["mkm2_per_decade"], "arctic_since_2007_se": n09["start_year_sensitivity"]["2007"]["se"],
     "arctic_since_2000": n09["start_year_sensitivity"]["2000"]["mkm2_per_decade"], "arctic_since_2000_se": n09["start_year_sensitivity"]["2000"]["se"],
     "antarctic_to_2014": s02["trend_1979_2014"]["mkm2_per_decade"], "antarctic_from_2015": s02["trend_2015_2026"]["mkm2_per_decade"],
+    "antarctic_to_2014_se": s02["trend_1979_2014"]["se"], "antarctic_starts": len(s02["start_year_sensitivity"]),
+    "antarctic_starts_clear": sum(1 for v in s02["start_year_sensitivity"].values() if abs(v["mkm2_per_decade"]) >= 2 * v["se"]),
     "antarctic_record_year": s02["record_low"][0], "antarctic_record": s02["record_low"][1],
     "gauges_1950": tg["since_1950_min60yrs"]["stations"], "gauges_median_1950": tg["since_1950_min60yrs"]["median_mm_yr"],
     "gauges_rising_pct": tg["since_1950_min60yrs"]["share_rising_pct"],
     "gauges_same": tg["same_stations_1900_1959"]["stations"], "gauges_early": tg["same_stations_1900_1959"]["median_mm_yr"],
     "gauges_late": tg["same_stations_1960_onward"]["median_mm_yr"],
     "composite_lo": min(comp), "composite_hi": max(comp), "gauges_north_pct": tg["simple_composite_test"]["from_1900_min_100_years"]["share_north_of_30N_pct"],
-    "alt_trend": IS["altimetry"]["trend_mm_yr"], "alt_first_half": IS["altimetry"]["first_half_mm_yr"],
+    "alt_trend": IS["altimetry"]["trend_mm_yr"], "alt_acc": IS["altimetry"]["acceleration_mm_yr2"], "alt_acc_se": IS["altimetry"]["acceleration_se"], "alt_first_half": IS["altimetry"]["first_half_mm_yr"],
     "alt_second_half": IS["altimetry"]["second_half_mm_yr"], "alt_total": round(IS["altimetry"]["total_rise_mm"], 0),
     "stockholm": IS["named_gauges"]["STOCKHOLM"]["whole_record_mm_yr"], "brest_first": IS["named_gauges"]["BREST"]["years"][0],
     "ant_rate": ant["gt_per_year"], "grn_rate": grn["gt_per_year"],
@@ -275,7 +277,11 @@ numbers = {
 }
 fc = pd.read_csv(P / "fra_countries.csv", index_col=0)
 declared = NZ["progress"]["self_declared_net_zero"]
+# the control covers more years than tree-cover loss, so the fair comparison uses the years both have
+same = pd.read_csv(P / "annual_series.csv", index_col=0)[["tree_cover_loss_mha", "PLACEBO_wood_panels", "arctic_ice_sept", "sea_level_mm"]].dropna().corr()
 numbers.update({
+    "placebo_same_arctic": round(float(same.at["PLACEBO_wood_panels", "arctic_ice_sept"]), 2),
+    "placebo_same_sea": round(float(same.at["PLACEBO_wood_panels", "sea_level_mm"]), 2),
     "arctic_mean": n09["mean_1981_2010"], "antarctic_mean": s02["mean_1981_2010"],
     "arctic_from_1979": n09["trend_1979_2026"]["mkm2_per_decade"],
     "long_lived_share_lo": round(100 * long_lived[0] / m["fossil_gtc"], 1), "long_lived_share_hi": round(100 * long_lived[1] / m["fossil_gtc"], 1),
