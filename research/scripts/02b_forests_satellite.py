@@ -67,7 +67,7 @@ findings = dict(
     loss_total_2001_2025_mha=round(float(world.sum()), 1),
     loss_pct_of_2000_cover=round(100 * float(world.sum()) / float(extent_2000), 1),
     world_annual_mha={int(k): round(float(v), 2) for k, v in world.items()},
-    mean_2001_2010=round(float(world.loc[2001:2010].mean()), 2), mean_2016_2025=round(float(world.loc[2016:2025].mean()), 2),
+    mean_2001_2010=round(float(world.loc[2001:2010].mean()), 4), mean_2016_2025=round(float(world.loc[2016:2025].mean()), 4),
     tropical_primary_annual_mha={int(k): round(float(v), 2) for k, v in prim_world.items()},
     drivers_share_2001_2025_pct=(100 * drv_total / drv_total.sum()).round(1).to_dict(),
     drivers_share_2025_pct=(100 * drv_year.loc[2025] / drv_year.loc[2025].sum()).round(1).to_dict(),

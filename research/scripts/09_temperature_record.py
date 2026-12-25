@@ -14,6 +14,10 @@ Rules
 Correction to the first version of this study: root/process.py used one year in five up to 2020 and then every year
 2021-2025. The five warmest recent years therefore weighed as much as twenty-five earlier ones and the country rates
 came out too high. "old_vs_new" below records the difference.
+
+Correction of 25 December 2026: CO2 is read from the raw Law Dome file instead of a processed file of the first version;
+figures are stored with five decimals and rounded once, on the page (0.1553 had become 0.155 and then 0.15); the average
+miss of the prediction test is the mean size of the miss, not a mean in which misses of opposite sign cancel.
 """
 import json
 import re
@@ -30,6 +34,10 @@ T = ROOT / "data" / "raw" / "temperature"
 RAW = ROOT / "data" / "raw"
 OUT = ROOT / "data" / "processed"
 LAST = 2025          # 2026 is incomplete in every file
+TROPIC = 23.44
+# two rows of the country file hold more than the name says (checked against the World Bank averages of the same ERA5 data)
+NOTE = {"NOR": {"en": " (with Svalbard)", "pl": " (ze Svalbardem)"},
+        "FRA": {"en": " (with overseas departments)", "pl": " (z departamentami zamorskimi)"}}
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
@@ -43,12 +51,12 @@ def trend(s):
     return r.slope * 10, 2 * r.stderr * 10 * np.sqrt((1 + rho) / (1 - rho)), r.rvalue ** 2
 
 
-def rnd(v, d=3):
+def rnd(v, d=5):
     return None if v is None or not np.isfinite(v) else round(float(v), d)
 
 
-def pts(s, d=3):
-    return [[int(i), rnd(v, d)] for i, v in s.items() if np.isfinite(v)]
+def pts(s):
+    return [[int(i), rnd(v)] for i, v in s.items() if np.isfinite(v)]
 
 
 # ------------------------------------------------------------------ global records
@@ -142,10 +150,10 @@ for code in W.columns:
     g = M[M.code == code]
     e, r = (g[(g.y >= a) & (g.y <= b)].groupby("m")[mcol].mean() for a, b in ((1951, 1980), (1996, LAST)))
     iso2 = "XK" if code == "OWID_KOS" else getattr(pycountry.countries.get(alpha_3=code), "alpha_2", None)
-    rows[code] = dict(name=name[code], iso2=iso2, lat=rnd(lat.get(code), 1), trend=rnd(tr), se=rnd(se), r2=rnd(r2, 2),
+    rows[code] = dict(name=name[code], iso2=iso2, note=NOTE.get(code), lat=rnd(lat.get(code), 2), trend=rnd(tr), se=rnd(se), r2=rnd(r2, 2),
                       early=[rnd(v, 1) for v in e] if len(e) == 12 else None,
                       recent=[rnd(v, 1) for v in r] if len(r) == 12 else None,
-                      dm=[rnd(b - a, 2) for a, b in zip(e, r)] if len(e) == 12 == len(r) else None,
+                      dm=[rnd(b - a) for a, b in zip(e, r)] if len(e) == 12 == len(r) else None,
                       a=[rnd(v, 2) for v in W[code].loc[1940:]])
 K = pd.DataFrame({c: dict(trend=r["trend"], se=r["se"], lat=r["lat"]) for c, r in rows.items()}).T.astype(float)
 bands = []
@@ -164,17 +172,18 @@ cmp_ = pd.DataFrame({"old": pd.Series(old_t), "new": K.trend}).dropna()
 seas = {"winter": [11, 0, 1], "spring": [2, 3, 4], "summer": [5, 6, 7], "autumn": [8, 9, 10]}
 season_of = {}
 for c, r in rows.items():
-    if r["dm"] and r["lat"] is not None and r["lat"] > 23.5:
+    if r["dm"] and r["lat"] is not None and r["lat"] > TROPIC:
         season_of[c] = max(seas, key=lambda k: np.mean([r["dm"][i] for i in seas[k]]))
 season_count = pd.Series(season_of).value_counts().to_dict()
 
 # ------------------------------------------------------------------ what moves with it
-# Law Dome ice core to 1958, then Mauna Loa; the joined file comes from the first version of the study and is checked here
-joined = json.loads((ROOT.parent / "data" / "co2viz.json").read_text(encoding="utf-8"))["series"]
-co2 = pd.Series({int(r["year"]): float(r["co2"]) for r in joined})
+# Law Dome ice core to 1958 (the publisher's smoothed yearly series: section 1 of the file, ten columns, CO2 in the sixth),
+# then Mauna Loa
+law = [l.split() for l in (RAW / "co2" / "law2006.txt").read_text(encoding="latin-1").splitlines()]
+ice = pd.Series({int(r[0]): float(r[5]) for r in law if len(r) == 10 and r[0].isdigit() and float(r[4]) == int(r[0])})
 mlo = pd.read_csv(RAW / "co2" / "co2_annmean_mlo.csv", comment="#").set_index("year")["mean"].loc[:LAST]
-co2_gap = float((co2.loc[1959:2024] - mlo.loc[1959:2024]).abs().max())
-co2.loc[LAST] = mlo.loc[LAST]
+co2 = pd.concat([ice.loc[1850:1958], mlo.loc[1959:]])
+assert len(co2) == LAST - 1850 + 1 and co2.notna().all()
 
 sun = pd.read_csv(T / "silso_sunspots_annual_v2.csv", sep=";", header=None)
 sun = pd.Series(sun[1].values, index=np.floor(sun[0]).astype(int)).loc[:LAST]
@@ -208,6 +217,7 @@ def three(b, first, last):
 
 
 F0, F1 = 1961, min(LAST, int(wood.dropna().index.max()))
+r_enso_cal = three(enso, F0, F1)        # the same with El Nino taken over the calendar year, for the note under the chart
 corr = {"co2": three(np.log(co2), F0, F1), "sun": three(sun, F0, F1), "enso": three(wint, F0, F1), "placebo": three(wood, F0, F1),
         "first": F0, "last": F1}
 
@@ -223,9 +233,9 @@ fit = stats.linregress(np.log2(full.c / full.c.loc[1850:1900].mean()), full.t)
 f90 = stats.linregress(np.log(full.c.loc[:1990]), full.t.loc[:1990])
 pred = f90.intercept + f90.slope * np.log(full.c)
 f90y = stats.linregress(full.index[full.index <= 1990], full.t.loc[:1990])
-err_co2 = float((full.t - pred).loc[1991:].mean())
+err_co2 = float((full.t - pred).loc[1991:].abs().mean())
 err_last5 = float((full.t - pred).loc[LAST - 4:].mean())
-err_line = float((full.t - (f90y.intercept + f90y.slope * full.index.values)).loc[1991:].mean())
+err_line = float((full.t - (f90y.intercept + f90y.slope * full.index.values)).loc[1991:].abs().mean())
 
 peak = int(s11.idxmax())
 n = dict(
@@ -242,6 +252,7 @@ n = dict(
     cet_first=rnd(ca.loc[1659:1900].mean(), 2), cet_now=rnd(ca.loc[1996:].mean(), 2), cet_diff=rnd(ca.loc[1996:].mean() - ca.loc[1659:1900].mean(), 2),
     cet_warm=int(ca.idxmax()), cet_warm_v=rnd(ca.max(), 1), cet_cold=int(ca.idxmin()), cet_cold_v=rnd(ca.min(), 1),
     cet50_now=rnd(c50.iloc[-1], 2), cet50_max=rnd(c50.max(), 2), cet50_max_end=int(c50.idxmax()), cet50_max_start=int(c50.idxmax()) - 49,
+    cet50_now_se=rnd(trend(ca.loc[LAST - 49:])[1], 2), cet50_max_se=rnd(trend(ca.loc[c50.idxmax() - 49:c50.idxmax()])[1], 2),
     cet50_early=rnd(early50.max(), 2), cet50_early_end=int(early50.idxmax()), cet50_early_start=int(early50.idxmax()) - 49,
     cet30_early=rnd(c30.loc[:1900].max(), 1), cet30_early_end=int(c30.loc[:1900].idxmax()), cet30_early_start=int(c30.loc[:1900].idxmax()) - 29,
     cet30_now=rnd(c30.iloc[-1], 1),
@@ -250,11 +261,12 @@ n = dict(
     day=rnd(dn["max"].iloc[-1], 1), night=rnd(dn["min"].iloc[-1], 1),
     n_c=len(K), n_pos=int((K.trend - K.se > 0).sum()), n_up=int((K.trend > 0).sum()), k_hi=rnd(K.trend.max(), 2), k_lo=rnd(K.trend.min(), 2), k_med=rnd(K.trend.median(), 2),
     k_ratio=rnd(K.trend.max() / K.trend.min(), 0), lat_r=rnd(stats.spearmanr(north.lat, north.trend)[0], 2), n_north=len(north), n_lat=int(K.lat.notna().sum()),
-    hi60=rnd(K[K.lat >= 60].trend.mean(), 2), n60=int((K.lat >= 60).sum()), trop=rnd(K[K.lat.abs() < 23.5].trend.mean(), 2), ntrop=int((K.lat.abs() < 23.5).sum()),
+    hi60=rnd(K[K.lat >= 60].trend.mean(), 2), n60=int((K.lat >= 60).sum()), trop=rnd(K[K.lat.abs() < TROPIC].trend.mean(), 2), ntrop=int((K.lat.abs() < TROPIC).sum()),
     n_season=len(season_of), n_winter=season_count.get("winter", 0), n_summer=season_count.get("summer", 0),
     n_spring=season_count.get("spring", 0), n_autumn=season_count.get("autumn", 0),
     pol=rnd(K.trend["POL"], 2), gbr=rnd(K.trend["GBR"], 2),
     r_co2_all=rnd(stats.pearsonr(np.log(full.c), full.t)[0], 2), per_doubling=rnd(fit.slope, 1), co2_first=rnd(co2.loc[1850:1859].mean(), 0), co2_last=rnd(co2.loc[LAST], 0),
+    co2_rise=rnd(100 * (co2.loc[LAST] / co2.loc[1850:1859].mean() - 1), 0), r_enso_cal=r_enso_cal[2],
     err_co2=rnd(err_co2, 2), err_last5=rnd(err_last5, 2), err_line=rnd(err_line, 2), fit_to=1990,
     sun_peak=peak, sun_peak_v=rnd(s11.max(), 0), sun_now=rnd(s11.iloc[-1], 0), sun_now_y=int(s11.index[-1]), sun_drop=rnd(100 * (1 - s11.iloc[-1] / s11.max()), 0),
     t_since_peak=rnd(t11.iloc[-1] - t11.loc[peak], 2), r_enso=rnd(r_enso, 2), n_enso=len(re_),
@@ -269,14 +281,14 @@ site = dict(
     numbers=n,
     world=[[int(y), rnd(r.v), rnd(r.lo), rnd(r.hi)] for y, r in H.iterrows()], nh=pts(NH), sh=pts(SH),
     sources=sources, starts=starts, decades=decades,
-    cet=dict(annual=pts(ca, 2), mean30=pts(c30, 2), trend50=pts(c50), month_change=[rnd(v, 2) for v in (now_m - base_m)],
-             day=pts(dn["max"], 2), night=pts(dn["min"], 2)),
+    cet=dict(annual=pts(ca), mean30=pts(c30), trend50=pts(c50), month_change=[rnd(v) for v in (now_m - base_m)],
+             day=pts(dn["max"]), night=pts(dn["min"])),
     countries=rows, order=order, bands=bands,
-    co2=[[int(y), rnd(r.c, 1), rnd(r.t)] for y, r in full.iterrows()], fit=dict(slope=rnd(f90.slope, 4), icept=rnd(f90.intercept, 4)),
-    corr=corr, sun=[[int(y), rnd(v, 1)] for y, v in s11.loc[1850:].items()], t11=pts(t11),
-    enso=[[int(y), rnd(r.o, 2), rnd(r.r, 3)] for y, r in re_.iterrows()],
+    co2=[[int(y), rnd(r.c), rnd(r.t)] for y, r in full.iterrows()], fit=dict(slope=rnd(f90.slope), icept=rnd(f90.intercept)),
+    corr=corr, sun=pts(s11.loc[1850:]), t11=pts(t11),
+    enso=[[int(y), rnd(r.o), rnd(r.r)] for y, r in re_.iterrows()],
 )
-find = dict(numbers=n, windows=win, corr=corr, season_count=season_count, co2_file_vs_noaa_max_gap_ppm=rnd(co2_gap, 2),
+find = dict(numbers=n, windows=win, corr=corr, season_count=season_count, icecore_minus_maunaloa_1959_1970_ppm=rnd((ice - mlo).loc[1959:1970].mean(), 2),
             sources={k: {q: v[q] for q in ("trend", "se", "first", "last")} for k, v in sources.items()},
             fastest=[[rows[c]["name"], rows[c]["trend"], rows[c]["se"]] for c in order[:12]],
             slowest=[[rows[c]["name"], rows[c]["trend"], rows[c]["se"]] for c in order[-12:]], bands=bands,

@@ -10,14 +10,14 @@
   "last": 425.63
  },
  "mean_2015_2024": {
-  "fossil_gtc": 10.022,
-  "luc_gtc_modelled": 1.391,
+  "fossil_gtc": 10.02204,
+  "luc_gtc_modelled": 1.39084,
   "atm_growth_ppm": 2.62,
-  "atm_growth_gtc": 5.567,
-  "emitted_gtc": 11.413,
-  "absorbed_by_nature_gtc": 5.846,
-  "airborne_fraction": 0.487,
-  "airborne_fraction_fossil_only": 0.555
+  "atm_growth_gtc": 5.56683,
+  "emitted_gtc": 11.41287,
+  "absorbed_by_nature_gtc": 5.84604,
+  "airborne_fraction": 0.48726,
+  "airborne_fraction_fossil_only": 0.55491
  },
  "latest_year": {
   "year": 2025,
@@ -105,20 +105,20 @@
   }
  },
  "o2_trend_per_meg_per_year": {
-  "alt": -21.41,
-  "ljo": -21.65,
+  "alt": -21.84,
+  "ljo": -22.08,
   "cgo": -21.7,
-  "mlo": -21.9,
-  "spo": -21.92,
-  "global3": -21.88
+  "mlo": -22.04,
+  "spo": -22.28,
+  "global3": -21.87
  },
  "o2_station_years": {
   "alt": [
-   1989,
+   1991,
    2025
   ],
   "ljo": [
-   1989,
+   1991,
    2025
   ],
   "cgo": [
@@ -126,11 +126,11 @@
    2025
   ],
   "mlo": [
-   1991,
+   1992,
    2025
   ],
   "spo": [
-   1991,
+   1993,
    2025
   ]
  },
@@ -138,52 +138,52 @@
   "1991-2000": {
    "fossil": 6.495,
    "atm": 3.201,
-   "net_land": 1.616,
-   "ocean": 1.677,
-   "d_o2_per_meg_yr": -16.167,
-   "o2_drop_vs_burn": 0.802,
+   "net_land": 1.668,
+   "ocean": 1.626,
+   "d_o2_per_meg_yr": -16.041,
+   "o2_drop_vs_burn": 0.796,
    "net_land_range": [
-    0.12,
-    2.12
+    0.17,
+    2.17
    ],
    "luc_modelled": 1.817
   },
   "2000-2010": {
    "fossil": 7.993,
    "atm": 4.205,
-   "net_land": 1.683,
-   "ocean": 2.106,
-   "d_o2_per_meg_yr": -20.431,
-   "o2_drop_vs_burn": 0.831,
+   "net_land": 1.669,
+   "ocean": 2.12,
+   "d_o2_per_meg_yr": -20.465,
+   "o2_drop_vs_burn": 0.832,
    "net_land_range": [
-    0.09,
-    2.28
+    0.08,
+    2.27
    ],
    "luc_modelled": 1.66
   },
   "2010-2020": {
    "fossil": 9.7,
    "atm": 5.034,
-   "net_land": 1.778,
-   "ocean": 2.889,
-   "d_o2_per_meg_yr": -25.209,
-   "o2_drop_vs_burn": 0.852,
+   "net_land": 1.794,
+   "ocean": 2.872,
+   "d_o2_per_meg_yr": -25.169,
+   "o2_drop_vs_burn": 0.85,
    "net_land_range": [
-    0.09,
-    2.49
+    0.1,
+    2.51
    ],
    "luc_modelled": 1.591
   },
   "2015-2025": {
    "fossil": 10.07,
    "atm": 5.52,
-   "net_land": 1.77,
-   "ocean": 2.78,
-   "d_o2_per_meg_yr": -26.519,
+   "net_land": 1.781,
+   "ocean": 2.769,
+   "d_o2_per_meg_yr": -26.494,
    "o2_drop_vs_burn": 0.858,
    "net_land_range": [
-    0.05,
-    2.51
+    0.06,
+    2.52
    ],
    "luc_modelled": 1.332
   }

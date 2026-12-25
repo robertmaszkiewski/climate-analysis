@@ -31,7 +31,7 @@ TC_PER_M3 = (0.20, 0.25, 0.30)   # dry wood ~0.4-0.6 t/m3, about half of it carb
 
 z = zipfile.ZipFile(RAW)
 parts = []
-for chunk in pd.read_csv(z.open("Forestry_E_All_Data_(Normalized).csv"), encoding="latin-1", chunksize=500_000,
+for chunk in pd.read_csv(z.open("Forestry_E_All_Data_(Normalized).csv"), encoding="utf-8", chunksize=500_000,
                          usecols=["Area Code", "Area", "Item Code", "Element", "Year", "Unit", "Value", "Flag"]):
     parts.append(chunk[chunk.Element.isin(PRODUCED) & chunk["Item Code"].isin(ITEMS)])
 d = pd.concat(parts)

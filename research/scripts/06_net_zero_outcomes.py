@@ -116,12 +116,17 @@ target_rows = {}
 for grp, names in nz.groupby("group").country.apply(list).items():
     t = T.reindex(names)
     falling = t[t.status == FALLING]
+    then, now = co2.loc[2015, names], co2.loc[LAST, names]
+    top = now.idxmax()                                       # one country can carry a whole group
     target_rows[grp] = dict(
         countries=len(names), share_of_world_co2_pct=100 * float(co2.loc[LAST, names].sum() / w[LAST]),
         change_since_2015_mt=float(co2.loc[LAST, names].sum() - co2.loc[2015, names].sum()),
         change_since_2015_pct=100 * float(co2.loc[LAST, names].sum() / co2.loc[2015, names].sum() - 1),
         emissions_falling=int(len(falling)), emissions_still_rising=int((t.status == "still rising (peak in last 3 yrs)").sum()),
-        median_peak_year_of_falling=float(falling.peak_year.median()) if len(falling) else None)
+        median_peak_year_of_falling=float(falling.peak_year.median()) if len(falling) else None,
+        tested_for_a_peak=int(t.status.notna().sum()), emitting_more_than_in_2015=int((now > then).sum()),
+        largest=top, largest_share_of_group_pct=round(100 * float(now[top] / now.sum()), 1),
+        change_without_largest_pct=round(100 * float(now.drop(top).sum() / then.drop(top).sum() - 1), 1) if len(names) > 1 else None)
 targets = pd.DataFrame(target_rows).T
 # the same groups year by year, so the page can draw them (MtCO2; long-term targets only)
 GROUPS = {"In law, long-term (2040+)": "in_law", "In policy document, long-term (2040+)": "in_policy_document",
@@ -166,7 +171,7 @@ progress = dict(
 
 findings = dict(last_year=LAST, consumption_last_year=CONS_LAST, gdp_last_year=GDP_LAST,
                 progress=progress,
-                targets=dict(countries_matched=int(len(nz)), by_status_and_horizon=targets.round(1).to_dict("index"),
+                targets=dict(countries_matched=int(len(nz)), by_status_and_horizon={g: {k: round(v, 1) if isinstance(v, float) else v for k, v in r.items()} for g, r in target_rows.items()},
                              largest_emitters_with_long_term_target_in_law=law_top.round(1).to_dict("index"),
                              in_law_long_term_peak_before_2015=int((law.peak_year < 2015).sum()),
                              in_law_long_term_with_peak=int(len(law))),
@@ -202,7 +207,7 @@ print("\n--- 2020: the only sharp global drop ---"); print(covid)
 print("CO2 growth by decade, ppm/yr:", decade)
 print("stabilisation arithmetic:", stabilise)
 print(f"\n--- target status (Net Zero Tracker via OWID) against emissions, {len(nz)} countries ---")
-print(targets.round(1).to_string())
+print(targets.map(lambda v: round(v, 1) if isinstance(v, float) else v).to_string())
 print(f"\n--- largest emitters with a long-term target in law (peak before 2015: {(law.peak_year < 2015).sum()} of {len(law)}) ---")
 print(law_top.round(1).to_string())
 print("\n--- furthest below their own peak (emitters of 20 Mt or more); world per person:", progress["world_per_capita_t"], "t ---")

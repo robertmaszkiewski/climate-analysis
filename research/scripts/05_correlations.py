@@ -63,18 +63,25 @@ S.index.name = "year"
 S.round(4).to_csv(OUT / "annual_series.csv")
 
 
-def detrend(v):
-    x = np.arange(len(v), dtype=float)
-    return v - np.polyval(np.polyfit(x, v, 1), x)
+def detrend(s):
+    """Remove the straight line over the calendar years, so missing years keep their place."""
+    x = s.index.values.astype(float)
+    return s.values - np.polyval(np.polyfit(x, s.values, 1), x)
 
 
 def pair(a, b, lag=0):
-    """Correlation of a(t) with b(t+lag), three ways. Uses the longest run of shared years."""
+    """Correlation of a(t) with b(t+lag), three ways, over all shared years.
+
+    A yearly change counts only between two neighbouring years. The ice-sheet record has no
+    2017 and 2018, the Antarctic yearly mean no 1987 and 1988; until 25 December 2026 the
+    change across such a gap was counted as one year.
+    """
     d = pd.DataFrame({"a": S[a], "b": S[b].shift(-lag)}).dropna()
+    step = np.diff(d.index.values) == 1
     out = dict(a=a, b=b, lag=lag, n=len(d), first=int(d.index.min()), last=int(d.index.max()))
     for label, (u, v) in (("levels", (d.a.values, d.b.values)),
-                          ("detrended", (detrend(d.a.values), detrend(d.b.values))),
-                          ("yearly_change", (np.diff(d.a.values), np.diff(d.b.values)))):
+                          ("detrended", (detrend(d.a), detrend(d.b))),
+                          ("yearly_change", (np.diff(d.a.values)[step], np.diff(d.b.values)[step]))):
         r, p = stats.pearsonr(u, v)
         out[f"r_{label}"], out[f"p_{label}"] = round(float(r), 2), round(float(p), 4)
     return out

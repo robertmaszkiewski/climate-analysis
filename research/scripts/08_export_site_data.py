@@ -27,6 +27,12 @@ def findings(name):
     return json.loads((P / f"findings_{name}.json").read_text(encoding="utf-8"))
 
 
+def yearly(s, nd=2):
+    """Like pts(), but a missing year stays in as an empty point, so a chart line breaks there."""
+    s = s.dropna()
+    return [[int(y), round(float(v), nd) if v == v else None] for y, v in s.reindex(range(int(s.index.min()), int(s.index.max()) + 1)).items()]
+
+
 def pts(s, nd=2):
     """Series -> [[x, y], ...] with missing values dropped."""
     s = s.dropna()
@@ -48,10 +54,10 @@ a = next(i for i, l in enumerate(lines) if l.strip() == "2. CO2 by Core")
 b = next(i for i, l in enumerate(lines) if l.strip() == "3. CO2 by Age")
 ice_rows = []
 for l in lines[a:b]:
-    m = re.match(r"^(DSS|DE08-2|DE08|DSSW20K firn)\s+(\d{1,4}\.\d)\s+(\d{3}\.\d)", l)   # air in ice and firn, not the Cape Grim station
+    m = re.match(r"^(DSS|DE08-2|DE08|DSSW20K firn)\s+(\d{1,4}(?:\.\d)?)\s+(\d{3}\.\d)", l)   # air in ice and firn, not the Cape Grim station; some ages are whole years
     if m:
         ice_rows.append((float(m.group(2)), float(m.group(3))))
-if len(ice_rows) < 150:
+if len(ice_rows) != 220:                 # 104 DSS, 89 DE08, 19 DE08-2, 8 DSSW20K firn
     raise SystemExit(f"Law Dome table not parsed as expected: {len(ice_rows)} samples")
 ice_co2 = pd.DataFrame(ice_rows, columns=["age", "ppm"]).sort_values("age")
 ice_co2_1850 = ice_co2[ice_co2.age >= 1850]
@@ -78,10 +84,10 @@ for col, label in GAUGES.items():
     ref = s.loc[1993:2012]
     if len(ref) < 10:
         raise SystemExit(f"{col}: too few years in 1993-2012 to set a zero point")
-    gauges[label] = pts(s - ref.mean(), 0)
+    gauges[label] = yearly(s - ref.mean(), 0)
 trends = pd.read_csv(P / "tide_gauge_trends_mm_yr.csv").trend_1950_on.dropna()
 edges = np.arange(-10, 11, 1.0)
-hist = np.histogram(trends.clip(-10, 9.999), bins=edges)[0]
+hist = np.histogram(trends.clip(-10, 9.999), bins=edges)[0]   # the two end bars also hold what lies beyond them; the page says so
 
 # ---------------------------------------------------------------- ice
 ice = pd.read_csv(P / "seaice_extent_mkm2.csv", index_col=0)
@@ -311,7 +317,18 @@ numbers.update({
     "india_produced_change": NZ["produced_vs_consumed"]["India"]["produced_change_pct"],
     "corr_n_min": min(r[1] for r in corr["tree_cover_loss_mha"]), "corr_n_max": max(r[1] for r in corr["tree_cover_loss_mha"]),
     "ten_year_means": len(CB["by_period"]),
+    "antarctic_feb_all": s02["trend_1979_2026"]["mkm2_per_decade"], "antarctic_feb_all_se": s02["trend_1979_2026"]["se"],
+    "antarctic_sep_all": IS["sea_ice"]["S_09"]["trend_1979_2026"]["mkm2_per_decade"], "antarctic_sep_all_se": IS["sea_ice"]["S_09"]["trend_1979_2026"]["se"],
+    "airborne_all_pct": round(100 * float(budget.airborne_fraction.mean()), 0),
+    "airborne_year_lo": round(100 * float(budget.airborne_fraction.min()), 0), "airborne_year_hi": round(100 * float(budget.airborne_fraction.max()), 0),
+    "law_tested": int(law["tested_for_a_peak"]), "law_up": int(law["emitting_more_than_in_2015"]),
+    "law_index_2000": float(grp_index.in_law[2000]), "law_index_2018": float(grp_index.in_law[2018]),
+    "no_target_usa_share": status["No target"]["largest_share_of_group_pct"], "no_target_rest_change": status["No target"]["change_without_largest_pct"],
+    "loss_scatter_n": CORR["cross_country"][1]["n"], "loss_scatter_partial": CORR["cross_country"][1]["partial_given_latitude"][0],
+    "loss_scatter_p": CORR["cross_country"][1]["partial_given_latitude"][1],
 })
+if status["No target"]["largest"] != "United States":
+    raise SystemExit("the page text names the United States as the largest country without a target")
 bad = [k for k, v in numbers.items() if v is None or (isinstance(v, float) and v != v)]
 if bad:
     raise SystemExit(f"headline numbers missing: {bad}")
@@ -332,7 +349,7 @@ out = dict(
                 absorbed=[round(float(v), 2) for v in budget.absorbed_by_nature_gtc],
                 airborne=[round(100 * float(v), 1) for v in budget.airborne_fraction],
                 by_period={k: round(100 * v["airborne_fraction"], 1) for k, v in CB["by_period"].items()}),
-    o2={c: pts(pd.read_csv(P / "o2_annual_per_meg.csv", index_col=0)[c], 0) for c in ("alt", "ljo", "mlo", "cgo", "spo")},
+    o2={c: yearly(pd.read_csv(P / "o2_annual_per_meg.csv", index_col=0)[c], 0) for c in ("alt", "ljo", "mlo", "cgo", "spo")},
     forests=dict(years=years_fra, regions=regions,
                  natural=[round(float(v), 0) for v in fra.natural_mha_panel], planted=[round(float(v), 0) for v in fra.planted_mha_panel],
                  loss_years=[int(y) for y in gfw.index], drivers=drivers,

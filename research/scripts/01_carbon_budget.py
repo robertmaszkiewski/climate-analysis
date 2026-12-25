@@ -51,8 +51,15 @@ def noaa_csv(name):
     return pd.read_csv(RAW / "co2" / name, comment="#")
 
 
+MIN_MONTHS = 9              # a yearly O2 mean needs readings in at least this many months
+
+
 def scripps_o2(station):
-    """Annual means of the seasonally adjusted series, observed months only."""
+    """Annual means of the seasonally adjusted readings, measured months only.
+
+    The file also has columns whose gaps are filled from the publisher's fitted curve.
+    They are not used: a filled month is not a measurement (until 25 December 2026 they were).
+    """
     path = RAW / "o2" / f"monthly_o2_{station}.csv"
     lines = [ln for ln in path.read_text(encoding="utf-8", errors="replace").splitlines()
              if ln[:4].strip().isdigit()]
@@ -61,9 +68,9 @@ def scripps_o2(station):
     df = df.apply(pd.to_numeric, errors="coerce")
     last_obs = df.loc[df.o2.notna(), "date"].max()          # the file extrapolates the fit past this
     df = df[df.date <= last_obs]
-    n_obs = df.groupby("yr").o2.count()
-    ann = df.groupby("yr").o2_sa_fill.mean()
-    full = df.groupby("yr").mn.count() == 12
+    n_obs = df.groupby("yr").o2_sa.count()
+    ann = df.groupby("yr").o2_sa.mean()
+    full = (df.groupby("yr").mn.count() == 12) & (n_obs >= MIN_MONTHS)
     return ann[full], n_obs[full]
 
 
@@ -160,7 +167,7 @@ findings = dict(
     constants=dict(gtc_per_ppm=round(GTC_PER_PPM, 4), mol_o2_per_per_meg=MOL_O2_PER_MEG),
     co2_ppm=dict(first_year=int(gl_ann.index.min()), first=float(gl_ann.iloc[0]),
                  last_year=int(gl_ann.index.max()), last=float(gl_ann.iloc[-1])),
-    mean_2015_2024=ten.round(3).to_dict(),
+    mean_2015_2024=ten.round(5).to_dict(),
     latest_year={"year": last, **budget.loc[last].round(3).to_dict()},
     years_with_falling_co2=int((budget.atm_growth_ppm <= 0).sum()),
     years_total=int(len(budget)),

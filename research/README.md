@@ -36,16 +36,16 @@ This file covers part two of the study. Part one, the temperature record itself,
 |---|---|---|---|---|
 | 1 | Nature absorbs all the CO₂ we emit | CO₂ in the air rises despite the uptake | CO₂ rose in 67 of 67 years (1959–2025). In 2015–2024, 49% of emissions stayed in the air | **refuted** |
 | 2 | The rise in CO₂ comes from burning | oxygen does not fall, or falls much less than burning implies | oxygen falls at 5 stations; the fall is 80–86% of what burning alone implies | **not refuted** |
-| 3 | The world is losing forests | area stable or growing in both sources | area −4.7% since 1990 (reported), the loss has slowed; canopy disturbance is rising (satellite); carbon stock in biomass unchanged (reported) | **depends on the measure** |
-| 4 | Wood in buildings stores carbon on a meaningful scale | an amount comparable with fossil-fuel emissions | at most 0.17–0.25 GtC per year against 10.0 GtC per year. Half of all felled wood is burned | **the principle yes, the scale no** |
+| 3 | The world is losing forests | area stable or growing in both sources | area −4.7% since 1990 (reported). The net loss is smaller than in the 1990s but has not slowed further since 2000. The satellite file counts losses only, not area: canopy loss is higher than in 2001–2010, but detection improved in between. Carbon stock in biomass unchanged (reported) | **not refuted; how fast depends on the measure** |
+| 4 | Wood in buildings stores carbon on a meaningful scale | an amount tiny next to fossil-fuel emissions | at most 0.17–0.25 GtC per year against 10.0 GtC per year. Half of all felled wood is burned | **the principle yes, the scale no** |
 | 5 | Logging warms the place locally | no difference, or cooler after clearing, in all bands | tropics +0.9 to +1.2 K, 20–50°N +0.5 to +0.8 K; north of 50°N from −0.05 to +0.18 K | **consistent with one satellite study except in the far north, which is unresolved** |
 | 6 | Logging drives ice and sea level | no correlation once the trend is removed | the correlations vanish once the trend is removed; the control variable does better than logging | **no evidence in these data** |
-| 7 | Sea ice is vanishing at both poles | no decline at one of the poles | Arctic: long-term decline, no new record since 2012. Antarctic: growth until 2014, then a sharp fall | **Arctic yes, Antarctic ambiguous** |
+| 7 | Sea ice is vanishing at both poles | no decline at one of the poles | Arctic: long-term decline, no new record since 2012. Antarctic: growth until 2014, then a sharp fall; the trend over the whole record (−0.07 ± 0.08 in February, −0.07 ± 0.11 million km² per decade in September) cannot be told from zero | **Arctic yes, "both poles" not supported** |
 | 8 | Sea level is rising and accelerating | tide gauges and satellites disagree; no increase in the rate | two independent instruments agree on the rise and on the acceleration (satellites: +0.081 ± 0.017 mm per year, every year) | **not refuted** |
-| 9 | Ice sheets are losing mass faster and faster | constant mass; constant or falling rate | they are losing it (Antarctica −133, Greenland −218 Gt per year). The rate does not rise steadily: the result depends on the years chosen | **loss yes, acceleration not shown** |
-| 10 | Net zero targets have lowered world emissions | world emissions rise after 2015 | world +9.9% since 2015. Countries with a target in law: −10.3%, but their emissions were falling long before those laws | **world emissions are rising; the effect of targets was not tested** |
+| 9 | Ice sheets are losing mass faster and faster | constant mass; constant or falling rate | they are losing it (Antarctica −133, Greenland −218 Gt per year). The rate does not rise steadily: Antarctica lost less a year in 2018–2026 than in 2010–2017, in Greenland the changes are within the error | **loss yes; steady acceleration refuted for Antarctica, not shown for Greenland** |
+| 10 | Net zero targets have lowered world emissions | world emissions rise after 2015 | world +9.9% since 2015. Countries with a target in law: −10.3%. As a group they emitted as much in 2018 as in 2000 and fell only after that; 24 of the 31 that emit at least 5 Mt were already below an older peak | **refuted as worded: world emissions are rising. The effect of targets was not tested** |
 
-**What this part did not test:** that CO₂ causes the warming. Correlations between time series can neither show nor refute that (see the control variable in section 7). Part one adds a prediction test (CO₂ fitted on 1850–1990 predicts 1991–2025 with an average miss of 0.14 °C), which is a stronger check but still not proof of a cause. That would need spectral measurements of radiation, a separate module that is not planned yet.
+**What this part did not test:** that CO₂ causes the warming. Correlations between time series can neither show nor refute that (see the control variable in section 7). Part one adds a prediction test (CO₂ fitted on 1850–1990 predicts 1991–2025 with an average miss of 0.15 °C), which is a stronger check but still not proof of a cause. That would need spectral measurements of radiation, a separate module that is not planned yet.
 
 ## Results
 
@@ -54,12 +54,12 @@ This file covers part two of the study. Part one, the temperature record itself,
 Sources: NOAA GML (measured CO₂), Scripps O₂ Program (measured O₂), emissions from Our World in Data / Global Carbon Budget 2026 (reported; land-use emissions are modelled). Script `01_carbon_budget.py`.
 
 - CO₂: 336.86 ppm (1979) → 425.63 ppm (2025). Not one year of decline since 1959.
-- There are no measurements in the air before 1959, so for 1850 the source is air trapped in ice (Law Dome cores, Antarctica; measured): 287 ppm on average in 6 samples dated 1845–1855. Against the Mauna Loa mean for 2021–2025 that is +135 ppm. According to the source file, the air in one sample from the DE08 cores spans 10–12 years, and the dating error is smaller than ±3 years (DE08) and ±5 years (DSS), so this is a value for the years around 1850, not for one particular year.
-- Mean 2015–2024, in gigatonnes of carbon per year (GtC): fossil fuels 10.02, land-use change 1.39 (modelled), together 11.41. Growth in the atmosphere 5.57 (measured).
+- There are no measurements in the air before 1959, so for 1850 the source is air trapped in ice (Law Dome cores, Antarctica; measured): 286 ppm on average in 8 samples dated 1845–1855. Against the Mauna Loa mean for 2021–2025 that is +136 ppm. According to the source file, the air in one sample from the DE08 cores spans 10–12 years, and the dating error is smaller than ±3 years (DE08) and ±5 years (DSS), so this is a value for the years around 1850, not for one particular year.
+- Mean 2015–2024, in gigatonnes of carbon per year (GtC): fossil fuels 10.02 (with cement and other industry, as everywhere here; 9.49 without them), land-use change 1.39 (modelled), together 11.41. Growth in the atmosphere 5.57 (measured).
 - "Absorbed by land and oceans", 5.85 GtC per year, is the **difference** between emissions and growth in the air, not a separate measurement. An error in the emission estimate carries over to it.
-- That difference is **growing**: 3.16 GtC per year in the 1960s → 5.85 in 2015–2024. Nature has not "stopped working". Emissions grow faster.
+- That difference has **grown** since the 1960s: 3.16 GtC per year then, 6.26 in 2010–2019, 5.85 in 2015–2024. Nature has not "stopped working". Emissions grow faster.
 - Share of emissions staying in the air: 0.35–0.49 in successive decades, with no clear trend. Single years jump: 2024 gave 0.68, 2025 gave 0.36.
-- Oxygen: splitting the uptake between land and oceans (Keeling's method) gives a net 1.77 GtC per year for land and 2.78 for oceans in 2015–2025. **Weak point:** there is no cited value for oxygen exchange with the ocean, so the range for land is 0.05–2.5 GtC per year.
+- Oxygen: only months with a reading count, and a year needs at least nine of them. Splitting the uptake between land and oceans (Keeling's method) gives a net 1.78 GtC per year for land and 2.77 for oceans in 2015–2025. **Weak point:** there is no cited value for oxygen exchange with the ocean, so the range for land is 0.06–2.5 GtC per year.
 - The seasonal "breath" of plants (the gap between the yearly peak and trough of CO₂) in Alaska, 71°N: 14.5 ppm (1976–1985) → 18.5 ppm (2015–2024).
 
 Scale: all living biomass in the world's forests holds about 311 GtC (FAO, reported). Fossil fuels emit that much in 31 years at the present rate.
@@ -71,7 +71,7 @@ Two sources that measure **different things** and must not be merged.
 **FAO FRA 2025** (reported by countries, 236 of them, including 42 desk studies). Script `02_forests_fao.py`.
 
 - Forest area: 4,344.5 million ha (1990) → 4,140.6 million ha (2025), or −4.7%. Forests cover 31.8% of land.
-- Net rate of change: −10.73 million ha per year (1990s) → −4.07 million ha per year (2015–2025).
+- Net rate of change: −10.73 million ha per year (1990s) → −4.07 million ha per year (2015–2025). Since 2000 it has not slowed further: −3.73 in 2000–2015.
 - Natural forest −325 million ha, plantations and planted forest +120 million ha (225 countries with complete data).
 
 | Region | Change 1990–2025 | Net 2015–2025, million ha per year |
@@ -91,9 +91,9 @@ Declared deforestation: 15.8 million ha per year (1990s) → 8.5 million ha per 
 **Global Forest Watch / UMD** (Landsat satellite, 30% canopy threshold). Script `02b_forests_satellite.py`.
 
 - Tree cover in 2000: 3,993 million ha. Canopy loss 2001–2025: 543 million ha (13.6%).
-- Rate: 17.25 million ha per year (2001–2010) → 26.53 million ha per year (2016–2025).
+- Rate: 17.25 million ha per year (2001–2010) → 26.53 million ha per year (2016–2025). The publisher warns that better detection, introduced between 2011 and 2015, may make recent years look higher than earlier ones. Since 2015 there is no clear trend (+0.2 million ha per year, p = 0.51).
 - **This is not deforestation.** Every disappearance of canopy counts: a fire, or felling in a managed forest that will grow back. The file has no yearly series of gains.
-- Causes 2001–2025: permanent agriculture 31.8%, fires 30.1%, logging 24.9%, shifting cultivation 9.8%. In 2025 alone: fires 43.3%.
+- Causes 2001–2025: permanent agriculture 31.8%, fires 30.1%, logging 24.9%, shifting cultivation 9.8%. In 2025 alone: fires 43.3% (the publisher warns that causes in single years can be over- or underestimated).
 - Most: Russia 92 million ha (74% of it fires), Brazil 76 (73% agriculture), Canada 69 (68% fires), USA 51, Indonesia 33.
 
 ### 3. What happens to felled wood
@@ -117,7 +117,7 @@ Change in surface temperature after turning forest into cropland or grassland, i
 | Latitude band | Day (about 13:30) | Night (about 01:30) | Daily mean |
 |---|---|---|---|
 | north of 50°N | +0.7 to +0.8 | −0.6 to −0.2 | **−0.05 to +0.18** |
-| 20°N–50°N | +2.1 to +2.7 | −0.8 to −0.5 | **+0.5 to +0.8** |
+| 20°N–50°N | +2.1 to +2.7 | −0.8 to −0.4 | **+0.5 to +0.8** |
 | 20°S–20°N (tropics) | +2.4 to +2.7 | 0.0 to +0.2 | **+0.9 to +1.2** |
 | 20°S–50°S | +2.9 to +3.2 | too little data | too little data |
 
@@ -127,7 +127,7 @@ Change in surface temperature after turning forest into cropland or grassland, i
 - **Two studies from the same sensor disagree in the far north.** Li et al. 2015 report that clearing north of 50°N cools by 0.79 K and that the sign flips near 45°N. Here the yearly mean is close to zero and no flip is seen. In the tropics the sign agrees and the value is half as large (+1.0 against +2.4 K).
 - Limits: this is **surface** temperature, not air at 2 m (surface differences are larger). Clear sky only. The effect concerns the cleared patch itself, without any influence on its surroundings.
 
-Comparison of countries (change in forest cover against the warming rate in the ERA5 reanalysis, script `05_correlations.py`): after allowing for latitude the partial correlation is −0.05 (p = 0.51, 158 countries). **This does not refute the local effect.** ERA5 has a fixed vegetation map and a grid of about 31 km. It corrects near-surface temperature with weather stations, which are scarce in tropical forests, so the signal of clearing at a scale of a few kilometres is largely smoothed out.
+Comparison of countries (change in forest cover against the warming rate in the ERA5 reanalysis, script `05_correlations.py`): after allowing for latitude the partial correlation is −0.05 (p = 0.51, 158 countries). A second version, satellite canopy loss against warming in 2001–2025 for 139 countries, gives −0.18 (p = 0.033): at the same latitude more loss went with slower warming, the opposite of hypothesis 5. **Neither refutes the local effect.** ERA5 has a fixed vegetation map and a grid of about 31 km. It corrects near-surface temperature with weather stations, which are scarce in tropical forests, so the signal of clearing at a scale of a few kilometres is largely smoothed out.
 
 ### 5. Sea ice
 
@@ -154,9 +154,9 @@ From 2000–2004 the trend is clearly negative. From 2005 on it cannot be told a
 Sources: PSMSL (measured, 1,626 tide gauges), NOAA altimetry (satellite, since 1993), GFZ GravIS / GRACE (satellite plus the ICE-6G_D model of crustal motion).
 
 - Tide gauges with at least 60 years of data since 1950 (218 stations): median +1.94 mm per year, 76.6% rising. A tide gauge measures the sea relative to the land: Stockholm "falls" by 3.65 mm per year because the land there is rising.
-- The same 53 stations: 1.25 mm per year (1900–1959) → 1.97 mm per year (since 1960). 86.8% of them sped up.
+- The same 53 stations, each with at least 45 yearly values both in 1900–1959 and since 1960: 1.25 mm per year (1900–1959) → 1.97 mm per year (since 1960). 86.8% of them sped up.
 - Since 1993 (536 stations): median +3.42 mm per year.
-- Satellites: +3.23 mm per year in 1993–2025, +104 mm in total. First half of the period 2.64, second half 3.98 mm per year.
+- Satellites, 66°S to 66°N, up to February 2025: +3.23 mm per year, +104 mm in total. The series has no correction for the land still rebounding after the ice age, which NOAA puts at +0.2 to +0.5 mm per year. First half of the period 2.64, second half 3.98 mm per year.
 - **An attempt that failed:** a single "world sea level" curve from tide gauges alone, by the simplest recipe (median of year-to-year changes). For 1993–2024, where it can be compared with satellites (3.23 mm per year), it gave 0.60 mm per year (68 stations with 100 years of data), 1.14 (95 stations), 1.22 (135 stations) and 3.11 (218 stations with 60 years since 1950). The result depends on the choice of stations, because 82–90% of long-record stations lie north of 30°N and only 3–6% in the southern hemisphere. That is why the page shows no global curve before 1993, only the raw records of six ports (Brest since 1807) and the spread of trends at all stations. Reconstructions by other authors exist, but they are derived products, not measurements.
 
 Ice sheets 2002–2026 (loss of mass, Gt per year):
@@ -168,26 +168,26 @@ Ice sheets 2002–2026 (loss of mass, Gt per year):
 
 - Together about 0.97 mm of sea level per year.
 - The rate does not rise steadily. Compare the first period with the second and you see acceleration; compare the second with the third and you see slowing. In Antarctica both changes are well beyond the error (−112 ± 27 and +141 ± 24 Gt per year); in Greenland neither is (−36 ± 41 and +72 ± 41). The curvature of the fit for the whole period cannot be told from zero (Antarctica +2.3 ± 4.1, Greenland +5.2 ± 3.2 Gt per year²).
-- There is an 11-month gap between the satellite missions (mid-2017 to mid-2018). Mean of the 12 months before the gap and the 12 after it: Antarctica −951 → −1,317 Gt in 2.2 years, or −168 Gt per year, in line with the rate of 2010–2017. No jump between the missions is visible.
+- There is an 11-month gap between the satellite missions (mid-2017 to mid-2018). Mean of the 12 months before the gap and the 12 after it: Antarctica −951 → −1,317 Gt in 2.2 years, or −168 Gt per year, in line with the rate of 2010–2017, so no jump between the missions is visible. For Greenland the same test gives −1,498 → −1,732 Gt, or −107 Gt per year against −240 in 2010–2017, so there an offset between the missions cannot be ruled out. The rates within each period do not depend on it.
 
 ### 7. Correlations: logging against ice and sea
 
-Script `05_correlations.py`, years 2001–2025.
+Script `05_correlations.py`. Canopy loss covers 2001–2025; every other row uses all the years both series have. A year-to-year change counts only between two neighbouring years.
 
 | Pair | Levels | Trend removed | Year-to-year changes |
 |---|---|---|---|
 | canopy loss and Arctic ice (September) | −0.63 | −0.19 | −0.34 (p = 0.10) |
 | canopy loss and sea level | +0.86 | +0.17 | +0.13 |
-| canopy loss and Greenland mass | −0.85 | −0.10 | +0.04 |
+| canopy loss and Greenland mass | −0.85 | −0.17 | −0.21 |
 | **control:** panel production and Arctic ice | −0.91 | −0.38 | −0.06 |
 | **control:** panel production and sea level | +0.97 | −0.54 | −0.17 |
 | global temperature and sea level | +0.93 | +0.49 | +0.44 (p = 0.013) |
 | El Niño and CO₂ growth a year later | +0.19 | +0.34 | +0.38 (p = 0.001) |
 | fossil emissions and yearly CO₂ growth | +0.78 | +0.15 | +0.05 |
 
-Production of furniture panels "predicts" Arctic melting better than logging does. The control has more years; on the years both have (2001–2024) it is still ahead: −0.72 against −0.63 for Arctic ice, +0.95 against +0.86 for sea level. That shows what correlations on raw levels are worth. The links that survived all three tests: temperature and sea level, and El Niño and yearly CO₂ growth.
+Production of wood-based panels "predicts" Arctic melting better than logging does. The control has more years; on the years both have (2001–2024) it is still ahead: −0.72 against −0.63 for Arctic ice, +0.95 against +0.86 for sea level. That shows what correlations on raw levels are worth. Temperature and sea level is the one link in this table that survived all three tests. El Niño and yearly CO₂ growth survived the two harder ones, but not the one on raw levels (p = 0.12).
 
-The last two rows matter for both sides of the argument. From year to year, CO₂ growth is tied more clearly to El Niño than to emissions (r = 0.38, about 14% of the variation; the rest stays unexplained). Emissions show only over decades: mean growth rose from 0.82 ppm per year in the 1960s to 2.53 ppm per year in the last decade.
+The last two rows matter for both sides of the argument. From year to year, CO₂ growth is tied more clearly to El Niño than to emissions (r = 0.38, about 15% of the variation; the rest stays unexplained). Emissions show only over decades: mean growth rose from 0.82 ppm per year in the 1960s to 2.53 ppm per year in the last decade.
 
 ### 8. Net zero
 
@@ -202,23 +202,25 @@ The last two rows matter for both sides of the argument. From year to year, CO�
 | pledge | 17 | 5.0% | +28.0% |
 | no target (mainly the USA) | 5 | 13.3% | −5.5% |
 
-- Countries with a target in law are cutting emissions, but 24 of 31 (those emitting at least 5 Mt) peaked before 2015. The United Kingdom in 1972, France in 1973, Germany in 1979, Russia in 1989. The decline began decades before the net zero laws.
-- Countries without a target cut emissions too (−5.5%).
+- Countries with a target in law are cutting emissions as a group, but 24 of 31 (those emitting at least 5 Mt) are below a peak they reached before 2015: the United Kingdom in 1972, France in 1973, Germany in 1979, Russia in 1989. There the decline began long before the net zero laws.
+- The other side of the same data: the group as a whole emitted as much in 2018 as in 2000 (index 100.7 and 100.5, 2015 = 100). It fell only after that, a period that includes the pandemic.
+- The group without a target is down 5.5%, but that is the USA: 97% of the group, −6.2%. The other four (Bolivia, Guinea, Libya, Syria) are together up 27%.
+- The rise in the government-document group is 97% China and India. The other 59 countries are together up 2.2%.
 - **These numbers must not be read as evidence that a target works or does not work.** The file has no dates of adoption, so the pace before and after cannot be compared. This is a description, not a test of cause.
 
 **Has anyone reached the goal.**
 
 - The three countries that declare it still emit: Bhutan 1.84 Mt CO₂ per year (1.44 in 2015), Gabon 4.53 Mt, Suriname 2.66 Mt. Forests cover 70%, 91% and 94% of their area (FAO). They balance emissions with forest uptake; the declarations are their own, without outside verification. Together they are 0.02% of world emissions.
-- No large emitter is close to zero **in CO₂ emissions from fossil fuels**. The fifteen countries furthest below their own peak (all emitting at least 20 Mt, in order):
+- No large emitter is close to zero **in CO₂ emissions from fossil fuels**. The fifteen countries furthest below their own peak (all emitting at least 20 Mt, in order; the peak is the highest three-year mean, set against the mean of 2023–2025):
 
 | Country | Peak | Change since peak | Change in "consumed" since 1990 | Tonnes of CO₂ per person |
 |---|---|---|---|---|
 | Ukraine | 1986 | −81% | −69% | 3.6 |
-| Romania | 1988 | −69% | −53% | 3.3 |
+| Romania | 1988 | −69% | −52% | 3.3 |
 | North Korea | 1988 | −68% | no data | 2.3 |
 | Bulgaria | 1986 | −62% | −44% | 5.0 |
 | Denmark | 1996 | −61% | −21% | 4.1 |
-| Czechia | 1985 | −57% | −38% | 7.3 |
+| Czechia | 1985 | −57% | −37% | 7.3 |
 | Syria | 2008 | −56% | no data | 1.1 |
 | Finland | 2003 | −56% | −48% | 5.2 |
 | Hungary | 1979 | −56% | −37% | 4.0 |
@@ -234,15 +236,15 @@ The last two rows matter for both sides of the argument. From year to year, CO�
 
 **Does it show in the air and in temperature.**
 
-- The 34 countries with a target in law cut emissions since 2015 by a net 736 Mt together, or 1.9% of world emissions (two of them are still increasing; the total also includes Russia and Ukraine).
+- The 34 countries with a target in law cut emissions since 2015 by a net 736 Mt together, or 1.9% of world emissions (seven of them emit more than in 2015, above all Russia, +129 Mt).
 - Translated to the atmosphere, that is 0.046 ppm less yearly CO₂ growth. Mean growth in the last decade is 2.53 ppm per year, and natural year-to-year swings are ±0.49 ppm. The effect is ten times smaller than those swings, so it cannot be seen in the measurements.
 - Over the same time the rest of the world raised its emissions several times more, so CO₂ growth in the air did not slow: 2.38 ppm per year in 2010–2019 and 2.53 in 2016–2025 (the periods partly overlap).
 - Temperature: there is nothing to measure. CO₂ mixes through the whole atmosphere, so a country that cuts emissions does not get cooler air of its own. This is reasoning, not a test from this project.
 
 **World emissions.**
 
-- Fossil fuels: 22.8 Gt CO₂ (1990) → 35.5 (2015, the Paris Agreement) → 39.0 (2025). Since 2015 **+9.9%**.
-- Of 134 countries emitting at least 5 Mt: 56 are clearly cutting (29.3% of world emissions), 55 are still increasing (53.4%), 23 are in between.
+- Fossil fuels and cement: 22.8 Gt CO₂ (1990) → 35.5 (2015, the Paris Agreement) → 39.0 (2025). Since 2015 **+9.9%**.
+- Of 134 countries emitting at least 5 Mt: 56 are clearly cutting (at least 10% below a peak ten or more years old; 29.3% of world emissions), 55 are still increasing (three-year peak in 2022 or later; 53.4%), 23 are in between.
 - Since 2015: total cuts −1,819 Mt (USA −331, Japan −258, Germany −225, United Kingdom −103), total increases +5,226 Mt (China +2,476, India +973).
 - Emissions produced at home against "consumed" (with imported goods), 1990 → 2024:
 
@@ -255,9 +257,19 @@ The last two rows matter for both sides of the argument. From year to year, CO�
 | USA | −4.3% | +7.8% |
 | China | +398% | +361% |
 
-- GDP up and emissions down in 2005–2022: 42 of 114 countries (29 also after allowing for imports). That is 24.8% of world emissions.
+- GDP up and emissions down in 2005–2022: 42 of 114 countries. Of the 36 among them with data on imported goods, 29 also after allowing for imports. That is 24.8% of world emissions.
 - The 2020 test: emissions fell by 5.3% and CO₂ growth in the atmosphere barely moved (2.48 → 2.34 ppm). A one-year cut of that size is lost in weather-driven variation.
 - Arithmetic: for CO₂ to stop rising **today**, emissions would have to fall by about 49%. How uptake would behave afterwards is reasoning, not measurement.
+
+## Corrected on 25 December 2026
+
+A full recount against the raw files. The figures in the verdict table held. These things were wrong:
+
+- **CO₂ around 1850:** 286 ppm from 8 samples, not 287 from 6. Script 08 skipped 8 of 220 samples whose age is printed without a decimal point.
+- **Correlations with the ice sheets and the Antarctic yearly mean:** script 05 counted the change across missing years (2017–2018, 1987–1988) as one year and removed the trend by position, not by year. Now −0.17 and −0.21 for canopy loss and Greenland, not −0.10 and +0.04.
+- **Oxygen:** script 01 used a column whose gaps are filled from the publisher's curve. Now only measured months count.
+- **Wording:** the refuting result of hypothesis 4 was written the wrong way round; "two" countries with a target in law still above 2015 are seven; the verdicts on hypotheses 3, 7, 9 and 10 now follow the test each of them states.
+- **Left out before:** the publisher's warning about satellite detection, the second country test, the step in Greenland's mass between the missions, and the fact that the group without a target is the USA.
 
 ## Agreement with the publishers
 
@@ -267,7 +279,7 @@ Forest area, the ranking of countries, wood removals, canopy loss and the share 
 |---|---|---|---|
 | net forest change 2015–2025 | −4.07 million ha per year | −4.12 | file downloaded from the current platform, after corrections |
 | deforestation 2015–2025 | 8.5–9.5 million ha per year | 10.9 | FAO fills in countries that supplied no data |
-| altimetry trend | 3.23 mm per year | 3.17 | different fitting method |
+| altimetry trend | 3.23 mm per year | 3.17 | here every reading counts, so years with two satellites weigh twice; with equal weight in time it is 3.16–3.18 |
 
 ## Open issues
 
@@ -349,16 +361,16 @@ Ten plik opisuje część drugą badania. Część pierwsza, czyli sam zapis tem
 |---|---|---|---|---|
 | 1 | Przyroda pochłania cały emitowany CO₂ | CO₂ w powietrzu rośnie mimo pochłaniania | CO₂ rósł w 67 z 67 lat (1959–2025). W latach 2015–2024 w powietrzu zostawało 49% emisji | **obalona** |
 | 2 | Przyrost CO₂ pochodzi ze spalania | tlen nie spada albo spada dużo słabiej, niż wynika ze spalania | tlen spada na 5 stacjach; spadek to 80–86% tego, co wynika z samego spalania | **nieobalona** |
-| 3 | Świat traci lasy | powierzchnia stała lub rosnąca w obu źródłach | powierzchnia −4,7% od 1990 (raport), tempo strat zwolniło; zaburzenia koron rosną (satelita); zapas węgla w biomasie bez zmian (raport) | **zależy od miary** |
-| 4 | Drewno w budynkach zatrzymuje węgiel na znaczącą skalę | ilość porównywalna z emisjami z paliw kopalnych | najwyżej 0,17–0,25 GtC/rok wobec 10,0 GtC/rok. Połowa ściętego drewna jest palona | **zasada tak, skala nie** |
+| 3 | Świat traci lasy | powierzchnia stała lub rosnąca w obu źródłach | powierzchnia −4,7% od 1990 (raport). Strata netto jest mniejsza niż w latach 90., ale od 2000 już nie zwalnia. Plik satelitarny liczy tylko straty, a nie powierzchnię: utrata koron jest większa niż w latach 2001–2010, ale po drodze poprawiło się wykrywanie. Zapas węgla w biomasie bez zmian (raport) | **nieobalona; tempo zależy od miary** |
+| 4 | Drewno w budynkach zatrzymuje węgiel na znaczącą skalę | ilość znikoma wobec emisji z paliw kopalnych | najwyżej 0,17–0,25 GtC/rok wobec 10,0 GtC/rok. Połowa ściętego drewna jest palona | **zasada tak, skala nie** |
 | 5 | Wycinka ociepla teren lokalnie | brak różnicy lub chłodniej po wycince we wszystkich pasach | tropiki +0,9 do +1,2 K, pas 20–50°N +0,5 do +0,8 K; na północ od 50°N od −0,05 do +0,18 K | **zgodna z jednym opracowaniem satelitarnym poza daleką północą, która jest nierozstrzygnięta** |
 | 6 | Wycinka steruje lodem i poziomem mórz | brak korelacji po usunięciu trendu | korelacje znikają po usunięciu trendu; zmienna kontrolna wypada lepiej niż wycinka | **brak dowodu w tych danych** |
-| 7 | Lód morski znika na obu biegunach | brak spadku na którymś biegunie | Arktyka: spadek w długim okresie, bez nowego rekordu od 2012. Antarktyka: wzrost do 2014, potem gwałtowny spadek | **Arktyka tak, Antarktyka niejednoznacznie** |
+| 7 | Lód morski znika na obu biegunach | brak spadku na którymś biegunie | Arktyka: spadek w długim okresie, bez nowego rekordu od 2012. Antarktyka: wzrost do 2014, potem gwałtowny spadek; trendu z całego zapisu (−0,07 ± 0,08 w lutym, −0,07 ± 0,11 mln km² na dekadę we wrześniu) nie da się odróżnić od zera | **Arktyka tak, „na obu biegunach" niepotwierdzone** |
 | 8 | Poziom mórz rośnie i przyspiesza | mareografy i satelity rozbieżne; brak wzrostu tempa | dwa niezależne przyrządy zgodne co do wzrostu i przyspieszenia (satelity: co rok o 0,081 ± 0,017 mm/rok szybciej) | **nieobalona** |
-| 9 | Lądolody tracą masę coraz szybciej | masa stała; tempo stałe lub malejące | tracą (Antarktyda −133, Grenlandia −218 Gt/rok). Tempo nie rośnie w sposób ciągły: wynik zależy od wyboru lat | **utrata tak, przyspieszenie nie wykazane** |
-| 10 | Cele net zero obniżyły emisje świata | emisje świata rosną po 2015 | świat +9,9% od 2015. Kraje z celem w prawie: −10,3%, ale ich emisje spadały na długo przed tymi ustawami | **emisje świata rosną; wpływ celów nie został zbadany** |
+| 9 | Lądolody tracą masę coraz szybciej | masa stała; tempo stałe lub malejące | tracą (Antarktyda −133, Grenlandia −218 Gt/rok). Tempo nie rośnie w sposób ciągły: Antarktyda traciła rocznie mniej w latach 2018–2026 niż w 2010–2017, a na Grenlandii zmiany mieszczą się w błędzie | **utrata tak; stałe przyspieszenie obalone dla Antarktydy, niewykazane dla Grenlandii** |
+| 10 | Cele net zero obniżyły emisje świata | emisje świata rosną po 2015 | świat +9,9% od 2015. Kraje z celem w prawie: −10,3%. Jako grupa emitowały w 2018 tyle co w 2000 i spadły dopiero później; 24 z 31 krajów o emisji co najmniej 5 Mt było już poniżej dawnego szczytu | **w tym brzmieniu obalona: emisje świata rosną. Wpływ celów nie został zbadany** |
 
-**Czego ta część nie sprawdziła:** że to CO₂ powoduje ocieplenie. Z korelacji szeregów czasowych nie da się tego ani wykazać, ani obalić (patrz zmienna kontrolna w części 7). Część pierwsza dodaje test przewidywania (CO₂ dopasowane do lat 1850–1990 przewiduje lata 1991–2025 ze średnim błędem 0,14 °C), czyli mocniejsze sprawdzenie, ale nadal nie dowód przyczyny. Wymagałby on pomiarów widmowych promieniowania, w osobnym module, jeszcze niezaplanowanym.
+**Czego ta część nie sprawdziła:** że to CO₂ powoduje ocieplenie. Z korelacji szeregów czasowych nie da się tego ani wykazać, ani obalić (patrz zmienna kontrolna w części 7). Część pierwsza dodaje test przewidywania (CO₂ dopasowane do lat 1850–1990 przewiduje lata 1991–2025 ze średnim błędem 0,15 °C), czyli mocniejsze sprawdzenie, ale nadal nie dowód przyczyny. Wymagałby on pomiarów widmowych promieniowania, w osobnym module, jeszcze niezaplanowanym.
 
 ## Wyniki
 
@@ -367,12 +379,12 @@ Ten plik opisuje część drugą badania. Część pierwsza, czyli sam zapis tem
 Źródła: NOAA GML (pomiar CO₂), Scripps O₂ Program (pomiar O₂), emisje wg Our World in Data / Global Carbon Budget 2026 (raport; emisje ze zmian użytkowania ziemi to model). Skrypt `01_carbon_budget.py`.
 
 - CO₂: 336,86 ppm (1979) → 425,63 ppm (2025). Ani jednego roku spadku od 1959.
-- Przed 1959 nie ma pomiarów w powietrzu, więc dla 1850 źródłem jest powietrze uwięzione w lodzie (rdzenie Law Dome, Antarktyda; pomiar): średnio 287 ppm w 6 próbkach datowanych na lata 1845–1855. Wobec średniej z Mauna Loa z lat 2021–2025 to +135 ppm. Według opisu w pliku źródłowym powietrze w jednej próbce z rdzeni DE08 pochodzi z okresu 10–12 lat, a niepewność datowania jest mniejsza niż ±3 lata (DE08) i ±5 lat (DSS), więc to wartość dla okolic 1850, nie dla konkretnego roku.
-- Średnia 2015–2024, w gigatonach węgla na rok (GtC): paliwa kopalne 10,02, zmiany użytkowania ziemi 1,39 (model), razem 11,41. Przyrost w atmosferze 5,57 (pomiar).
+- Przed 1959 nie ma pomiarów w powietrzu, więc dla 1850 źródłem jest powietrze uwięzione w lodzie (rdzenie Law Dome, Antarktyda; pomiar): średnio 286 ppm w 8 próbkach datowanych na lata 1845–1855. Wobec średniej z Mauna Loa z lat 2021–2025 to +136 ppm. Według opisu w pliku źródłowym powietrze w jednej próbce z rdzeni DE08 pochodzi z okresu 10–12 lat, a niepewność datowania jest mniejsza niż ±3 lata (DE08) i ±5 lat (DSS), więc to wartość dla okolic 1850, nie dla konkretnego roku.
+- Średnia 2015–2024, w gigatonach węgla na rok (GtC): paliwa kopalne 10,02 (z cementem i innym przemysłem, jak wszędzie tutaj; bez nich 9,49), zmiany użytkowania ziemi 1,39 (model), razem 11,41. Przyrost w atmosferze 5,57 (pomiar).
 - „Pochłonięte przez lądy i oceany" 5,85 GtC/rok to **różnica** między emisjami a przyrostem w powietrzu, nie osobny pomiar. Błąd w szacunku emisji przenosi się na tę liczbę.
-- Ta różnica **rośnie**: 3,16 GtC/rok w latach 60. → 5,85 w latach 2015–2024. Przyroda nie „przestała działać". Emisje rosną szybciej.
+- Ta różnica **wzrosła** od lat 60.: wtedy 3,16 GtC/rok, w latach 2010–2019 6,26, w latach 2015–2024 5,85. Przyroda nie „przestała działać". Emisje rosną szybciej.
 - Udział emisji zostający w powietrzu: 0,35–0,49 w kolejnych dekadach, bez wyraźnego trendu. Pojedyncze lata skaczą: 2024 dało 0,68, 2025 dało 0,36.
-- Tlen: podział pochłaniania na lądy i oceany (metoda Keelinga) daje w latach 2015–2025 lądy netto 1,77 GtC/rok, oceany 2,78. **Słaby punkt:** brak cytowanej wartości dla wymiany tlenu z oceanem, więc zakres dla lądów to 0,05–2,5 GtC/rok.
+- Tlen: liczą się tylko miesiące z pomiarem, a rok musi ich mieć co najmniej dziewięć. Podział pochłaniania na lądy i oceany (metoda Keelinga) daje w latach 2015–2025 lądy netto 1,78 GtC/rok, oceany 2,77. **Słaby punkt:** brak cytowanej wartości dla wymiany tlenu z oceanem, więc zakres dla lądów to 0,06–2,5 GtC/rok.
 - Sezonowy „oddech" roślin (różnica między szczytem a dołkiem CO₂ w roku) na Alasce, 71°N: 14,5 ppm (1976–1985) → 18,5 ppm (2015–2024).
 
 Skala: cała żywa biomasa lasów świata to około 311 GtC (raport FAO). Tyle paliwa kopalne emitują w 31 lat przy obecnym tempie.
@@ -384,7 +396,7 @@ Dwa źródła, które mierzą **różne rzeczy** i nie wolno ich łączyć.
 **FAO FRA 2025** (raport państw, 236 krajów, w tym 42 opracowania zastępcze). Skrypt `02_forests_fao.py`.
 
 - Powierzchnia lasów: 4 344,5 mln ha (1990) → 4 140,6 mln ha (2025), czyli −4,7%. Lasy zajmują 31,8% lądów.
-- Tempo zmiany netto: −10,73 mln ha/rok (lata 90.) → −4,07 mln ha/rok (2015–2025).
+- Tempo zmiany netto: −10,73 mln ha/rok (lata 90.) → −4,07 mln ha/rok (2015–2025). Od 2000 już nie zwalnia: −3,73 w latach 2000–2015.
 - Las naturalny −325 mln ha, plantacje i nasadzenia +120 mln ha (225 krajów z pełnymi danymi).
 
 | Region | Zmiana 1990–2025 | Netto 2015–2025, mln ha/rok |
@@ -404,9 +416,9 @@ Deklarowane wylesianie: 15,8 mln ha/rok (lata 90.) → 8,5 mln ha/rok (2020–20
 **Global Forest Watch / UMD** (satelita Landsat, próg 30% zwarcia koron). Skrypt `02b_forests_satellite.py`.
 
 - Pokrywa drzew w 2000 r.: 3 993 mln ha. Utrata koron 2001–2025: 543 mln ha (13,6%).
-- Tempo: 17,25 mln ha/rok (2001–2010) → 26,53 mln ha/rok (2016–2025).
+- Tempo: 17,25 mln ha/rok (2001–2010) → 26,53 mln ha/rok (2016–2025). Wydawca ostrzega, że lepsze wykrywanie, wprowadzane w latach 2011–2015, może zawyżać ostatnie lata względem wcześniejszych. Od 2015 nie ma wyraźnego trendu (+0,2 mln ha/rok, p = 0,51).
 - **To nie jest wylesianie.** Liczy się każde zniknięcie koron: pożar, zrąb w lesie gospodarczym, który odrośnie. Plik nie ma rocznej serii przyrostu.
-- Przyczyny 2001–2025: trwałe rolnictwo 31,8%, pożary 30,1%, pozyskanie drewna 24,9%, rolnictwo żarowe 9,8%. W samym 2025: pożary 43,3%.
+- Przyczyny 2001–2025: trwałe rolnictwo 31,8%, pożary 30,1%, pozyskanie drewna 24,9%, rolnictwo żarowe 9,8%. W samym 2025: pożary 43,3% (wydawca ostrzega, że przyczyny w pojedynczych latach mogą być zawyżone albo zaniżone).
 - Najwięcej: Rosja 92 mln ha (74% to pożary), Brazylia 76 (73% rolnictwo), Kanada 69 (68% pożary), USA 51, Indonezja 33.
 
 ### 3. Co się dzieje ze ściętym drewnem
@@ -430,7 +442,7 @@ Zmiana temperatury powierzchni po zamianie lasu na pole lub łąkę, w kelwinach
 | Pas szerokości | W dzień (ok. 13:30) | W nocy (ok. 01:30) | Średnia dobowa |
 |---|---|---|---|
 | na północ od 50°N | +0,7 do +0,8 | −0,6 do −0,2 | **−0,05 do +0,18** |
-| 20°N–50°N | +2,1 do +2,7 | −0,8 do −0,5 | **+0,5 do +0,8** |
+| 20°N–50°N | +2,1 do +2,7 | −0,8 do −0,4 | **+0,5 do +0,8** |
 | 20°S–20°N (tropiki) | +2,4 do +2,7 | 0,0 do +0,2 | **+0,9 do +1,2** |
 | 20°S–50°S | +2,9 do +3,2 | za mało danych | za mało danych |
 
@@ -440,7 +452,7 @@ Zmiana temperatury powierzchni po zamianie lasu na pole lub łąkę, w kelwinach
 - **Dwa opracowania tego samego czujnika nie zgadzają się na dalekiej północy.** Li i in. 2015 podają, że wycinka na północ od 50°N chłodzi o 0,79 K, a znak odwraca się koło 45°N. Tutaj średnia roczna jest bliska zera i nie widać odwrócenia. W tropikach znak jest zgodny, a wartość o połowę mniejsza (+1,0 wobec +2,4 K).
 - Ograniczenia: temperatura **powierzchni**, nie powietrza na 2 m (różnice powierzchni są większe). Tylko bezchmurne niebo. Efekt dotyczy samego wyciętego płata, bez wpływu na okolicę.
 
-Porównanie krajów (zmiana lesistości a tempo ocieplenia wg reanalizy ERA5, skrypt `05_correlations.py`): po uwzględnieniu szerokości geograficznej korelacja cząstkowa −0,05 (p = 0,51, 158 krajów). **To nie obala efektu lokalnego.** Model ERA5 ma stałą mapę roślinności i siatkę około 31 km. Temperaturę przy gruncie koryguje stacjami pogodowymi, których w lasach tropikalnych jest mało, więc sygnał wycinki w skali kilku kilometrów jest w dużej mierze wygładzony.
+Porównanie krajów (zmiana lesistości a tempo ocieplenia wg reanalizy ERA5, skrypt `05_correlations.py`): po uwzględnieniu szerokości geograficznej korelacja cząstkowa −0,05 (p = 0,51, 158 krajów). Druga wersja, utrata koron z satelity a ocieplenie w latach 2001–2025 w 139 krajach, daje −0,18 (p = 0,033): przy tej samej szerokości większa utrata szła w parze z wolniejszym ociepleniem, odwrotnie niż w hipotezie 5. **Żaden z tych testów nie obala efektu lokalnego.** Model ERA5 ma stałą mapę roślinności i siatkę około 31 km. Temperaturę przy gruncie koryguje stacjami pogodowymi, których w lasach tropikalnych jest mało, więc sygnał wycinki w skali kilku kilometrów jest w dużej mierze wygładzony.
 
 ### 5. Lód morski
 
@@ -467,9 +479,9 @@ Od 2000–2004 trend jest wyraźnie ujemny. Od 2005 w górę nie da się go odr�
 Źródła: PSMSL (pomiar, 1 626 mareografów), NOAA altymetria (satelita, od 1993), GFZ GravIS / GRACE (satelita plus model ruchu skorupy ICE-6G_D).
 
 - Mareografy z co najmniej 60 latami danych od 1950 (218 stacji): mediana +1,94 mm/rok, 76,6% rośnie. Mareograf mierzy morze względem lądu: Sztokholm „opada" o 3,65 mm/rok, bo ląd się tam podnosi.
-- Te same 53 stacje: 1,25 mm/rok (1900–1959) → 1,97 mm/rok (od 1960). Przyspieszyło 86,8% z nich.
+- Te same 53 stacje, każda z co najmniej 45 wartościami rocznymi i w latach 1900–1959, i od 1960: 1,25 mm/rok (1900–1959) → 1,97 mm/rok (od 1960). Przyspieszyło 86,8% z nich.
 - Od 1993 (536 stacji): mediana +3,42 mm/rok.
-- Satelity: +3,23 mm/rok w latach 1993–2025, łącznie +104 mm. Pierwsza połowa okresu 2,64, druga 3,98 mm/rok.
+- Satelity, od 66°S do 66°N, do lutego 2025: +3,23 mm/rok, łącznie +104 mm. Seria nie ma poprawki na ląd, który wciąż podnosi się po epoce lodowej; NOAA szacuje ją na +0,2 do +0,5 mm/rok. Pierwsza połowa okresu 2,64, druga 3,98 mm/rok.
 - **Próba, która się nie udała:** jedna krzywa „poziom mórz świata" z samych mareografów, policzona najprostszym przepisem (mediana zmian rok do roku). Dla lat 1993–2024, gdzie można ją porównać z satelitami (3,23 mm/rok), dała 0,60 mm/rok (68 stacji ze 100 latami danych), 1,14 (95 stacji), 1,22 (135 stacji) i 3,11 (218 stacji z 60 latami od 1950). Wynik zależy od doboru stacji, bo 82–90% stacji o długim zapisie stoi na północ od 30°N, a tylko 3–6% na półkuli południowej. Dlatego strona nie pokazuje globalnej krzywej sprzed 1993, tylko surowe zapisy sześciu portów (Brest od 1807) i rozkład trendów wszystkich stacji. Rekonstrukcje innych autorów istnieją, ale są opracowaniami, nie pomiarem.
 
 Lądolody 2002–2026 (ubytek masy, Gt/rok):
@@ -481,26 +493,26 @@ Lądolody 2002–2026 (ubytek masy, Gt/rok):
 
 - Razem około 0,97 mm poziomu mórz rocznie.
 - Tempo nie rośnie w sposób ciągły. Kto porówna pierwszy okres z drugim, zobaczy przyspieszenie; kto drugi z trzecim, zobaczy hamowanie. Na Antarktydzie obie zmiany są wyraźnie większe od błędu (−112 ± 27 i +141 ± 24 Gt/rok), na Grenlandii żadna (−36 ± 41 i +72 ± 41). Krzywizny dopasowania dla całego okresu nie da się odróżnić od zera (Antarktyda +2,3 ± 4,1, Grenlandia +5,2 ± 3,2 Gt/rok²).
-- Między misjami satelitarnymi jest 11 miesięcy przerwy (połowa 2017 – połowa 2018). Średnia z 12 miesięcy przed przerwą i 12 po niej: Antarktyda −951 → −1 317 Gt w 2,2 roku, czyli −168 Gt/rok, zgodnie z tempem lat 2010–2017. Nie widać skoku między misjami.
+- Między misjami satelitarnymi jest 11 miesięcy przerwy (połowa 2017 – połowa 2018). Średnia z 12 miesięcy przed przerwą i 12 po niej: Antarktyda −951 → −1 317 Gt w 2,2 roku, czyli −168 Gt/rok, zgodnie z tempem lat 2010–2017, więc nie widać skoku między misjami. Dla Grenlandii ten sam test daje −1 498 → −1 732 Gt, czyli −107 Gt/rok wobec −240 w latach 2010–2017, więc tam przesunięcia między misjami nie da się wykluczyć. Tempo wewnątrz każdego okresu od niego nie zależy.
 
 ### 7. Korelacje: wycinka a lód i morze
 
-Skrypt `05_correlations.py`, lata 2001–2025.
+Skrypt `05_correlations.py`. Utrata koron obejmuje lata 2001–2025; każdy inny wiersz korzysta ze wszystkich lat, które mają obie serie. Zmiana rok do roku liczy się tylko między sąsiednimi latami.
 
 | Para | Poziomy | Bez trendu | Zmiany rok do roku |
 |---|---|---|---|
 | utrata koron a lód Arktyki (wrzesień) | −0,63 | −0,19 | −0,34 (p = 0,10) |
 | utrata koron a poziom mórz | +0,86 | +0,17 | +0,13 |
-| utrata koron a masa Grenlandii | −0,85 | −0,10 | +0,04 |
+| utrata koron a masa Grenlandii | −0,85 | −0,17 | −0,21 |
 | **kontrola:** produkcja płyt a lód Arktyki | −0,91 | −0,38 | −0,06 |
 | **kontrola:** produkcja płyt a poziom mórz | +0,97 | −0,54 | −0,17 |
 | temperatura globalna a poziom mórz | +0,93 | +0,49 | +0,44 (p = 0,013) |
 | El Niño a przyrost CO₂ rok później | +0,19 | +0,34 | +0,38 (p = 0,001) |
 | emisje kopalne a roczny przyrost CO₂ | +0,78 | +0,15 | +0,05 |
 
-Produkcja płyt meblowych „przewiduje" topnienie Arktyki lepiej niż wycinka. Kontrola ma więcej lat; na latach wspólnych (2001–2024) nadal wygrywa: −0,72 wobec −0,63 dla lodu Arktyki i +0,95 wobec +0,86 dla poziomu mórz. To pokazuje, ile warte są korelacje na surowych poziomach. Związki, które przetrwały wszystkie trzy testy: temperatura i poziom mórz oraz El Niño i roczny przyrost CO₂.
+Produkcja płyt drewnopochodnych „przewiduje" topnienie Arktyki lepiej niż wycinka. Kontrola ma więcej lat; na latach wspólnych (2001–2024) nadal wygrywa: −0,72 wobec −0,63 dla lodu Arktyki i +0,95 wobec +0,86 dla poziomu mórz. To pokazuje, ile warte są korelacje na surowych poziomach. Jedyny związek w tej tabeli, który przetrwał wszystkie trzy testy, to temperatura i poziom mórz. El Niño i roczny przyrost CO₂ przetrwały dwa trudniejsze, ale nie ten na surowych poziomach (p = 0,12).
 
-Ostatnie dwa wiersze są ważne dla obu stron sporu. Z roku na rok przyrost CO₂ wiąże się z El Niño wyraźniej niż z emisjami (r = 0,38, czyli około 14% zmienności; reszta pozostaje niewyjaśniona). Emisje widać dopiero w skali dekad: średni przyrost wzrósł z 0,82 ppm/rok w latach 60. do 2,53 ppm/rok w ostatniej dekadzie.
+Ostatnie dwa wiersze są ważne dla obu stron sporu. Z roku na rok przyrost CO₂ wiąże się z El Niño wyraźniej niż z emisjami (r = 0,38, czyli około 15% zmienności; reszta pozostaje niewyjaśniona). Emisje widać dopiero w skali dekad: średni przyrost wzrósł z 0,82 ppm/rok w latach 60. do 2,53 ppm/rok w ostatniej dekadzie.
 
 ### 8. Net zero
 
@@ -515,23 +527,25 @@ Ostatnie dwa wiersze są ważne dla obu stron sporu. Z roku na rok przyrost CO�
 | deklaracja | 17 | 5,0% | +28,0% |
 | brak celu (głównie USA) | 5 | 13,3% | −5,5% |
 
-- Kraje z celem w prawie obniżają emisje, ale 24 z 31 (te z emisją co najmniej 5 Mt) osiągnęło szczyt emisji przed 2015. Wielka Brytania w 1972, Francja w 1973, Niemcy w 1979, Rosja w 1989. Spadek zaczął się dekady przed ustawami o net zero.
-- Kraje bez celu też obniżyły emisje (−5,5%).
+- Kraje z celem w prawie obniżają emisje jako grupa, ale 24 z 31 (te z emisją co najmniej 5 Mt) jest poniżej szczytu sprzed 2015: Wielka Brytania z 1972, Francja z 1973, Niemcy z 1979, Rosja z 1989. Tam spadek zaczął się na długo przed ustawami o net zero.
+- Druga strona tych samych danych: cała grupa emitowała w 2018 tyle co w 2000 (indeks 100,7 i 100,5, 2015 = 100). Spadła dopiero później, w okresie obejmującym pandemię.
+- Grupa bez celu jest o 5,5% niżej, ale to USA: 97% tej grupy, −6,2%. Pozostałe cztery (Boliwia, Gwinea, Libia, Syria) są razem o 27% wyżej.
+- Wzrost w grupie z celem w dokumencie rządowym to w 97% Chiny i Indie. Pozostałe 59 krajów jest razem o 2,2% wyżej.
 - **Tych liczb nie wolno czytać jako dowodu, że cel działa albo nie działa.** Plik nie zawiera dat przyjęcia celów, więc nie da się porównać tempa przed i po. To jest opis, nie test przyczyny.
 
 **Czy ktoś już doszedł do celu.**
 
 - Trzy kraje deklarujące osiągnięcie nadal emitują: Bhutan 1,84 Mt CO₂ rocznie (w 2015: 1,44), Gabon 4,53 Mt, Surinam 2,66 Mt. Lasy zajmują w nich 70%, 91% i 94% powierzchni (FAO). Bilansują emisje pochłanianiem lasu; deklaracje są własne, bez zewnętrznej weryfikacji. Razem to 0,02% emisji świata.
-- Żaden duży emitent nie jest blisko zera **w emisjach CO₂ z paliw kopalnych**. Piętnaście krajów najdalej poniżej własnego szczytu (wszystkie z emisją co najmniej 20 Mt, w kolejności):
+- Żaden duży emitent nie jest blisko zera **w emisjach CO₂ z paliw kopalnych**. Piętnaście krajów najdalej poniżej własnego szczytu (wszystkie z emisją co najmniej 20 Mt, w kolejności; szczyt to najwyższa średnia trzyletnia, porównana ze średnią z lat 2023–2025):
 
 | Kraj | Szczyt | Zmiana od szczytu | Zmiana „skonsumowanych" od 1990 | Ton CO₂ na osobę |
 |---|---|---|---|---|
 | Ukraina | 1986 | −81% | −69% | 3,6 |
-| Rumunia | 1988 | −69% | −53% | 3,3 |
+| Rumunia | 1988 | −69% | −52% | 3,3 |
 | Korea Północna | 1988 | −68% | brak danych | 2,3 |
 | Bułgaria | 1986 | −62% | −44% | 5,0 |
 | Dania | 1996 | −61% | −21% | 4,1 |
-| Czechy | 1985 | −57% | −38% | 7,3 |
+| Czechy | 1985 | −57% | −37% | 7,3 |
 | Syria | 2008 | −56% | brak danych | 1,1 |
 | Finlandia | 2003 | −56% | −48% | 5,2 |
 | Węgry | 1979 | −56% | −37% | 4,0 |
@@ -547,15 +561,15 @@ Ostatnie dwa wiersze są ważne dla obu stron sporu. Z roku na rok przyrost CO�
 
 **Czy widać to w powietrzu i w temperaturze.**
 
-- 34 kraje z celem w prawie obniżyły emisje od 2015 łącznie netto o 736 Mt, czyli o 1,9% emisji świata (dwa z nich wciąż zwiększają emisje; suma obejmuje też Rosję i Ukrainę).
+- 34 kraje z celem w prawie obniżyły emisje od 2015 łącznie netto o 736 Mt, czyli o 1,9% emisji świata (siedem z nich emituje więcej niż w 2015, najwięcej Rosja, +129 Mt).
 - Przeliczone na atmosferę to o 0,046 ppm mniejszy roczny przyrost CO₂. Średni przyrost w ostatniej dekadzie to 2,53 ppm rocznie, a naturalne wahania rok do roku to ±0,49 ppm. Efekt jest dziesięć razy mniejszy od tych wahań, więc w pomiarach go nie widać.
 - W tym samym czasie reszta świata zwiększyła emisje o kilka razy więcej, więc przyrost CO₂ w powietrzu nie zwolnił: 2,38 ppm/rok w latach 2010–2019 i 2,53 w latach 2016–2025 (okresy częściowo się nakładają).
 - Temperatura: nie ma czego mierzyć. CO₂ miesza się w całej atmosferze, więc kraj, który tnie emisje, nie dostaje własnego chłodniejszego powietrza. To rozumowanie, nie test z tego projektu.
 
 **Emisje świata.**
 
-- Paliwa kopalne: 22,8 Gt CO₂ (1990) → 35,5 (2015, porozumienie paryskie) → 39,0 (2025). Od 2015 **+9,9%**.
-- Spośród 134 krajów z emisją co najmniej 5 Mt: 56 wyraźnie obniża (29,3% emisji świata), 55 wciąż zwiększa (53,4%), 23 pomiędzy.
+- Paliwa kopalne i cement: 22,8 Gt CO₂ (1990) → 35,5 (2015, porozumienie paryskie) → 39,0 (2025). Od 2015 **+9,9%**.
+- Spośród 134 krajów z emisją co najmniej 5 Mt: 56 wyraźnie obniża (co najmniej 10% poniżej szczytu sprzed dziesięciu lub więcej lat; 29,3% emisji świata), 55 wciąż zwiększa (szczyt trzyletni w 2022 lub później; 53,4%), 23 pomiędzy.
 - Od 2015: suma cięć −1 819 Mt (USA −331, Japonia −258, Niemcy −225, Wielka Brytania −103), suma wzrostów +5 226 Mt (Chiny +2 476, Indie +973).
 - Emisje wytworzone w kraju a „skonsumowane" (z importem towarów), 1990 → 2024:
 
@@ -568,9 +582,19 @@ Ostatnie dwa wiersze są ważne dla obu stron sporu. Z roku na rok przyrost CO�
 | USA | −4,3% | +7,8% |
 | Chiny | +398% | +361% |
 
-- PKB w górę i emisje w dół w latach 2005–2022: 42 ze 114 krajów (29 także po uwzględnieniu importu). To 24,8% emisji świata.
+- PKB w górę i emisje w dół w latach 2005–2022: 42 ze 114 krajów. Dane o importowanych towarach ma 36 z nich, a 29 spełnia ten warunek także po uwzględnieniu importu. To 24,8% emisji świata.
 - Test z 2020: emisje spadły o 5,3%, a przyrost CO₂ w atmosferze prawie nie drgnął (2,48 → 2,34 ppm). Jednoroczne cięcie tej wielkości ginie w zmienności pogodowej.
 - Arytmetyka: żeby CO₂ przestał rosnąć **dziś**, emisje musiałyby spaść o około 49%. Jak pochłanianie zachowa się później, to już rozumowanie, nie pomiar.
+
+## Poprawiono 25 grudnia 2026
+
+Pełne przeliczenie względem surowych plików. Liczby w tabeli werdyktów się obroniły. Błędne były te rzeczy:
+
+- **CO₂ w okolicach 1850:** 286 ppm z 8 próbek, a nie 287 z 6. Skrypt 08 pomijał 8 z 220 próbek, których wiek jest zapisany bez części dziesiętnej.
+- **Korelacje z lądolodami i ze średnią roczną Antarktyki:** skrypt 05 liczył zmianę przez brakujące lata (2017–2018, 1987–1988) jako zmianę z jednego roku i usuwał trend według pozycji, a nie roku. Teraz −0,17 i −0,21 dla utraty koron i Grenlandii, a nie −0,10 i +0,04.
+- **Tlen:** skrypt 01 brał kolumnę, w której luki wypełnia krzywa wydawcy. Teraz liczą się tylko miesiące z pomiarem.
+- **Brzmienie:** wynik obalający hipotezę 4 był zapisany odwrotnie; „dwa" kraje z celem w prawie, które emitują więcej niż w 2015, to w rzeczywistości siedem; werdykty dla hipotez 3, 7, 9 i 10 trzymają się teraz testu, który każda z nich podaje.
+- **Wcześniej pominięte:** ostrzeżenie wydawcy o wykrywaniu z satelity, drugi test na krajach, skok masy Grenlandii między misjami i to, że grupa bez celu to USA.
 
 ## Zgodność z wydawcami danych
 
@@ -580,7 +604,7 @@ Powierzchnia lasów, ranking krajów, pozyskanie drewna, utrata koron i udział 
 |---|---|---|---|
 | zmiana netto lasów 2015–2025 | −4,07 mln ha/rok | −4,12 | plik pobrany z bieżącej platformy, po korektach |
 | wylesianie 2015–2025 | 8,5–9,5 mln ha/rok | 10,9 | FAO uzupełnia kraje, które nie podały danych |
-| trend altymetryczny | 3,23 mm/rok | 3,17 | inna metoda dopasowania |
+| trend altymetryczny | 3,23 mm/rok | 3,17 | tutaj liczy się każdy odczyt, więc lata z dwoma satelitami ważą podwójnie; przy równej wadze w czasie wychodzi 3,16–3,18 |
 
 ## Otwarte sprawy
 
