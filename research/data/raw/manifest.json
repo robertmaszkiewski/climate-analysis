@@ -757,5 +757,126 @@
   "source_last_modified": "Thu, 06 Aug 2026 20:21:36 GMT",
   "bytes": 858705,
   "sha256": "3bdd796b6eb118f83fabfcf099b3ae3ed3773f3fbfb46f30336be3b48d7fd579"
+ },
+ "cities_built_surface": {
+  "file": "cities/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_1000_V1_0.tif",
+  "url": "https://jrc-ghsl.s3.amazonaws.com/ghs-built-s/r2023a/54009/1000m/2020/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_1000_V1_0.tif",
+  "kind": "modelled",
+  "publisher": "European Commission JRC, GHSL R2023A",
+  "licence": "CC BY 4.0",
+  "retrieved_utc": "2026-12-26T17:20:26+00:00",
+  "source_last_modified": "Tue, 06 Oct 2026 08:29:40 GMT",
+  "bytes": 134265483,
+  "sha256": "e8fcb972b2b29b634c6381a4faf92a9e72182ced54b0d42aaa26bc225660bb55"
+ },
+ "cities_built_volume": {
+  "file": "cities/GHS_BUILT_V_E2020_GLOBE_R2023A_54009_1000_V1_0.tif",
+  "url": "https://jrc-ghsl.s3.amazonaws.com/ghs-built-v/r2023a/54009/1000m/2020/GHS_BUILT_V_E2020_GLOBE_R2023A_54009_1000_V1_0.tif",
+  "kind": "modelled",
+  "publisher": "European Commission JRC, GHSL R2023A",
+  "licence": "CC BY 4.0",
+  "retrieved_utc": "2026-12-26T17:20:28+00:00",
+  "source_last_modified": "Tue, 06 Oct 2026 08:50:59 GMT",
+  "bytes": 143973978,
+  "sha256": "cdc9de42042186fea80139388df6b8367c675cad0dca1fd20feb80e6ff528893"
+ },
+ "cities_settlement_class": {
+  "file": "cities/GHS_SMOD_E2020_GLOBE_R2023A_54009_1000_V2_0.tif",
+  "url": "https://jrc-ghsl.s3.amazonaws.com/ghs-smod/r2023a/54009/1000m/2020/GHS_SMOD_E2020_GLOBE_R2023A_54009_1000_V2_0.tif",
+  "kind": "modelled",
+  "publisher": "European Commission JRC, GHSL R2023A",
+  "licence": "CC BY 4.0",
+  "retrieved_utc": "2026-12-26T17:20:29+00:00",
+  "source_last_modified": "Tue, 06 Oct 2026 10:03:24 GMT",
+  "bytes": 16727742,
+  "sha256": "c42dc493c11d04ce4a5b85930eb982c4169975ccee8a15392cbea8ea4d0087d8"
+ },
+ "cities_population": {
+  "file": "cities/GHS_POP_E2020_GLOBE_R2023A_54009_1000_V1_0.tif",
+  "url": "https://jrc-ghsl.s3.amazonaws.com/ghs-pop/r2023a/54009/1000m/2020/GHS_POP_E2020_GLOBE_R2023A_54009_1000_V1_0.tif",
+  "kind": "modelled",
+  "publisher": "European Commission JRC, GHSL R2023A",
+  "licence": "CC BY 4.0",
+  "retrieved_utc": "2026-12-26T17:20:33+00:00",
+  "source_last_modified": "Tue, 06 Oct 2026 09:44:40 GMT",
+  "bytes": 283202782,
+  "sha256": "e3c70d11f9d2bcf73656af0f2c7cfd5bdea1c8500a27589f97f7fbdc541b6216"
+ },
+ "cities_land_share": {
+  "file": "cities/GHS_LAND_E2018_GLOBE_R2022A_54009_1000_V1_0.tif",
+  "url": "https://jrc-ghsl.s3.amazonaws.com/ghs-land/r2022a/54009/1000m/2018/GHS_LAND_E2018_GLOBE_R2022A_54009_1000_V1_0.tif",
+  "kind": "modelled",
+  "publisher": "European Commission JRC, GHSL R2023A",
+  "licence": "CC BY 4.0",
+  "retrieved_utc": "2026-12-26T17:20:36+00:00",
+  "source_last_modified": "Tue, 06 Oct 2026 08:13:19 GMT",
+  "bytes": 156928070,
+  "sha256": "ea3d64f2d48d9ccc1bbac1891ed8f4edb09b0db558583ca39dcb91c9442534d8"
+ },
+ "cities_stations": {
+  "file": "cities/ghcnd-stations.txt",
+  "url": "https://noaa-ghcn-pds.s3.amazonaws.com/ghcnd-stations.txt",
+  "kind": "measured",
+  "publisher": "NOAA GHCN-Daily, station list",
+  "licence": "US public domain",
+  "retrieved_utc": "2026-12-26T17:20:37+00:00",
+  "source_last_modified": "Fri, 11 Dec 2026 12:18:12 GMT",
+  "bytes": 11441526,
+  "sha256": "c0269123866a93632092b211a78aa8263a48ebcf8636e361b80351d1b6822056"
+ },
+ "cities_daily_2018": {
+  "file": "cities/ghcnd_2018.csv.gz",
+  "url": "https://noaa-ghcn-pds.s3.amazonaws.com/csv.gz/by_year/2018.csv.gz",
+  "kind": "measured",
+  "publisher": "NOAA GHCN-Daily, daily readings",
+  "licence": "US public domain",
+  "retrieved_utc": "2026-12-26T17:20:41+00:00",
+  "source_last_modified": "Tue, 22 Dec 2026 00:52:12 GMT",
+  "bytes": 173656854,
+  "sha256": "3cb061564256545e82060ee3b3d5954af8aa36fd5d67a09aba33db507a2d63ee"
+ },
+ "cities_daily_2019": {
+  "file": "cities/ghcnd_2019.csv.gz",
+  "url": "https://noaa-ghcn-pds.s3.amazonaws.com/csv.gz/by_year/2019.csv.gz",
+  "kind": "measured",
+  "publisher": "NOAA GHCN-Daily, daily readings",
+  "licence": "US public domain",
+  "retrieved_utc": "2026-12-26T17:20:46+00:00",
+  "source_last_modified": "Tue, 22 Dec 2026 00:52:13 GMT",
+  "bytes": 173185451,
+  "sha256": "98b156c39dc1e99c479f115e7d23a49a69abe8ace0ef4f6aad04fc89e2b668a2"
+ },
+ "cities_daily_2020": {
+  "file": "cities/ghcnd_2020.csv.gz",
+  "url": "https://noaa-ghcn-pds.s3.amazonaws.com/csv.gz/by_year/2020.csv.gz",
+  "kind": "measured",
+  "publisher": "NOAA GHCN-Daily, daily readings",
+  "licence": "US public domain",
+  "retrieved_utc": "2026-12-26T17:20:50+00:00",
+  "source_last_modified": "Tue, 22 Dec 2026 00:52:26 GMT",
+  "bytes": 173924662,
+  "sha256": "bac1d6ba080ed666e69fce6266f56a9c0c90252514d391c57776fa935b88d333"
+ },
+ "cities_ne_admin_0_countries": {
+  "file": "cities/ne_10m_admin_0_countries.zip",
+  "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip",
+  "kind": "reported",
+  "publisher": "Natural Earth",
+  "licence": "public domain",
+  "retrieved_utc": "2026-12-26T17:20:51+00:00",
+  "source_last_modified": "Fri, 13 May 2022 05:20:49 GMT",
+  "bytes": 4930492,
+  "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+ },
+ "cities_ne_populated_places": {
+  "file": "cities/ne_10m_populated_places.zip",
+  "url": "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places.zip",
+  "kind": "reported",
+  "publisher": "Natural Earth",
+  "licence": "public domain",
+  "retrieved_utc": "2026-12-26T17:20:51+00:00",
+  "source_last_modified": "Fri, 13 May 2022 23:11:17 GMT",
+  "bytes": 2811199,
+  "sha256": "cd149186f03d2603e0410da399b980a4357d0ac32d3a2305a49ed3dffcc41d7b"
  }
 }

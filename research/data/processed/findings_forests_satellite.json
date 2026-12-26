@@ -149,6 +149,111 @@
    "2015": 2.69
   }
  },
+ "fire_and_clearing": {
+  "by_period_mha_per_yr": {
+   "2001-2005": {
+    "fire": 4.25,
+    "shifting": 0.92,
+    "logging": 4.55,
+    "permanent": 6.43,
+    "other": 0.2
+   },
+   "2006-2010": {
+    "fire": 3.79,
+    "shifting": 1.2,
+    "logging": 5.39,
+    "permanent": 7.3,
+    "other": 0.27
+   },
+   "2011-2015": {
+    "fire": 6.02,
+    "shifting": 2.11,
+    "logging": 5.21,
+    "permanent": 7.3,
+    "other": 0.27
+   },
+   "2016-2020": {
+    "fire": 7.9,
+    "shifting": 3.45,
+    "logging": 6.37,
+    "permanent": 8.34,
+    "other": 0.65
+   },
+   "2021-2025": {
+    "fire": 10.57,
+    "shifting": 2.9,
+    "logging": 5.41,
+    "permanent": 7.09,
+    "other": 0.3
+   }
+  },
+  "fire_yearly_umd_mha": {
+   "2001": 2.53,
+   "2002": 4.58,
+   "2003": 4.51,
+   "2004": 5.43,
+   "2005": 3.92,
+   "2006": 4.19,
+   "2007": 4.0,
+   "2008": 4.27,
+   "2009": 2.89,
+   "2010": 3.66,
+   "2011": 4.23,
+   "2012": 6.74,
+   "2013": 7.0,
+   "2014": 6.43,
+   "2015": 5.29,
+   "2016": 9.63,
+   "2017": 7.94,
+   "2018": 6.47,
+   "2019": 7.57,
+   "2020": 8.88,
+   "2021": 9.34,
+   "2022": 6.72,
+   "2023": 11.91,
+   "2024": 13.46,
+   "2025": 10.75
+  },
+  "fire_above_permanent_years": [
+   2013,
+   2019,
+   2020,
+   2021,
+   2023,
+   2024,
+   2025
+  ],
+  "permanent_use_mha": {
+   "farmland": 172.28,
+   "mines_energy": 5.14,
+   "towns_roads": 4.91
+  },
+  "permanent_use_pct": {
+   "farmland": 94.5,
+   "mines_energy": 2.8,
+   "towns_roads": 2.7
+  },
+  "towns_roads_pct_of_all_loss": 0.91,
+  "towns_roads_by_period": {
+   "2001-2005": 0.189,
+   "2006-2010": 0.226,
+   "2011-2015": 0.173,
+   "2016-2020": 0.219,
+   "2021-2025": 0.177
+  },
+  "towns_roads_top_countries_mha": {
+   "United States": 1.732,
+   "China": 0.686,
+   "Brazil": 0.214,
+   "Malaysia": 0.178,
+   "Canada": 0.148,
+   "Indonesia": 0.133,
+   "Russia": 0.105,
+   "Democratic Republic of the Congo": 0.104,
+   "Australia": 0.084,
+   "Nigeria": 0.076
+  }
+ },
  "top_loss_2001_2025": {
   "Russia": {
    "tree_cover_2000_mha": 761.23,

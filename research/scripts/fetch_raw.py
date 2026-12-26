@@ -32,6 +32,8 @@ NOAA = "https://gml.noaa.gov/webdata/ccgg/trends/co2/"
 NOAA_INSITU = "https://gml.noaa.gov/aftp/data/trace_gases/co2/in-situ/surface/txt/"
 SCRIPPS_O2 = "https://keelinglabsites.ucsd.edu/websitedatao2/"
 NSIDC = "https://noaadata.apps.nsidc.org/NOAA/G02135/"
+GHSL = "https://jrc-ghsl.s3.amazonaws.com/"
+GHCN = "https://noaa-ghcn-pds.s3.amazonaws.com/"
 
 # (id, folder, filename, url, kind, publisher, licence)
 SOURCES = [
@@ -166,6 +168,20 @@ SOURCES = [
     ("lst_night_forest_vs_open", "landsurface", "LSTnight_IGBPgen.nc",
      "https://ndownloader.figshare.com/files/9969448",
      "satellite", "Duveiller, Hooker & Cescatti 2018 (JRC), from MODIS MYD11C3 2008-2012", "CC0"),
+    # --- cities against the open land around them (10_city_heat.py; it also reads the satellite tiles itself) ---
+    *[(f"cities_{k}", "cities", name, GHSL + path + name, "modelled", "European Commission JRC, GHSL R2023A", "CC BY 4.0")
+      for k, path, name in (
+          ("built_surface", "ghs-built-s/r2023a/54009/1000m/2020/", "GHS_BUILT_S_E2020_GLOBE_R2023A_54009_1000_V1_0.tif"),
+          ("built_volume", "ghs-built-v/r2023a/54009/1000m/2020/", "GHS_BUILT_V_E2020_GLOBE_R2023A_54009_1000_V1_0.tif"),
+          ("settlement_class", "ghs-smod/r2023a/54009/1000m/2020/", "GHS_SMOD_E2020_GLOBE_R2023A_54009_1000_V2_0.tif"),
+          ("population", "ghs-pop/r2023a/54009/1000m/2020/", "GHS_POP_E2020_GLOBE_R2023A_54009_1000_V1_0.tif"),
+          ("land_share", "ghs-land/r2022a/54009/1000m/2018/", "GHS_LAND_E2018_GLOBE_R2022A_54009_1000_V1_0.tif"))],
+    ("cities_stations", "cities", "ghcnd-stations.txt", GHCN + "ghcnd-stations.txt",
+     "measured", "NOAA GHCN-Daily, station list", "US public domain"),
+    *[(f"cities_daily_{y}", "cities", f"ghcnd_{y}.csv.gz", GHCN + f"csv.gz/by_year/{y}.csv.gz",
+       "measured", "NOAA GHCN-Daily, daily readings", "US public domain") for y in (2018, 2019, 2020)],
+    *[(f"cities_ne_{k}", "cities", f"ne_10m_{k}.zip", f"https://naciscdn.org/naturalearth/10m/cultural/ne_10m_{k}.zip",
+       "reported", "Natural Earth", "public domain") for k in ("admin_0_countries", "populated_places")],
 ]
 
 

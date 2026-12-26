@@ -114,9 +114,39 @@ years_fra = [1990, 2000, 2010, 2015, 2020, 2025]
 regions = {r: [round(float(reg.loc[r, f"area_{y}_mha"]), 1) for y in years_fra] for r in reg.index if r != "WORLD"}
 RISE, SAME = SAT["rise_by_cause"], FAO["deforestation_same_countries"]
 # FAO's own world estimate of deforestation, million ha a year. The bulk file holds only what countries reported, so these
-# three are copied from the report: https://openknowledge.fao.org/server/api/core/bitstreams/2dee6e93-1988-4659-aa89-30dd20b43b15/content/FRA-2025/key-findings.html
+# are copied from the report, text and chart "Global annual rate of forest expansion and deforestation": https://openknowledge.fao.org/server/api/core/bitstreams/2dee6e93-1988-4659-aa89-30dd20b43b15/content/FRA-2025/key-findings.html
 FAO_DEFORESTATION = {"1990-2000": 17.6, "2000-2015": 13.6, "2015-2025": 10.9}
+FAO_EXPANSION = {"1990-2000": 6.95, "2000-2015": 9.88, "2015-2025": 6.78}
+FAO_NET = {"1990-2000": FAO["world_net_mha_per_yr"]["1990-2000"], "2015-2025": FAO["world_net_mha_per_yr"]["2015-2025"],
+           "2000-2015": round(float(fra.forest_mha[2015] - fra.forest_mha[2000]) / 15, 2)}
+for k in FAO_NET:                                       # the copied figures must reproduce the net change in the raw file
+    assert abs(FAO_EXPANSION[k] - FAO_DEFORESTATION[k] - FAO_NET[k]) < 0.1, k
+SPLIT = SAT["fire_and_clearing"]
 drivers = {c.replace("driver_", ""): [round(float(v), 2) for v in gfw[c]] for c in gfw.columns if c.startswith("driver_")}
+
+# ---------------------------------------------------------------- cities
+CITY = findings("cities")
+SURF, AIR = CITY["surface"], {"day": CITY["air"]["TMAX"], "night": CITY["air"]["TMIN"]}
+cs = pd.read_csv(P / "cities_surface.csv")
+listed = cs[(cs.people.rank(ascending=False) <= 15) | cs.city.isin(["London", "Warsaw"])].sort_values("people", ascending=False)
+city_numbers = {"city_n": CITY["cities_used"], "city_listed": len(listed)}
+for b in ("day", "night"):
+    s, a, chk = SURF[b]["city_minus_open"], AIR[b], SURF[b]
+    span = lambda d: (min(v["mean"] for v in d.values()), max(v["mean"] for v in d.values()))
+    city_numbers.update({
+        f"city_{b}": s["mean"], f"city_{b}_lo": s["lo"], f"city_{b}_hi": s["hi"], f"city_{b}_above": s["above_zero"], f"city_{b}_below": s["n"] - s["above_zero"],
+        f"air_{b}": a["mean"], f"air_{b}_lo": a["lo"], f"air_{b}_hi": a["hi"], f"air_{b}_n": a["n"], f"air_{b}_above": a["above_zero"],
+        f"air_{b}_slope": a["slope_per_10pp"]["mean"], f"air_{b}_stations": a["city_stations"],
+        f"built_{b}": chk["per_10pp_built"]["mean"], f"built_{b}_lo": span(chk["checks_per_10pp_built"])[0], f"built_{b}_hi": span(chk["checks_per_10pp_built"])[1],
+        f"height_{b}": chk["per_5m_height"]["mean"], f"height_{b}_lo": span(chk["checks_per_5m_height"])[0], f"height_{b}_hi": span(chk["checks_per_5m_height"])[1],
+        f"band_{b}_first": CITY["by_built_share"][b]["mean"][0], f"band_{b}_last": CITY["by_built_share"][b]["mean"][-1],
+        f"hband_{b}_last": CITY["by_height"][b]["mean"][-1]})
+city_numbers.update({"band_cities": CITY["by_built_share"]["day"]["cities"], "hband_cities": CITY["by_height"]["day"]["cities"]})
+city_series = dict(
+    two=[[k, b, d[b]["mean"], d[b]["lo"], d[b]["hi"]] for k, d in (("surface", {x: SURF[x]["city_minus_open"] for x in SURF}), ("air", AIR)) for b in ("day", "night")],
+    list=[[r.city, r.city_pl, round(r.day, 1), round(r.night, 1)] for r in listed.itertuples()],
+    built=dict(edges=CITY["by_built_share"]["edges_pct"], day=CITY["by_built_share"]["day"]["mean"], night=CITY["by_built_share"]["night"]["mean"]),
+    height=dict(edges=CITY["by_height"]["edges_m"][1:6], day=CITY["by_height"]["day"]["mean"], night=CITY["by_height"]["night"]["mean"]))
 
 # ---------------------------------------------------------------- forest change against warming, by country
 cc = pd.read_csv(P / "country_forest_vs_warming.csv", index_col=0)
@@ -247,6 +277,16 @@ numbers = {
     "perm_early": RISE["mean_2001_2010"]["permanent"], "perm_late": RISE["mean_2016_2025"]["permanent"],
     "shifting_2012": RISE["shifting_by_year"]["2012"], "shifting_2014": RISE["shifting_by_year"]["2014"],
     "fao_def_1990s": FAO_DEFORESTATION["1990-2000"], "fao_def_2000_2015": FAO_DEFORESTATION["2000-2015"], "fao_def_2015_2025": FAO_DEFORESTATION["2015-2025"],
+    "fao_new_1990s": FAO_EXPANSION["1990-2000"], "fao_new_2000_2015": FAO_EXPANSION["2000-2015"], "fao_new_2015_2025": FAO_EXPANSION["2015-2025"],
+    **{f"fao_turnover_{n}": round(FAO_EXPANSION[k] + FAO_DEFORESTATION[k], 1)
+       for n, k in (("1990s", "1990-2000"), ("2000_2015", "2000-2015"), ("2015_2025", "2015-2025"))},
+    **city_numbers,
+    "fire_first": SPLIT["by_period_mha_per_yr"]["2001-2005"]["fire"], "fire_last": SPLIT["by_period_mha_per_yr"]["2021-2025"]["fire"],
+    "perm_first": SPLIT["by_period_mha_per_yr"]["2001-2005"]["permanent"], "perm_last": SPLIT["by_period_mha_per_yr"]["2021-2025"]["permanent"],
+    "perm_peak": SPLIT["by_period_mha_per_yr"]["2016-2020"]["permanent"],
+    **{f"use_{k}_mha": v for k, v in SPLIT["permanent_use_mha"].items()}, **{f"use_{k}_pct": v for k, v in SPLIT["permanent_use_pct"].items()},
+    "towns_pct_of_loss": SPLIT["towns_roads_pct_of_all_loss"],
+    "towns_first": SPLIT["towns_roads_by_period"]["2001-2005"], "towns_last": SPLIT["towns_roads_by_period"]["2021-2025"],
     "fao_same_n": SAME["countries"], "fao_same_1990s": SAME["deforestation_mha_per_yr"]["1990-2000"],
     "fao_same_2015_2025": round((SAME["deforestation_mha_per_yr"]["2015-2020"] + SAME["deforestation_mha_per_yr"]["2020-2025"]) / 2, 2),
     "forest_net_2000_2015": round(float(fra.forest_mha[2015] - fra.forest_mha[2000]) / 15, 2),
@@ -367,12 +407,16 @@ out = dict(
                  natural=[round(float(v), 0) for v in fra.natural_mha_panel], planted=[round(float(v), 0) for v in fra.planted_mha_panel],
                  loss_years=[int(y) for y in gfw.index], drivers=drivers,
                  rise=[[k, RISE["mean_2001_2010"][k], RISE["mean_2016_2025"][k]] for k in ("fire", "shifting", "logging", "permanent", "other")],
+                 fire_yearly=[SPLIT["fire_yearly_umd_mha"][str(y)] for y in gfw.index],
+                 towns_top=[[k, round(v, 2)] for k, v in list(SPLIT["towns_roads_top_countries_mha"].items())[:8]],
+                 fao_periods=[[k.replace("-", "–"), -FAO_DEFORESTATION[k], FAO_EXPANSION[k], FAO_NET[k]] for k in FAO_DEFORESTATION],
                  losers=[[r["name"], round(r["net_kha_per_yr_2015_2025"] / 1000, 2)] for r in FAO["top_net_losers_2015_2025"][:10]],
                  gainers=[[r["name"], round(r["net_kha_per_yr_2015_2025"] / 1000, 2)] for r in FAO["top_net_gainers_2015_2025"][:10]],
                  sat_top=[[k, v["loss_2001_2025_mha"], round(100 * v["loss_2001_2025_mha"] / v["tree_cover_2000_mha"], 1)]
                           for k, v in list(SAT["top_loss_2001_2025"].items())[:10]]),
     scatter=scatter,
     lst=dict(bands=BANDS, ranges=lst, profile=profile),
+    cities=city_series,
     wood=dict(year=[int(y) for y in wood.index], fuel=[round(float(v), 0) for v in wood.wood_fuel],
               industrial=[round(float(v), 0) for v in wood.industrial_roundwood],
               share=[round(float(v), 1) for v in wood.wood_fuel_share_pct],

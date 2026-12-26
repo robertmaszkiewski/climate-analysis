@@ -1,0 +1,437 @@
+{
+ "criteria": "research/hypothesis-11-cities.md",
+ "cities_selected": 125,
+ "cities_used": 125,
+ "composites": 46,
+ "dropped": [],
+ "surface": {
+  "day": {
+   "city_minus_open": {
+    "n": 125,
+    "mean": 1.112,
+    "lo": 0.629,
+    "hi": 1.602,
+    "median": 1.425,
+    "above_zero": 84
+   },
+   "per_10pp_built": {
+    "n": 125,
+    "mean": 0.534,
+    "lo": 0.443,
+    "hi": 0.627,
+    "median": 0.495,
+    "above_zero": 104
+   },
+   "per_5m_height": {
+    "n": 125,
+    "mean": -0.025,
+    "lo": -0.146,
+    "hi": 0.092,
+    "median": 0.024,
+    "above_zero": 67
+   },
+   "checks_per_10pp_built": {
+    "main": {
+     "n": 125,
+     "mean": 0.534,
+     "lo": 0.443,
+     "hi": 0.627,
+     "median": 0.495,
+     "above_zero": 104
+    },
+    "inside_centre": {
+     "n": 125,
+     "mean": 0.523,
+     "lo": 0.436,
+     "hi": 0.611,
+     "median": 0.461,
+     "above_zero": 107
+    },
+    "with_distance": {
+     "n": 125,
+     "mean": 0.494,
+     "lo": 0.41,
+     "hi": 0.581,
+     "median": 0.459,
+     "above_zero": 107
+    },
+    "with_surroundings": {
+     "n": 125,
+     "mean": 0.311,
+     "lo": 0.251,
+     "hi": 0.372,
+     "median": 0.318,
+     "above_zero": 103
+    },
+    "with_both": {
+     "n": 125,
+     "mean": 0.285,
+     "lo": 0.228,
+     "hi": 0.343,
+     "median": 0.284,
+     "above_zero": 101
+    },
+    "without_height": {
+     "n": 125,
+     "mean": 0.548,
+     "lo": 0.44,
+     "hi": 0.659,
+     "median": 0.5,
+     "above_zero": 98
+    }
+   },
+   "checks_per_5m_height": {
+    "main": {
+     "n": 125,
+     "mean": -0.025,
+     "lo": -0.146,
+     "hi": 0.092,
+     "median": 0.024,
+     "above_zero": 67
+    },
+    "inside_centre": {
+     "n": 125,
+     "mean": -0.116,
+     "lo": -0.228,
+     "hi": -0.006,
+     "median": -0.097,
+     "above_zero": 55
+    },
+    "with_distance": {
+     "n": 125,
+     "mean": -0.127,
+     "lo": -0.237,
+     "hi": -0.021,
+     "median": -0.058,
+     "above_zero": 56
+    },
+    "with_surroundings": {
+     "n": 125,
+     "mean": -0.351,
+     "lo": -0.461,
+     "hi": -0.245,
+     "median": -0.31,
+     "above_zero": 30
+    },
+    "with_both": {
+     "n": 125,
+     "mean": -0.311,
+     "lo": -0.415,
+     "hi": -0.212,
+     "median": -0.222,
+     "above_zero": 33
+    }
+   }
+  },
+  "night": {
+   "city_minus_open": {
+    "n": 125,
+    "mean": 1.332,
+    "lo": 1.179,
+    "hi": 1.479,
+    "median": 1.428,
+    "above_zero": 116
+   },
+   "per_10pp_built": {
+    "n": 125,
+    "mean": 0.163,
+    "lo": 0.138,
+    "hi": 0.19,
+    "median": 0.157,
+    "above_zero": 109
+   },
+   "per_5m_height": {
+    "n": 125,
+    "mean": 0.529,
+    "lo": 0.465,
+    "hi": 0.594,
+    "median": 0.51,
+    "above_zero": 120
+   },
+   "checks_per_10pp_built": {
+    "main": {
+     "n": 125,
+     "mean": 0.163,
+     "lo": 0.138,
+     "hi": 0.19,
+     "median": 0.157,
+     "above_zero": 109
+    },
+    "inside_centre": {
+     "n": 125,
+     "mean": 0.129,
+     "lo": 0.103,
+     "hi": 0.156,
+     "median": 0.125,
+     "above_zero": 105
+    },
+    "with_distance": {
+     "n": 125,
+     "mean": 0.126,
+     "lo": 0.105,
+     "hi": 0.148,
+     "median": 0.113,
+     "above_zero": 106
+    },
+    "with_surroundings": {
+     "n": 125,
+     "mean": 0.04,
+     "lo": 0.024,
+     "hi": 0.056,
+     "median": 0.026,
+     "above_zero": 83
+    },
+    "with_both": {
+     "n": 125,
+     "mean": 0.049,
+     "lo": 0.034,
+     "hi": 0.064,
+     "median": 0.038,
+     "above_zero": 92
+    },
+    "without_height": {
+     "n": 125,
+     "mean": 0.405,
+     "lo": 0.367,
+     "hi": 0.444,
+     "median": 0.399,
+     "above_zero": 122
+    }
+   },
+   "checks_per_5m_height": {
+    "main": {
+     "n": 125,
+     "mean": 0.529,
+     "lo": 0.465,
+     "hi": 0.594,
+     "median": 0.51,
+     "above_zero": 120
+    },
+    "inside_centre": {
+     "n": 125,
+     "mean": 0.471,
+     "lo": 0.405,
+     "hi": 0.539,
+     "median": 0.416,
+     "above_zero": 116
+    },
+    "with_distance": {
+     "n": 125,
+     "mean": 0.346,
+     "lo": 0.296,
+     "hi": 0.398,
+     "median": 0.32,
+     "above_zero": 109
+    },
+    "with_surroundings": {
+     "n": 125,
+     "mean": 0.255,
+     "lo": 0.209,
+     "hi": 0.303,
+     "median": 0.219,
+     "above_zero": 103
+    },
+    "with_both": {
+     "n": 125,
+     "mean": 0.237,
+     "lo": 0.192,
+     "hi": 0.284,
+     "median": 0.205,
+     "above_zero": 103
+    }
+   }
+  }
+ },
+ "by_built_share": {
+  "edges_pct": [
+   0,
+   5,
+   10,
+   20,
+   30,
+   40,
+   100
+  ],
+  "day": {
+   "cities": 102,
+   "mean": [
+    -0.84,
+    -0.02,
+    0.45,
+    1.03,
+    1.65,
+    2.13
+   ]
+  },
+  "night": {
+   "cities": 102,
+   "mean": [
+    0.02,
+    0.36,
+    0.68,
+    1.15,
+    1.58,
+    1.86
+   ]
+  }
+ },
+ "by_height": {
+  "edges_m": [
+   0,
+   4,
+   6,
+   8,
+   10,
+   15,
+   1000
+  ],
+  "day": {
+   "cities": 113,
+   "mean": [
+    0.0,
+    0.04,
+    0.16,
+    0.16
+   ]
+  },
+  "night": {
+   "cities": 113,
+   "mean": [
+    0.0,
+    0.2,
+    0.47,
+    0.8
+   ]
+  }
+ },
+ "tall_against_low": {
+  "day": {
+   "n": 125,
+   "mean": 0.035,
+   "lo": -0.11,
+   "hi": 0.175,
+   "median": 0.144,
+   "above_zero": 72,
+   "low_m": 5.8,
+   "tall_m": 10.0
+  },
+  "night": {
+   "n": 125,
+   "mean": 0.543,
+   "lo": 0.457,
+   "hi": 0.626,
+   "median": 0.53,
+   "above_zero": 117,
+   "low_m": 5.8,
+   "tall_m": 10.0
+  }
+ },
+ "air": {
+  "TMIN": {
+   "n": 112,
+   "mean": 1.03,
+   "lo": 0.802,
+   "hi": 1.269,
+   "median": 0.831,
+   "above_zero": 92,
+   "city_stations": 146,
+   "rural_stations": 312,
+   "pairs": 427,
+   "city_station_built": 0.281,
+   "city_station_height_m": 10.5,
+   "us_centres": 64,
+   "us": {
+    "n": 64,
+    "mean": 0.955,
+    "lo": 0.644,
+    "hi": 1.304,
+    "median": 0.72,
+    "above_zero": 48
+   },
+   "outside_us": {
+    "n": 49,
+    "mean": 1.12,
+    "lo": 0.813,
+    "hi": 1.43,
+    "median": 0.916,
+    "above_zero": 45
+   },
+   "city_station_height_10m_plus": {
+    "n": 49,
+    "mean": 1.452,
+    "lo": 1.148,
+    "hi": 1.756,
+    "median": 1.339,
+    "above_zero": 44
+   },
+   "city_station_height_below_10m": {
+    "n": 70,
+    "mean": 0.762,
+    "lo": 0.458,
+    "hi": 1.085,
+    "median": 0.622,
+    "above_zero": 53
+   },
+   "slope_per_10pp": {
+    "n": 228,
+    "pairs": 2447,
+    "mean": 0.351,
+    "lo": 0.27,
+    "hi": 0.437
+   }
+  },
+  "TMAX": {
+   "n": 106,
+   "mean": 0.104,
+   "lo": -0.06,
+   "hi": 0.276,
+   "median": 0.048,
+   "above_zero": 57,
+   "city_stations": 140,
+   "rural_stations": 307,
+   "pairs": 421,
+   "city_station_built": 0.279,
+   "city_station_height_m": 10.5,
+   "us_centres": 64,
+   "us": {
+    "n": 64,
+    "mean": 0.068,
+    "lo": -0.163,
+    "hi": 0.317,
+    "median": -0.051,
+    "above_zero": 30
+   },
+   "outside_us": {
+    "n": 43,
+    "mean": 0.129,
+    "lo": -0.087,
+    "hi": 0.348,
+    "median": 0.13,
+    "above_zero": 27
+   },
+   "city_station_height_10m_plus": {
+    "n": 44,
+    "mean": 0.221,
+    "lo": -0.023,
+    "hi": 0.469,
+    "median": 0.213,
+    "above_zero": 27
+   },
+   "city_station_height_below_10m": {
+    "n": 69,
+    "mean": 0.029,
+    "lo": -0.185,
+    "hi": 0.256,
+    "median": -0.056,
+    "above_zero": 32
+   },
+   "slope_per_10pp": {
+    "n": 222,
+    "pairs": 2430,
+    "mean": 0.051,
+    "lo": -0.0,
+    "hi": 0.103
+   }
+  }
+ }
+}

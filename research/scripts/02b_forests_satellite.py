@@ -78,6 +78,22 @@ rise = dict(
     shifting_by_year={y: round(float(cause.shifting[y]), 2) for y in range(2010, 2016)},
 )
 
+# ---- fire and permanent clearing apart, and what the cleared land became ----
+PERIODS = {f"{a}-{a + 4}": (a, a + 4) for a in range(2001, 2026, 5)}
+USES = {"farmland": "Permanent agriculture", "mines_energy": "Hard commodities", "towns_roads": "Settlements & Infrastructure"}
+use_total = {k: float(drv_year[v].sum()) for k, v in USES.items()}
+towns = drv[drv.driver == USES["towns_roads"]].groupby("country").tc_loss_ha.sum().sort_values(ascending=False) / 1e6
+split = dict(
+    by_period_mha_per_yr={k: cause.loc[a:b].mean().round(2).to_dict() for k, (a, b) in PERIODS.items()},
+    fire_yearly_umd_mha={int(y): round(float(v), 2) for y, v in fire_yearly.items()},
+    fire_above_permanent_years=[int(y) for y in cause.index if cause.fire[y] > cause.permanent[y]],
+    permanent_use_mha={k: round(v, 2) for k, v in use_total.items()},
+    permanent_use_pct={k: round(100 * v / sum(use_total.values()), 1) for k, v in use_total.items()},
+    towns_roads_pct_of_all_loss=round(100 * use_total["towns_roads"] / float(drv_year.to_numpy().sum()), 2),
+    towns_roads_by_period={k: round(float(drv_year.loc[a:b, USES["towns_roads"]].mean()), 3) for k, (a, b) in PERIODS.items()},
+    towns_roads_top_countries_mha=towns.head(10).round(3).to_dict(),
+)
+
 c = pd.DataFrame({
     "tree_cover_2000_mha": loss.extent_2000_ha / 1e6,
     "loss_2001_2025_mha": loss[ycols].sum(axis=1) / 1e6,
@@ -108,7 +124,7 @@ findings = dict(
     tropical_primary_annual_mha={int(k): round(float(v), 2) for k, v in prim_world.items()},
     drivers_share_2001_2025_pct=(100 * drv_total / drv_total.sum()).round(1).to_dict(),
     drivers_share_2025_pct=(100 * drv_year.loc[2025] / drv_year.loc[2025].sum()).round(1).to_dict(),
-    rise_by_cause=rise,
+    rise_by_cause=rise, fire_and_clearing=split,
     top_loss_2001_2025=c.sort_values("loss_2001_2025_mha", ascending=False).head(12).round(2).to_dict("index"),
     modelled_forest_carbon_flux_2001_2025=flux,
 )
@@ -123,6 +139,9 @@ print("\ndominant driver, share of loss 2001-2025 (%):", findings["drivers_share
 print("dominant driver, share of loss in 2025 (%):  ", findings["drivers_share_2025_pct"])
 print("\n--- what drives the rise, 2001-2010 to 2016-2025 ---")
 for k, v in rise.items():
+    print(f"{k}: {v}")
+print("\n--- fire and permanent clearing apart ---")
+for k, v in split.items():
     print(f"{k}: {v}")
 print("\n--- top countries by canopy lost 2001-2025 ---")
 print(c.sort_values("loss_2001_2025_mha", ascending=False).head(12).round(2).to_string())

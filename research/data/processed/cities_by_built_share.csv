@@ -1,0 +1,1453 @@
+city,when,band,diff,cells
+Guangzhou,day,0,0.006,2387
+Guangzhou,day,1,1.964,872
+Guangzhou,day,2,2.899,1633
+Guangzhou,day,3,3.796,1804
+Guangzhou,day,4,4.305,1375
+Guangzhou,day,5,4.193,156
+Guangzhou,night,0,0.424,2387
+Guangzhou,night,1,0.872,872
+Guangzhou,night,2,1.177,1633
+Guangzhou,night,3,1.578,1804
+Guangzhou,night,4,1.947,1375
+Guangzhou,night,5,2.232,156
+Jakarta,day,0,-1.157,4857
+Jakarta,day,1,0.981,1815
+Jakarta,day,2,2.527,1405
+Jakarta,day,3,4.569,828
+Jakarta,day,4,6.044,881
+Jakarta,day,5,6.826,422
+Jakarta,night,0,-1.443,4892
+Jakarta,night,1,-0.666,1815
+Jakarta,night,2,-0.212,1405
+Jakarta,night,3,0.469,828
+Jakarta,night,4,1.258,881
+Jakarta,night,5,1.876,422
+Tokyo,day,0,-1.878,1719
+Tokyo,day,1,2.225,1046
+Tokyo,day,2,3.524,1638
+Tokyo,day,3,4.78,1210
+Tokyo,day,4,5.883,1761
+Tokyo,day,5,6.514,823
+Tokyo,night,0,-0.166,1719
+Tokyo,night,1,-0.361,1046
+Tokyo,night,2,-0.197,1638
+Tokyo,night,3,0.445,1210
+Tokyo,night,4,1.176,1761
+Tokyo,night,5,1.658,823
+Delhi,day,0,0.062,2424
+Delhi,day,1,0.455,697
+Delhi,day,2,0.606,683
+Delhi,day,3,0.588,467
+Delhi,day,4,0.862,452
+Delhi,day,5,1.222,375
+Delhi,night,0,0.479,2424
+Delhi,night,1,0.905,697
+Delhi,night,2,1.495,683
+Delhi,night,3,2.389,467
+Delhi,night,4,3.08,452
+Delhi,night,5,3.597,375
+Dhaka,day,0,0.058,4109
+Dhaka,day,1,0.636,663
+Dhaka,day,2,1.186,356
+Dhaka,day,3,2.032,202
+Dhaka,day,4,3.08,156
+Dhaka,day,5,3.832,58
+Dhaka,night,0,-0.242,4109
+Dhaka,night,1,-0.157,663
+Dhaka,night,2,0.09,356
+Dhaka,night,3,0.476,202
+Dhaka,night,4,1.141,156
+Dhaka,night,5,1.896,58
+Manila,day,0,-0.921,2166
+Manila,day,1,1.593,620
+Manila,day,2,3.0,562
+Manila,day,3,4.873,335
+Manila,day,4,6.715,343
+Manila,day,5,7.822,202
+Manila,night,0,-0.564,2166
+Manila,night,1,-0.08,620
+Manila,night,2,0.253,562
+Manila,night,3,0.745,335
+Manila,night,4,1.228,343
+Manila,night,5,1.572,202
+Cairo,day,0,-0.193,1997
+Cairo,day,1,-2.849,586
+Cairo,day,2,-2.545,661
+Cairo,day,3,-1.841,382
+Cairo,day,4,-2.05,363
+Cairo,day,5,-2.406,217
+Cairo,night,0,0.618,1997
+Cairo,night,1,0.568,586
+Cairo,night,2,1.095,661
+Cairo,night,3,1.926,382
+Cairo,night,4,2.911,363
+Cairo,night,5,3.893,217
+Seoul,day,0,-1.156,1429
+Seoul,day,1,0.678,832
+Seoul,day,2,1.524,1147
+Seoul,day,3,2.265,655
+Seoul,day,4,2.912,368
+Seoul,day,5,3.365,173
+Seoul,night,0,0.562,1429
+Seoul,night,1,0.5,832
+Seoul,night,2,0.652,1147
+Seoul,night,3,1.373,655
+Seoul,night,4,2.724,368
+Seoul,night,5,3.11,173
+São Paulo,day,0,-0.407,2097
+São Paulo,day,1,1.374,352
+São Paulo,day,2,3.073,426
+São Paulo,day,3,5.033,379
+São Paulo,day,4,6.743,511
+São Paulo,day,5,7.819,715
+São Paulo,night,0,-0.038,2097
+São Paulo,night,1,0.126,352
+São Paulo,night,2,0.48,426
+São Paulo,night,3,1.011,379
+São Paulo,night,4,1.466,511
+São Paulo,night,5,1.771,715
+Karachi,day,0,0.077,1046
+Karachi,day,1,-1.321,153
+Karachi,day,2,-2.036,153
+Karachi,day,3,-2.461,107
+Karachi,day,4,-3.205,171
+Karachi,day,5,-3.298,130
+Karachi,night,0,-0.357,1046
+Karachi,night,1,0.01,153
+Karachi,night,2,0.391,153
+Karachi,night,3,0.781,107
+Karachi,night,4,1.367,171
+Karachi,night,5,1.672,130
+Mexico City,day,0,-5.84,2165
+Mexico City,day,1,-2.77,398
+Mexico City,day,2,-1.539,629
+Mexico City,day,3,-0.362,460
+Mexico City,day,4,0.858,609
+Mexico City,day,5,2.209,596
+Mexico City,night,0,-0.929,2165
+Mexico City,night,1,-0.267,398
+Mexico City,night,2,0.296,629
+Mexico City,night,3,1.331,460
+Mexico City,night,4,2.656,609
+Mexico City,night,5,3.767,596
+Bangkok,day,0,-0.238,831
+Bangkok,day,1,0.175,640
+Bangkok,day,2,1.103,844
+Bangkok,day,3,2.377,835
+Bangkok,day,4,3.469,601
+Bangkok,day,5,3.551,92
+Bangkok,night,0,0.388,831
+Bangkok,night,1,0.418,640
+Bangkok,night,2,0.665,844
+Bangkok,night,3,1.119,835
+Bangkok,night,4,1.588,601
+Bangkok,night,5,1.887,92
+Istanbul,day,0,-0.055,1158
+Istanbul,day,1,1.793,215
+Istanbul,day,2,2.442,290
+Istanbul,day,3,3.759,313
+Istanbul,day,4,4.52,288
+Istanbul,day,5,4.826,82
+Istanbul,night,0,0.363,1158
+Istanbul,night,1,0.807,215
+Istanbul,night,2,1.249,290
+Istanbul,night,3,1.861,313
+Istanbul,night,4,2.028,288
+Istanbul,night,5,2.102,82
+Moscow,day,0,0.551,1287
+Moscow,day,1,1.407,553
+Moscow,day,2,2.297,829
+Moscow,day,3,3.573,546
+Moscow,day,4,4.663,166
+Moscow,day,5,4.719,24
+Moscow,night,0,0.565,1287
+Moscow,night,1,0.787,553
+Moscow,night,2,1.242,829
+Moscow,night,3,1.872,546
+Moscow,night,4,2.139,166
+Moscow,night,5,1.99,24
+New York City,day,0,0.22,633
+New York City,day,1,1.197,725
+New York City,day,2,2.547,1439
+New York City,day,3,4.044,1301
+New York City,day,4,4.739,629
+New York City,day,5,3.952,65
+New York City,night,0,0.415,632
+New York City,night,1,0.812,725
+New York City,night,2,1.033,1439
+New York City,night,3,1.247,1301
+New York City,night,4,1.506,629
+New York City,night,5,1.705,65
+Buenos Aires,day,0,0.069,1906
+Buenos Aires,day,1,0.447,289
+Buenos Aires,day,2,0.746,444
+Buenos Aires,day,3,1.342,366
+Buenos Aires,day,4,1.778,622
+Buenos Aires,day,5,2.068,691
+Buenos Aires,night,0,0.414,1906
+Buenos Aires,night,1,1.144,289
+Buenos Aires,night,2,1.645,444
+Buenos Aires,night,3,2.222,366
+Buenos Aires,night,4,2.749,622
+Buenos Aires,night,5,3.306,691
+Kinshasa,day,0,1.302,1376
+Kinshasa,day,1,3.08,88
+Kinshasa,day,2,3.372,154
+Kinshasa,day,3,3.212,139
+Kinshasa,day,4,3.575,139
+Kinshasa,day,5,4.83,230
+Kinshasa,night,0,0.243,1376
+Kinshasa,night,1,0.79,88
+Kinshasa,night,2,0.856,154
+Kinshasa,night,3,1.07,139
+Kinshasa,night,4,1.291,139
+Kinshasa,night,5,1.855,230
+Ho Chi Minh City,day,0,1.088,1181
+Ho Chi Minh City,day,1,1.718,583
+Ho Chi Minh City,day,2,2.979,621
+Ho Chi Minh City,day,3,4.419,343
+Ho Chi Minh City,day,4,5.702,287
+Ho Chi Minh City,day,5,6.348,202
+Ho Chi Minh City,night,0,0.088,1181
+Ho Chi Minh City,night,1,0.402,583
+Ho Chi Minh City,night,2,0.385,622
+Ho Chi Minh City,night,3,0.419,346
+Ho Chi Minh City,night,4,0.611,292
+Ho Chi Minh City,night,5,0.921,202
+Lagos,day,0,-0.17,876
+Lagos,day,1,0.795,180
+Lagos,day,2,1.682,288
+Lagos,day,3,2.617,256
+Lagos,day,4,3.666,308
+Lagos,day,5,5.881,503
+Lagos,night,0,0.439,878
+Lagos,night,1,0.653,185
+Lagos,night,2,0.902,294
+Lagos,night,3,1.178,268
+Lagos,night,4,1.399,335
+Lagos,night,5,1.937,526
+London,day,0,0.103,1839
+London,day,1,0.679,459
+London,day,2,1.454,658
+London,day,3,2.471,778
+London,day,4,3.062,432
+London,day,5,3.211,27
+London,night,0,0.227,1839
+London,night,1,0.523,459
+London,night,2,0.916,658
+London,night,3,1.39,778
+London,night,4,1.682,432
+London,night,5,1.7,27
+Lima,day,0,-0.014,1101
+Lima,day,1,-1.87,159
+Lima,day,2,-2.421,199
+Lima,day,3,-3.073,151
+Lima,day,4,-3.733,236
+Lima,day,5,-4.219,271
+Lima,night,0,2.015,962
+Lima,night,1,0.806,132
+Lima,night,2,0.792,159
+Lima,night,3,0.85,129
+Lima,night,4,0.521,200
+Lima,night,5,0.755,246
+Bogotá,day,0,-0.896,1363
+Bogotá,day,1,1.679,114
+Bogotá,day,2,2.669,131
+Bogotá,day,3,4.123,115
+Bogotá,day,4,5.816,158
+Bogotá,day,5,6.794,131
+Bogotá,night,0,-0.083,1432
+Bogotá,night,1,0.266,114
+Bogotá,night,2,0.698,131
+Bogotá,night,3,1.221,115
+Bogotá,night,4,2.032,158
+Bogotá,night,5,2.346,131
+Luanda,day,0,2.477,892
+Luanda,day,1,3.646,180
+Luanda,day,2,3.393,207
+Luanda,day,3,3.098,201
+Luanda,day,4,2.82,194
+Luanda,day,5,2.725,256
+Luanda,night,0,0.783,892
+Luanda,night,1,1.076,180
+Luanda,night,2,1.229,207
+Luanda,night,3,1.464,201
+Luanda,night,4,1.586,194
+Luanda,night,5,1.938,256
+Taipei,day,0,-1.607,1210
+Taipei,day,1,0.899,316
+Taipei,day,2,2.368,374
+Taipei,day,3,3.532,225
+Taipei,day,4,4.953,179
+Taipei,day,5,5.489,61
+Taipei,night,0,-0.674,1210
+Taipei,night,1,-0.07,316
+Taipei,night,2,0.027,374
+Taipei,night,3,0.398,225
+Taipei,night,4,0.779,179
+Taipei,night,5,0.789,61
+Paris,day,0,0.011,1308
+Paris,day,1,0.813,399
+Paris,day,2,1.473,514
+Paris,day,3,2.538,565
+Paris,day,4,3.516,450
+Paris,day,5,4.113,69
+Paris,night,0,0.562,1308
+Paris,night,1,0.906,399
+Paris,night,2,1.254,514
+Paris,night,3,1.856,565
+Paris,night,4,2.558,450
+Paris,night,5,2.989,69
+Tehran,day,0,-5.286,1486
+Tehran,day,1,-3.549,247
+Tehran,day,2,-3.416,281
+Tehran,day,3,-3.689,228
+Tehran,day,4,-4.346,231
+Tehran,day,5,-4.491,242
+Tehran,night,0,-1.057,1486
+Tehran,night,1,0.89,247
+Tehran,night,2,1.116,281
+Tehran,night,3,1.966,228
+Tehran,night,4,2.732,231
+Tehran,night,5,3.745,242
+Kuala Lumpur,day,0,-0.729,1161
+Kuala Lumpur,day,1,2.078,165
+Kuala Lumpur,day,2,3.576,200
+Kuala Lumpur,day,3,6.619,136
+Kuala Lumpur,day,4,8.072,130
+Kuala Lumpur,day,5,7.828,19
+Kuala Lumpur,night,0,0.304,1287
+Kuala Lumpur,night,1,0.963,287
+Kuala Lumpur,night,2,1.416,498
+Kuala Lumpur,night,3,1.917,440
+Kuala Lumpur,night,4,2.147,344
+Kuala Lumpur,night,5,2.091,40
+Johannesburg,day,0,-0.062,1570
+Johannesburg,day,1,-0.144,432
+Johannesburg,day,2,-0.259,557
+Johannesburg,day,3,-0.193,616
+Johannesburg,day,4,-0.031,694
+Johannesburg,day,5,1.023,151
+Johannesburg,night,0,0.804,1570
+Johannesburg,night,1,1.537,432
+Johannesburg,night,2,2.015,557
+Johannesburg,night,3,2.673,616
+Johannesburg,night,4,3.059,694
+Johannesburg,night,5,2.755,151
+Singapore,day,0,0.556,734
+Singapore,day,1,3.035,117
+Singapore,day,2,4.681,175
+Singapore,day,3,5.811,207
+Singapore,day,4,7.32,136
+Singapore,day,5,8.614,10
+Singapore,night,0,0.601,806
+Singapore,night,1,1.147,169
+Singapore,night,2,1.588,277
+Singapore,night,3,2.311,281
+Singapore,night,4,2.734,161
+Singapore,night,5,2.719,12
+Riyadh,day,0,-0.575,1601
+Riyadh,day,1,-0.787,210
+Riyadh,day,2,-1.122,311
+Riyadh,day,3,-1.857,229
+Riyadh,day,4,-2.159,286
+Riyadh,day,5,-2.349,399
+Riyadh,night,0,0.846,1601
+Riyadh,night,1,1.678,210
+Riyadh,night,2,2.03,311
+Riyadh,night,3,2.413,229
+Riyadh,night,4,2.807,286
+Riyadh,night,5,3.143,399
+Dar es Salaam,day,0,0.126,1133
+Dar es Salaam,day,1,1.403,261
+Dar es Salaam,day,2,1.562,425
+Dar es Salaam,day,3,1.983,219
+Dar es Salaam,day,4,2.751,122
+Dar es Salaam,day,5,4.621,88
+Dar es Salaam,night,0,0.127,1133
+Dar es Salaam,night,1,0.575,261
+Dar es Salaam,night,2,0.745,425
+Dar es Salaam,night,3,0.951,219
+Dar es Salaam,night,4,1.261,122
+Dar es Salaam,night,5,1.766,88
+Santiago,day,0,-0.322,1445
+Santiago,day,1,1.018,233
+Santiago,day,2,1.0,195
+Santiago,day,3,1.474,171
+Santiago,day,4,1.682,282
+Santiago,day,5,1.938,133
+Santiago,night,0,-0.746,1445
+Santiago,night,1,-0.897,233
+Santiago,night,2,-0.149,195
+Santiago,night,3,0.398,171
+Santiago,night,4,0.647,282
+Santiago,night,5,0.192,133
+Amman,day,0,-1.028,1343
+Amman,day,1,-2.167,199
+Amman,day,2,-2.652,173
+Amman,day,3,-3.618,128
+Amman,day,4,-3.774,150
+Amman,day,5,-3.517,65
+Amman,night,0,1.325,1343
+Amman,night,1,0.917,199
+Amman,night,2,1.276,173
+Amman,night,3,1.734,128
+Amman,night,4,2.142,150
+Amman,night,5,2.664,65
+Baghdad,day,0,-1.915,1277
+Baghdad,day,1,-1.599,162
+Baghdad,day,2,-1.359,167
+Baghdad,day,3,-1.606,124
+Baghdad,day,4,-1.569,162
+Baghdad,day,5,-1.581,162
+Baghdad,night,0,0.027,1277
+Baghdad,night,1,0.931,162
+Baghdad,night,2,1.777,167
+Baghdad,night,3,2.858,124
+Baghdad,night,4,3.747,162
+Baghdad,night,5,4.05,162
+Khartoum,day,0,-1.284,1695
+Khartoum,day,1,-1.61,232
+Khartoum,day,2,-2.113,259
+Khartoum,day,3,-3.179,200
+Khartoum,day,4,-4.072,255
+Khartoum,day,5,-4.407,198
+Khartoum,night,0,0.328,1695
+Khartoum,night,1,0.637,232
+Khartoum,night,2,0.783,259
+Khartoum,night,3,0.743,200
+Khartoum,night,4,0.829,255
+Khartoum,night,5,0.865,198
+Addis Ababa,day,0,-1.418,1278
+Addis Ababa,day,1,-1.52,147
+Addis Ababa,day,2,-1.344,179
+Addis Ababa,day,3,-0.953,154
+Addis Ababa,day,4,-0.212,139
+Addis Ababa,day,5,0.673,10
+Addis Ababa,night,0,-1.097,1278
+Addis Ababa,night,1,-1.006,147
+Addis Ababa,night,2,-0.868,179
+Addis Ababa,night,3,-0.509,154
+Addis Ababa,night,4,-0.055,139
+Addis Ababa,night,5,-0.443,10
+Abidjan,day,0,0.45,844
+Abidjan,day,1,2.396,76
+Abidjan,day,2,3.421,75
+Abidjan,day,3,4.776,71
+Abidjan,day,4,6.27,62
+Abidjan,day,5,7.911,103
+Abidjan,night,0,0.382,846
+Abidjan,night,1,0.72,80
+Abidjan,night,2,0.747,87
+Abidjan,night,3,0.938,88
+Abidjan,night,4,0.872,88
+Abidjan,night,5,0.986,128
+Nairobi,day,0,-3.163,905
+Nairobi,day,1,-4.917,393
+Nairobi,day,2,-4.225,451
+Nairobi,day,3,-2.824,197
+Nairobi,day,4,-1.809,106
+Nairobi,day,5,-0.381,22
+Nairobi,night,0,-0.732,905
+Nairobi,night,1,-1.258,393
+Nairobi,night,2,-0.808,451
+Nairobi,night,3,-0.002,197
+Nairobi,night,4,0.69,106
+Nairobi,night,5,1.175,22
+Yangon,day,0,-0.305,1139
+Yangon,day,1,0.329,93
+Yangon,day,2,0.67,120
+Yangon,day,3,1.394,138
+Yangon,day,4,2.041,95
+Yangon,night,0,0.187,1139
+Yangon,night,1,0.497,93
+Yangon,night,2,0.751,120
+Yangon,night,3,1.22,138
+Yangon,night,4,1.644,95
+Madrid,day,0,-0.249,1307
+Madrid,day,1,-0.577,252
+Madrid,day,2,-0.902,347
+Madrid,day,3,-0.825,270
+Madrid,day,4,-0.975,115
+Madrid,day,5,-0.13,26
+Madrid,night,0,0.189,1307
+Madrid,night,1,0.598,252
+Madrid,night,2,1.024,347
+Madrid,night,3,1.759,270
+Madrid,night,4,2.398,115
+Madrid,night,5,1.705,26
+Toronto,day,0,-0.062,1289
+Toronto,day,1,1.39,174
+Toronto,day,2,2.737,453
+Toronto,day,3,3.842,762
+Toronto,day,4,4.634,398
+Toronto,day,5,5.175,78
+Toronto,night,0,-0.244,1289
+Toronto,night,1,0.105,174
+Toronto,night,2,0.978,453
+Toronto,night,3,1.412,762
+Toronto,night,4,1.771,398
+Toronto,night,5,1.763,78
+Accra,day,0,0.559,935
+Accra,day,1,1.159,212
+Accra,day,2,1.733,300
+Accra,day,3,2.317,283
+Accra,day,4,3.363,291
+Accra,day,5,4.745,290
+Accra,night,0,0.303,935
+Accra,night,1,0.61,212
+Accra,night,2,0.782,300
+Accra,night,3,1.004,283
+Accra,night,4,1.243,291
+Accra,night,5,1.617,290
+Kabul,day,0,-3.389,1271
+Kabul,day,1,-1.208,68
+Kabul,day,2,-1.119,102
+Kabul,day,3,-1.65,91
+Kabul,day,4,-1.94,61
+Kabul,night,0,-2.365,1271
+Kabul,night,1,-0.009,68
+Kabul,night,2,0.525,102
+Kabul,night,3,0.59,91
+Kabul,night,4,1.017,61
+Hong Kong,day,0,-1.315,290
+Hong Kong,day,1,-0.247,48
+Hong Kong,day,2,0.517,66
+Hong Kong,day,3,1.072,41
+Hong Kong,day,4,3.265,20
+Hong Kong,night,0,-0.24,290
+Hong Kong,night,1,0.354,48
+Hong Kong,night,2,0.634,66
+Hong Kong,night,3,1.111,41
+Hong Kong,night,4,1.394,20
+Colombo,day,0,-0.148,1369
+Colombo,day,1,0.79,531
+Colombo,day,2,1.481,384
+Colombo,day,3,2.641,204
+Colombo,day,4,3.91,115
+Colombo,day,5,5.764,53
+Colombo,night,0,0.043,1369
+Colombo,night,1,0.333,531
+Colombo,night,2,0.626,384
+Colombo,night,3,0.916,204
+Colombo,night,4,1.283,115
+Colombo,night,5,1.848,53
+Yaoundé,day,0,0.949,941
+Yaoundé,day,1,2.93,89
+Yaoundé,day,2,4.258,130
+Yaoundé,day,3,6.103,59
+Yaoundé,day,4,8.078,89
+Yaoundé,day,5,9.833,40
+Yaoundé,night,0,0.005,941
+Yaoundé,night,1,0.208,89
+Yaoundé,night,2,0.299,130
+Yaoundé,night,3,0.425,59
+Yaoundé,night,4,0.451,89
+Yaoundé,night,5,0.49,40
+Dubai,day,0,-1.029,984
+Dubai,day,1,-1.426,241
+Dubai,day,2,-2.202,286
+Dubai,day,3,-3.065,230
+Dubai,day,4,-4.38,159
+Dubai,day,5,-3.408,71
+Dubai,night,0,0.862,984
+Dubai,night,1,2.013,241
+Dubai,night,2,2.905,286
+Dubai,night,3,3.53,230
+Dubai,night,4,3.928,159
+Dubai,night,5,3.633,71
+Casablanca,day,0,0.205,777
+Casablanca,day,1,-0.413,112
+Casablanca,day,2,-0.81,101
+Casablanca,day,3,-1.303,84
+Casablanca,day,4,-1.426,55
+Casablanca,night,0,-0.047,777
+Casablanca,night,1,0.915,112
+Casablanca,night,2,1.404,101
+Casablanca,night,3,2.632,84
+Casablanca,night,4,3.088,55
+Kampala,day,0,-0.297,1101
+Kampala,day,1,0.696,352
+Kampala,day,2,1.739,340
+Kampala,day,3,3.404,189
+Kampala,day,4,5.283,141
+Kampala,day,5,7.017,39
+Kampala,night,0,0.137,1101
+Kampala,night,1,0.335,352
+Kampala,night,2,0.675,340
+Kampala,night,3,1.181,189
+Kampala,night,4,1.804,141
+Kampala,night,5,2.227,39
+Santo Domingo,day,0,-0.75,950
+Santo Domingo,day,1,0.107,132
+Santo Domingo,day,2,1.201,119
+Santo Domingo,day,3,2.058,98
+Santo Domingo,day,4,3.639,113
+Santo Domingo,day,5,5.016,65
+Santo Domingo,night,0,0.154,950
+Santo Domingo,night,1,0.641,132
+Santo Domingo,night,2,1.027,119
+Santo Domingo,night,3,1.437,98
+Santo Domingo,night,4,2.013,113
+Santo Domingo,night,5,2.505,65
+Sydney,day,0,-0.279,734
+Sydney,day,1,1.32,352
+Sydney,day,2,1.528,346
+Sydney,day,3,2.934,466
+Sydney,day,4,3.424,422
+Sydney,night,0,-0.013,734
+Sydney,night,1,-0.094,352
+Sydney,night,2,0.765,346
+Sydney,night,3,1.134,466
+Sydney,night,4,1.228,422
+Mogadishu,day,0,-2.003,561
+Mogadishu,day,1,-3.206,31
+Mogadishu,day,2,-2.808,43
+Mogadishu,day,3,-3.367,29
+Mogadishu,day,4,-3.767,30
+Mogadishu,day,5,-4.135,51
+Mogadishu,night,0,-0.41,561
+Mogadishu,night,1,-0.614,31
+Mogadishu,night,2,-0.689,43
+Mogadishu,night,3,-0.574,29
+Mogadishu,night,4,-0.344,30
+Mogadishu,night,5,-0.129,51
+Kuwait City,day,0,-0.068,626
+Kuwait City,day,1,-1.011,89
+Kuwait City,day,2,-2.163,123
+Kuwait City,day,3,-3.695,121
+Kuwait City,day,4,-3.979,172
+Kuwait City,day,5,-3.267,61
+Kuwait City,night,0,0.341,626
+Kuwait City,night,1,0.97,89
+Kuwait City,night,2,1.161,123
+Kuwait City,night,3,1.741,121
+Kuwait City,night,4,2.271,172
+Kuwait City,night,5,2.104,61
+Tashkent,day,0,-1.772,701
+Tashkent,day,1,-1.807,237
+Tashkent,day,2,-1.843,329
+Tashkent,day,3,-1.4,235
+Tashkent,day,4,-0.842,254
+Tashkent,day,5,-0.061,144
+Tashkent,night,0,0.159,701
+Tashkent,night,1,0.347,237
+Tashkent,night,2,0.42,329
+Tashkent,night,3,0.936,235
+Tashkent,night,4,1.688,254
+Tashkent,night,5,1.979,144
+Berlin,day,0,0.231,939
+Berlin,day,1,0.945,242
+Berlin,day,2,1.333,360
+Berlin,day,3,2.128,377
+Berlin,day,4,2.907,104
+Berlin,night,0,0.261,939
+Berlin,night,1,0.562,242
+Berlin,night,2,1.064,360
+Berlin,night,3,1.676,377
+Berlin,night,4,2.271,104
+Dakar,day,0,-3.482,166
+Dakar,day,1,-3.718,67
+Dakar,day,2,-4.649,48
+Dakar,day,3,-5.695,46
+Dakar,day,4,-6.283,53
+Dakar,day,5,-7.011,67
+Dakar,night,0,0.486,166
+Dakar,night,1,0.6,67
+Dakar,night,2,0.925,48
+Dakar,night,3,1.565,46
+Dakar,night,4,2.147,53
+Dakar,night,5,2.612,67
+Antananarivo,day,0,-0.15,1263
+Antananarivo,day,1,0.142,131
+Antananarivo,day,2,0.046,104
+Antananarivo,day,3,0.332,53
+Antananarivo,day,4,1.168,47
+Antananarivo,day,5,2.418,13
+Antananarivo,night,0,-0.243,1263
+Antananarivo,night,1,0.016,131
+Antananarivo,night,2,0.239,104
+Antananarivo,night,3,0.681,53
+Antananarivo,night,4,0.822,47
+Antananarivo,night,5,1.11,13
+Kathmandu,day,0,-2.206,1050
+Kathmandu,day,1,0.307,140
+Kathmandu,day,2,1.6,93
+Kathmandu,day,3,2.369,47
+Kathmandu,day,4,3.329,45
+Kathmandu,day,5,4.351,47
+Kathmandu,night,0,-1.773,1050
+Kathmandu,night,1,-2.005,140
+Kathmandu,night,2,-1.986,93
+Kathmandu,night,3,-1.622,47
+Kathmandu,night,4,-0.754,45
+Kathmandu,night,5,0.288,47
+Sanaa,day,0,0.218,986
+Sanaa,day,1,1.094,48
+Sanaa,day,2,0.905,71
+Sanaa,day,3,0.462,49
+Sanaa,day,4,-0.311,54
+Sanaa,night,0,-2.279,986
+Sanaa,night,1,-0.899,48
+Sanaa,night,2,-0.329,71
+Sanaa,night,3,0.477,49
+Sanaa,night,4,1.21,54
+Bamako,day,0,0.026,969
+Bamako,day,1,0.31,129
+Bamako,day,2,0.329,154
+Bamako,day,3,0.413,117
+Bamako,day,4,0.5,87
+Bamako,day,5,0.98,114
+Bamako,night,0,0.614,969
+Bamako,night,1,0.963,129
+Bamako,night,2,1.345,154
+Bamako,night,3,2.001,117
+Bamako,night,4,2.5,87
+Bamako,night,5,3.146,114
+Athens,day,0,-1.666,585
+Athens,day,1,0.501,142
+Athens,day,2,1.049,143
+Athens,day,3,1.262,130
+Athens,day,4,1.678,140
+Athens,day,5,2.449,71
+Athens,night,0,-0.549,585
+Athens,night,1,0.732,142
+Athens,night,2,0.619,143
+Athens,night,3,1.041,130
+Athens,night,4,1.815,140
+Athens,night,5,2.302,71
+Algiers,day,0,-0.104,414
+Algiers,day,1,-0.137,201
+Algiers,day,2,-0.223,248
+Algiers,day,3,-0.277,180
+Algiers,day,4,-0.251,131
+Algiers,day,5,-0.366,28
+Algiers,night,0,0.149,414
+Algiers,night,1,0.695,201
+Algiers,night,2,1.063,248
+Algiers,night,3,1.463,180
+Algiers,night,4,1.883,131
+Algiers,night,5,1.891,28
+Milan,day,0,-0.228,660
+Milan,day,1,0.12,330
+Milan,day,2,0.62,575
+Milan,day,3,1.432,432
+Milan,day,4,2.107,237
+Milan,day,5,2.768,21
+Milan,night,0,0.325,660
+Milan,night,1,0.452,330
+Milan,night,2,0.654,575
+Milan,night,3,1.124,432
+Milan,night,4,1.789,237
+Milan,night,5,3.052,21
+Damascus,day,0,-2.737,686
+Damascus,day,1,-3.366,176
+Damascus,day,2,-3.171,171
+Damascus,day,3,-3.747,102
+Damascus,day,4,-4.183,64
+Damascus,day,5,-4.265,20
+Damascus,night,0,-0.197,686
+Damascus,night,1,-0.192,176
+Damascus,night,2,0.454,171
+Damascus,night,3,1.361,102
+Damascus,night,4,2.148,64
+Damascus,night,5,2.383,20
+Guayaquil,day,0,-0.483,622
+Guayaquil,day,1,2.311,44
+Guayaquil,day,2,3.501,55
+Guayaquil,day,3,4.006,30
+Guayaquil,day,4,5.802,44
+Guayaquil,day,5,5.904,84
+Guayaquil,night,0,0.643,624
+Guayaquil,night,1,0.899,44
+Guayaquil,night,2,1.21,58
+Guayaquil,night,3,0.95,32
+Guayaquil,night,4,1.189,49
+Guayaquil,night,5,1.066,93
+Maputo,day,0,1.174,601
+Maputo,day,1,1.238,127
+Maputo,day,2,0.855,179
+Maputo,day,3,0.859,184
+Maputo,day,4,0.514,128
+Maputo,day,5,0.223,121
+Maputo,night,0,0.401,601
+Maputo,night,1,0.594,127
+Maputo,night,2,0.762,179
+Maputo,night,3,1.02,184
+Maputo,night,4,1.326,128
+Maputo,night,5,1.647,121
+Lusaka,day,0,0.434,800
+Lusaka,day,1,0.582,183
+Lusaka,day,2,0.74,125
+Lusaka,day,3,0.77,99
+Lusaka,day,4,1.292,82
+Lusaka,day,5,2.081,88
+Lusaka,night,0,-0.58,800
+Lusaka,night,1,-0.226,183
+Lusaka,night,2,-0.041,125
+Lusaka,night,3,0.583,99
+Lusaka,night,4,0.936,82
+Lusaka,night,5,1.039,88
+Ouagadougou,day,0,-0.479,1004
+Ouagadougou,day,1,-0.322,134
+Ouagadougou,day,2,-0.164,137
+Ouagadougou,day,3,0.042,127
+Ouagadougou,day,4,0.384,121
+Ouagadougou,day,5,0.963,97
+Ouagadougou,night,0,-0.058,1004
+Ouagadougou,night,1,0.25,134
+Ouagadougou,night,2,0.636,137
+Ouagadougou,night,3,0.813,127
+Ouagadougou,night,4,1.227,121
+Ouagadougou,night,5,1.823,97
+Kyiv,day,0,-0.763,733
+Kyiv,day,1,0.048,160
+Kyiv,day,2,0.507,204
+Kyiv,day,3,1.823,180
+Kyiv,day,4,2.328,60
+Kyiv,night,0,0.985,733
+Kyiv,night,1,0.986,160
+Kyiv,night,2,1.472,204
+Kyiv,night,3,2.365,180
+Kyiv,night,4,2.762,60
+Pyongyang,day,0,0.032,784
+Pyongyang,day,1,0.353,75
+Pyongyang,day,2,0.874,69
+Pyongyang,day,3,1.317,47
+Pyongyang,day,4,1.699,41
+Pyongyang,night,0,-0.134,784
+Pyongyang,night,1,0.236,75
+Pyongyang,night,2,0.943,69
+Pyongyang,night,3,1.472,47
+Pyongyang,night,4,2.036,41
+Guatemala City,day,0,-1.353,1132
+Guatemala City,day,1,0.238,211
+Guatemala City,day,2,1.665,246
+Guatemala City,day,3,3.847,125
+Guatemala City,day,4,6.397,100
+Guatemala City,day,5,7.961,30
+Guatemala City,night,0,-1.032,1132
+Guatemala City,night,1,-1.003,211
+Guatemala City,night,2,-0.707,246
+Guatemala City,night,3,-0.171,125
+Guatemala City,night,4,0.454,100
+Guatemala City,night,5,0.555,30
+Caracas,day,0,-1.345,997
+Caracas,day,1,1.45,108
+Caracas,day,2,2.667,122
+Caracas,day,3,4.163,93
+Caracas,day,4,5.484,84
+Caracas,day,5,5.422,17
+Caracas,night,0,-0.936,997
+Caracas,night,1,-0.682,108
+Caracas,night,2,-0.205,122
+Caracas,night,3,0.102,93
+Caracas,night,4,0.248,84
+Caracas,night,5,0.377,17
+Conakry,day,0,-0.967,701
+Conakry,day,1,1.338,56
+Conakry,day,2,1.903,62
+Conakry,day,3,2.436,40
+Conakry,day,4,3.788,51
+Conakry,day,5,4.343,81
+Conakry,night,0,0.471,701
+Conakry,night,1,0.807,56
+Conakry,night,2,1.135,62
+Conakry,night,3,1.419,40
+Conakry,night,4,1.912,51
+Conakry,night,5,2.344,81
+Tunis,day,0,-0.116,666
+Tunis,day,1,-0.176,135
+Tunis,day,2,-0.605,123
+Tunis,day,3,-1.061,87
+Tunis,day,4,-0.784,94
+Tunis,day,5,-0.456,87
+Tunis,night,0,-0.14,666
+Tunis,night,1,0.286,135
+Tunis,night,2,0.78,123
+Tunis,night,3,1.48,87
+Tunis,night,4,1.695,94
+Tunis,night,5,1.974,87
+Tel Aviv,day,0,-0.473,425
+Tel Aviv,day,1,-0.303,152
+Tel Aviv,day,2,-0.192,187
+Tel Aviv,day,3,-0.07,132
+Tel Aviv,day,4,-0.03,113
+Tel Aviv,day,5,-0.507,25
+Tel Aviv,night,0,0.359,425
+Tel Aviv,night,1,0.452,152
+Tel Aviv,night,2,1.023,187
+Tel Aviv,night,3,1.647,132
+Tel Aviv,night,4,2.197,113
+Tel Aviv,night,5,3.096,25
+Lomé,day,0,-0.38,598
+Lomé,day,1,0.315,119
+Lomé,day,2,0.658,113
+Lomé,day,3,1.475,83
+Lomé,day,4,2.604,137
+Lomé,day,5,3.913,92
+Lomé,night,0,0.422,598
+Lomé,night,1,0.518,119
+Lomé,night,2,0.76,113
+Lomé,night,3,0.913,83
+Lomé,night,4,1.117,137
+Lomé,night,5,1.527,92
+San José,day,0,1.074,865
+San José,day,1,5.364,240
+San José,day,2,6.491,229
+San José,day,3,8.605,141
+San José,day,4,9.792,121
+San José,day,5,10.525,29
+San José,night,0,-0.671,944
+San José,night,1,0.512,240
+San José,night,2,0.572,229
+San José,night,3,1.185,141
+San José,night,4,0.772,121
+San José,night,5,0.766,29
+Phnom Penh,day,0,-0.641,548
+Phnom Penh,day,1,-0.331,183
+Phnom Penh,day,2,0.108,132
+Phnom Penh,day,3,1.113,54
+Phnom Penh,day,4,1.559,46
+Phnom Penh,day,5,1.939,31
+Phnom Penh,night,0,0.36,548
+Phnom Penh,night,1,0.397,183
+Phnom Penh,night,2,0.436,132
+Phnom Penh,night,3,0.583,54
+Phnom Penh,night,4,0.703,46
+Phnom Penh,night,5,0.877,31
+Almaty,day,0,-6.617,735
+Almaty,day,1,-3.196,117
+Almaty,day,2,-3.011,176
+Almaty,day,3,-2.278,157
+Almaty,day,4,-1.575,171
+Almaty,day,5,-1.343,11
+Almaty,night,0,0.519,735
+Almaty,night,1,0.824,117
+Almaty,night,2,1.28,176
+Almaty,night,3,1.781,157
+Almaty,night,4,2.708,171
+Almaty,night,5,2.958,11
+The Hague,day,0,-0.323,506
+The Hague,day,1,0.125,134
+The Hague,day,2,0.766,208
+The Hague,day,3,1.271,254
+The Hague,day,4,1.315,127
+The Hague,day,5,-1.378,89
+The Hague,night,0,0.333,506
+The Hague,night,1,0.742,134
+The Hague,night,2,1.129,208
+The Hague,night,3,1.468,254
+The Hague,night,4,1.423,127
+The Hague,night,5,0.813,89
+Lisbon,day,0,-1.918,552
+Lisbon,day,1,-1.487,196
+Lisbon,day,2,-0.5,240
+Lisbon,day,3,-0.254,164
+Lisbon,day,4,0.109,27
+Lisbon,night,0,0.851,552
+Lisbon,night,1,1.149,196
+Lisbon,night,2,1.571,240
+Lisbon,night,3,1.996,164
+Lisbon,night,4,2.44,27
+Zhuhai,day,0,-0.59,351
+Zhuhai,day,1,1.163,79
+Zhuhai,day,2,1.637,83
+Zhuhai,day,3,2.409,66
+Zhuhai,day,4,2.783,34
+Zhuhai,night,0,-0.272,351
+Zhuhai,night,1,0.236,79
+Zhuhai,night,2,0.447,83
+Zhuhai,night,3,1.021,66
+Zhuhai,night,4,1.028,34
+Cotonou,day,0,0.02,514
+Cotonou,day,1,0.735,137
+Cotonou,day,2,1.137,156
+Cotonou,day,3,1.887,104
+Cotonou,day,4,2.652,90
+Cotonou,day,5,3.78,66
+Cotonou,night,0,0.422,516
+Cotonou,night,1,0.469,137
+Cotonou,night,2,0.741,156
+Cotonou,night,3,1.096,104
+Cotonou,night,4,1.286,90
+Cotonou,night,5,1.607,66
+Minsk,day,0,0.036,676
+Minsk,day,1,0.624,123
+Minsk,day,2,1.395,161
+Minsk,day,3,2.696,126
+Minsk,day,4,3.669,34
+Minsk,night,0,0.182,676
+Minsk,night,1,0.4,123
+Minsk,night,2,0.77,161
+Minsk,night,3,1.324,126
+Minsk,night,4,1.658,34
+Vienna,day,0,-1.001,855
+Vienna,day,1,-0.516,148
+Vienna,day,2,0.327,165
+Vienna,day,3,0.787,145
+Vienna,day,4,1.308,84
+Vienna,day,5,1.828,10
+Vienna,night,0,0.649,855
+Vienna,night,1,0.834,148
+Vienna,night,2,1.0,165
+Vienna,night,3,1.656,145
+Vienna,night,4,1.88,84
+Vienna,night,5,1.953,10
+Doha,day,0,-0.328,612
+Doha,day,1,-1.013,138
+Doha,day,2,-1.743,155
+Doha,day,3,-1.596,126
+Doha,day,4,-2.132,131
+Doha,day,5,-1.288,57
+Doha,night,0,0.763,612
+Doha,night,1,1.357,138
+Doha,night,2,1.551,155
+Doha,night,3,1.886,126
+Doha,night,4,2.201,131
+Doha,night,5,2.092,57
+Baku,day,0,-0.69,345
+Baku,day,1,-1.398,84
+Baku,day,2,-1.673,122
+Baku,day,3,-1.91,121
+Baku,day,4,-1.78,261
+Baku,day,5,-1.31,45
+Baku,night,0,0.348,345
+Baku,night,1,0.909,84
+Baku,night,2,0.892,122
+Baku,night,3,0.996,121
+Baku,night,4,1.268,261
+Baku,night,5,1.506,45
+La Paz,day,0,-1.298,1077
+La Paz,day,1,-0.738,54
+La Paz,day,2,-0.597,77
+La Paz,day,3,-0.609,55
+La Paz,day,4,-0.352,85
+La Paz,day,5,-0.72,54
+La Paz,night,0,0.397,1077
+La Paz,night,1,2.207,54
+La Paz,night,2,2.158,77
+La Paz,night,3,2.461,55
+La Paz,night,4,2.155,85
+La Paz,night,5,1.645,54
+Bucharest,day,0,-0.302,562
+Bucharest,day,1,-0.14,123
+Bucharest,day,2,0.314,158
+Bucharest,day,3,0.78,103
+Bucharest,day,4,1.701,108
+Bucharest,day,5,2.361,11
+Bucharest,night,0,0.166,562
+Bucharest,night,1,0.337,123
+Bucharest,night,2,0.627,158
+Bucharest,night,3,1.671,103
+Bucharest,night,4,2.469,108
+Bucharest,night,5,2.505,11
+Harare,day,0,0.505,1198
+Harare,day,1,0.251,205
+Harare,day,2,-0.023,356
+Harare,day,3,0.562,225
+Harare,day,4,1.574,80
+Harare,day,5,2.915,10
+Harare,night,0,-0.249,1198
+Harare,night,1,0.313,205
+Harare,night,2,0.607,356
+Harare,night,3,1.101,225
+Harare,night,4,1.437,80
+Harare,night,5,2.177,10
+Warsaw,day,0,-0.169,725
+Warsaw,day,1,0.336,315
+Warsaw,day,2,0.875,363
+Warsaw,day,3,1.706,240
+Warsaw,day,4,2.061,56
+Warsaw,night,0,0.301,725
+Warsaw,night,1,0.392,315
+Warsaw,night,2,0.902,363
+Warsaw,night,3,1.627,240
+Warsaw,night,4,1.852,56
+Port-au-Prince,day,0,-3.311,737
+Port-au-Prince,day,1,-0.791,87
+Port-au-Prince,day,2,-1.541,98
+Port-au-Prince,day,3,0.265,91
+Port-au-Prince,day,4,0.438,67
+Port-au-Prince,day,5,0.555,25
+Port-au-Prince,night,0,-2.355,737
+Port-au-Prince,night,1,-1.005,87
+Port-au-Prince,night,2,-0.77,98
+Port-au-Prince,night,3,0.35,91
+Port-au-Prince,night,4,0.601,67
+Port-au-Prince,night,5,0.906,25
+Freetown,day,0,-0.545,504
+Freetown,day,1,2.656,30
+Freetown,day,2,3.96,34
+Freetown,day,3,4.005,46
+Freetown,day,4,4.762,40
+Freetown,day,5,3.074,21
+Freetown,night,0,0.428,504
+Freetown,night,1,0.865,30
+Freetown,night,2,0.958,34
+Freetown,night,3,1.078,46
+Freetown,night,4,1.577,40
+Freetown,night,5,1.834,21
+Monrovia,day,0,0.237,481
+Monrovia,day,1,2.396,61
+Monrovia,day,2,3.198,65
+Monrovia,day,3,3.367,82
+Monrovia,day,4,4.38,71
+Monrovia,day,5,4.565,11
+Monrovia,night,0,0.376,481
+Monrovia,night,1,0.99,67
+Monrovia,night,2,1.259,65
+Monrovia,night,3,1.568,83
+Monrovia,night,4,1.886,71
+Monrovia,night,5,2.148,11
+Beirut,day,0,-3.049,339
+Beirut,day,1,-2.688,152
+Beirut,day,2,-1.696,115
+Beirut,day,3,0.225,49
+Beirut,day,4,1.163,31
+Beirut,day,5,2.266,17
+Beirut,night,0,-2.386,339
+Beirut,night,1,-1.788,152
+Beirut,night,2,-0.396,115
+Beirut,night,3,1.552,49
+Beirut,night,4,2.229,31
+Beirut,night,5,2.522,17
+Havana,day,0,-0.473,574
+Havana,day,1,0.489,78
+Havana,day,2,1.351,97
+Havana,day,3,2.305,71
+Havana,day,4,3.517,38
+Havana,day,5,3.743,13
+Havana,night,0,0.172,574
+Havana,night,1,0.78,78
+Havana,night,2,1.509,97
+Havana,night,3,1.944,71
+Havana,night,4,2.699,38
+Havana,night,5,3.01,13
+Budapest,day,0,-1.181,562
+Budapest,day,1,-0.464,165
+Budapest,day,2,-0.122,258
+Budapest,day,3,0.494,247
+Budapest,day,4,1.202,110
+Budapest,night,0,0.564,562
+Budapest,night,1,0.778,165
+Budapest,night,2,1.027,258
+Budapest,night,3,1.585,247
+Budapest,night,4,2.109,110
+San Salvador,day,0,-1.295,1014
+San Salvador,day,1,-0.392,106
+San Salvador,day,2,1.11,104
+San Salvador,day,3,2.369,61
+San Salvador,day,4,4.436,73
+San Salvador,day,5,5.484,22
+San Salvador,night,0,-0.308,1014
+San Salvador,night,1,-0.361,106
+San Salvador,night,2,-0.631,104
+San Salvador,night,3,-0.718,61
+San Salvador,night,4,-0.739,73
+San Salvador,night,5,-0.691,22
+Tegucigalpa,day,0,-1.878,722
+Tegucigalpa,day,1,0.339,82
+Tegucigalpa,day,2,1.841,57
+Tegucigalpa,day,3,3.862,33
+Tegucigalpa,day,4,5.215,48
+Tegucigalpa,day,5,5.413,10
+Tegucigalpa,night,0,-1.875,722
+Tegucigalpa,night,1,-1.612,82
+Tegucigalpa,night,2,-1.246,57
+Tegucigalpa,night,3,-0.735,33
+Tegucigalpa,night,4,-0.32,48
+Tegucigalpa,night,5,-0.144,10
+Auckland,day,0,-0.664,995
+Auckland,day,1,0.81,44
+Auckland,day,2,1.684,50
+Auckland,day,3,2.941,60
+Auckland,day,4,3.183,100
+Auckland,day,5,3.882,211
+Auckland,night,0,0.22,995
+Auckland,night,1,0.244,44
+Auckland,night,2,0.378,50
+Auckland,night,3,0.958,60
+Auckland,night,4,1.16,100
+Auckland,night,5,1.23,211
+Stockholm,day,0,0.228,431
+Stockholm,day,1,1.126,114
+Stockholm,day,2,1.913,252
+Stockholm,day,3,2.675,45
+Stockholm,day,4,3.402,10
+Stockholm,night,0,0.472,431
+Stockholm,night,1,0.527,114
+Stockholm,night,2,0.726,252
+Stockholm,night,3,0.865,45
+Stockholm,night,4,0.907,10
+Asunción,day,0,0.039,839
+Asunción,day,1,0.312,142
+Asunción,day,2,0.72,206
+Asunción,day,3,1.462,136
+Asunción,day,4,2.557,124
+Asunción,day,5,3.305,71
+Asunción,night,0,0.468,839
+Asunción,night,1,0.577,142
+Asunción,night,2,0.942,206
+Asunción,night,3,1.539,136
+Asunción,night,4,1.882,124
+Asunción,night,5,2.392,71
+Panama City,day,0,-0.306,714
+Panama City,day,1,2.739,79
+Panama City,day,2,3.461,101
+Panama City,day,3,5.676,70
+Panama City,day,4,7.978,80
+Panama City,day,5,9.034,12
+Panama City,night,0,-0.175,714
+Panama City,night,1,0.223,79
+Panama City,night,2,0.397,101
+Panama City,night,3,0.667,70
+Panama City,night,4,1.119,81
+Panama City,night,5,1.267,12
+Ulaanbaatar,day,0,-3.681,900
+Ulaanbaatar,day,1,-2.673,65
+Ulaanbaatar,day,2,-2.423,73
+Ulaanbaatar,day,3,-1.917,50
+Ulaanbaatar,day,4,-1.865,66
+Ulaanbaatar,day,5,-1.692,31
+Ulaanbaatar,night,0,0.842,900
+Ulaanbaatar,night,1,0.31,65
+Ulaanbaatar,night,2,0.427,73
+Ulaanbaatar,night,3,0.843,50
+Ulaanbaatar,night,4,2.034,66
+Ulaanbaatar,night,5,2.138,31
+Hargeisa,day,0,-1.088,637
+Hargeisa,day,1,-2.702,18
+Hargeisa,day,2,-2.785,21
+Hargeisa,day,3,-2.896,14
+Hargeisa,day,4,-2.63,14
+Hargeisa,day,5,-2.361,12
+Hargeisa,night,0,0.305,637
+Hargeisa,night,1,0.39,18
+Hargeisa,night,2,0.505,21
+Hargeisa,night,3,0.489,14
+Hargeisa,night,4,0.636,14
+Hargeisa,night,5,0.758,12
+Brussels,day,0,-0.219,419
+Brussels,day,1,0.351,267
+Brussels,day,2,1.053,250
+Brussels,day,3,2.123,111
+Brussels,day,4,3.205,51
+Brussels,day,5,4.135,16
+Brussels,night,0,0.271,419
+Brussels,night,1,0.473,267
+Brussels,night,2,0.907,250
+Brussels,night,3,1.513,111
+Brussels,night,4,2.01,51
+Brussels,night,5,2.319,16
+Niamey,day,0,-0.008,837
+Niamey,day,1,-0.333,43
+Niamey,day,2,-0.497,47
+Niamey,day,3,-0.152,37
+Niamey,day,4,0.44,61
+Niamey,day,5,0.515,29
+Niamey,night,0,0.297,837
+Niamey,night,1,0.907,43
+Niamey,night,2,0.922,47
+Niamey,night,3,1.484,37
+Niamey,night,4,2.017,61
+Niamey,night,5,2.577,29
+Managua,day,0,-2.395,678
+Managua,day,1,0.019,80
+Managua,day,2,0.002,85
+Managua,day,3,0.964,44
+Managua,day,4,2.473,24
+Managua,day,5,3.829,55
+Managua,night,0,-1.552,678
+Managua,night,1,-1.048,80
+Managua,night,2,-0.943,85
+Managua,night,3,-0.606,44
+Managua,night,4,-0.248,24
+Managua,night,5,0.076,55
+Manama,day,0,-2.083,81
+Manama,day,1,-2.17,40
+Manama,day,2,-2.005,70
+Manama,day,3,-2.796,76
+Manama,day,4,-2.925,63
+Manama,day,5,-3.838,12
+Manama,night,0,1.363,81
+Manama,night,1,1.521,40
+Manama,night,2,2.002,70
+Manama,night,3,2.269,76
+Manama,night,4,2.464,63
+Manama,night,5,2.395,12
+Nouakchott,day,0,-1.58,544
+Nouakchott,day,1,-2.689,36
+Nouakchott,day,2,-2.849,40
+Nouakchott,day,3,-3.147,45
+Nouakchott,day,4,-3.655,59
+Nouakchott,day,5,-4.129,34
+Nouakchott,night,0,0.541,544
+Nouakchott,night,1,1.593,36
+Nouakchott,night,2,1.863,40
+Nouakchott,night,3,1.942,45
+Nouakchott,night,4,2.027,59
+Nouakchott,night,5,2.262,34
+Bishkek,day,0,-1.634,697
+Bishkek,day,1,-1.486,102
+Bishkek,day,2,-1.34,96
+Bishkek,day,3,-0.832,74
+Bishkek,day,4,-0.022,140
+Bishkek,day,5,0.32,23
+Bishkek,night,0,-0.165,697
+Bishkek,night,1,0.037,102
+Bishkek,night,2,0.326,96
+Bishkek,night,3,0.918,74
+Bishkek,night,4,1.63,140
+Bishkek,night,5,2.199,23
+Dushanbe,day,0,-3.931,572
+Dushanbe,day,1,-3.151,139
+Dushanbe,day,2,-2.705,174
+Dushanbe,day,3,-1.414,81
+Dushanbe,day,4,-0.217,68
+Dushanbe,night,0,-2.067,572
+Dushanbe,night,1,-1.785,139
+Dushanbe,night,2,-1.724,174
+Dushanbe,night,3,-0.902,81
+Dushanbe,night,4,-0.446,68
+Kigali,day,0,-2.044,512
+Kigali,day,1,-1.476,344
+Kigali,day,2,-0.604,191
+Kigali,day,3,0.682,65
+Kigali,day,4,2.274,35
+Kigali,night,0,-0.208,512
+Kigali,night,1,-0.071,344
+Kigali,night,2,0.236,191
+Kigali,night,3,0.776,65
+Kigali,night,4,1.081,35
+Montevideo,day,0,-1.0,313
+Montevideo,day,1,-0.819,75
+Montevideo,day,2,-0.508,91
+Montevideo,day,3,-0.236,58
+Montevideo,day,4,0.08,66
+Montevideo,day,5,-0.032,92
+Montevideo,night,0,0.622,313
+Montevideo,night,1,0.687,75
+Montevideo,night,2,0.926,91
+Montevideo,night,3,1.271,58
+Montevideo,night,4,1.663,66
+Montevideo,night,5,2.195,92
+Belgrade,day,0,-0.636,644
+Belgrade,day,1,-0.544,94
+Belgrade,day,2,-0.065,139
+Belgrade,day,3,0.333,97
+Belgrade,day,4,0.328,33
+Belgrade,night,0,0.474,644
+Belgrade,night,1,0.718,94
+Belgrade,night,2,0.968,139
+Belgrade,night,3,1.621,97
+Belgrade,night,4,2.054,33
+Tripoli,day,0,-1.462,98
+Tripoli,day,1,-2.348,236
+Tripoli,day,2,-2.742,376
+Tripoli,day,3,-4.068,238
+Tripoli,day,4,-5.6,139
+Tripoli,day,5,-5.887,11
+Tripoli,night,0,-0.036,98
+Tripoli,night,1,0.037,236
+Tripoli,night,2,0.436,376
+Tripoli,night,3,1.372,238
+Tripoli,night,4,2.577,139
+Tripoli,night,5,3.415,11
+Copenhagen,day,0,0.223,265
+Copenhagen,day,1,0.806,90
+Copenhagen,day,2,1.601,125
+Copenhagen,day,3,2.594,169
+Copenhagen,day,4,3.1,34
+Copenhagen,night,0,0.296,265
+Copenhagen,night,1,0.287,90
+Copenhagen,night,2,0.655,125
+Copenhagen,night,3,0.875,169
+Copenhagen,night,4,1.016,34
+Dublin,day,0,-0.283,662
+Dublin,day,1,0.843,74
+Dublin,day,2,1.39,135
+Dublin,day,3,2.191,149
+Dublin,day,4,2.882,58
+Dublin,night,0,0.157,662
+Dublin,night,1,0.584,74
+Dublin,night,2,0.936,135
+Dublin,night,3,1.396,149
+Dublin,night,4,1.555,58
+Prague,day,0,0.299,570
+Prague,day,1,0.519,213
+Prague,day,2,1.039,213
+Prague,day,3,1.847,118
+Prague,day,4,2.297,33
+Prague,night,0,0.092,570
+Prague,night,1,0.21,213
+Prague,night,2,0.781,213
+Prague,night,3,1.677,118
+Prague,night,4,1.891,33
+Bangui,day,0,1.577,723
+Bangui,day,1,3.058,29
+Bangui,day,2,3.278,20
+Bangui,day,3,3.55,46
+Bangui,day,4,4.182,36
+Bangui,day,5,4.802,15
+Bangui,night,0,0.212,723
+Bangui,night,1,0.562,29
+Bangui,night,2,0.714,20
+Bangui,night,3,0.956,46
+Bangui,night,4,1.304,36
+Bangui,night,5,1.521,15
+Banjul,day,0,-1.234,233
+Banjul,day,1,-0.219,61
+Banjul,day,2,-0.45,69
+Banjul,day,3,-0.57,46
+Banjul,day,4,-1.117,52
+Banjul,day,5,-0.155,25
+Banjul,night,0,-0.03,233
+Banjul,night,1,0.118,61
+Banjul,night,2,0.39,69
+Banjul,night,3,0.725,46
+Banjul,night,4,1.207,52
+Banjul,night,5,1.657,25
+Bujumbura,day,0,-4.334,510
+Bujumbura,day,1,-4.142,119
+Bujumbura,day,2,-1.565,41
+Bujumbura,day,3,-0.842,34
+Bujumbura,day,4,0.323,30
+Bujumbura,day,5,0.507,21
+Bujumbura,night,0,-1.517,510
+Bujumbura,night,1,-1.602,119
+Bujumbura,night,2,0.353,41
+Bujumbura,night,3,0.66,34
+Bujumbura,night,4,0.544,30
+Bujumbura,night,5,0.469,21
+Sofia,day,0,-2.528,638
+Sofia,day,1,0.2,114
+Sofia,day,2,0.928,131
+Sofia,day,3,1.851,102
+Sofia,day,4,2.479,18
+Sofia,night,0,-0.643,638
+Sofia,night,1,-0.08,114
+Sofia,night,2,0.606,131
+Sofia,night,3,1.778,102
+Sofia,night,4,2.167,18
+Yerevan,day,0,-3.342,602
+Yerevan,day,1,-3.487,120
+Yerevan,day,2,-3.338,130
+Yerevan,day,3,-3.461,87
+Yerevan,day,4,-3.085,67
+Yerevan,day,5,-2.997,13
+Yerevan,night,0,-1.341,602
+Yerevan,night,1,-1.261,120
+Yerevan,night,2,-0.585,130
+Yerevan,night,3,-0.107,87
+Yerevan,night,4,0.777,67
+Yerevan,night,5,1.267,13
+Helsinki,day,0,0.374,493
+Helsinki,day,1,1.341,124
+Helsinki,day,2,2.129,208
+Helsinki,day,3,2.637,59
+Helsinki,night,0,0.842,493
+Helsinki,night,1,1.251,124
+Helsinki,night,2,1.667,208
+Helsinki,night,3,1.674,59
