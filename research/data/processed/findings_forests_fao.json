@@ -311,6 +311,17 @@
    "share_of_world_forest_covered_pct": 67.8
   }
  ],
+ "deforestation_same_countries": {
+  "countries": 112,
+  "share_of_world_forest_2025_pct": 74.4,
+  "deforestation_mha_per_yr": {
+   "1990-2000": 15.01,
+   "2000-2010": 11.79,
+   "2010-2015": 8.49,
+   "2015-2020": 8.2,
+   "2020-2025": 7.87
+  }
+ },
  "carbon_panel_countries": 210,
  "carbon_panel_share_of_forest_2025_pct": 99.2,
  "carbon": {

@@ -68,6 +68,11 @@ SOURCES = [
     ("gfw_country_stats", "forests", "gfw_global_2025.xlsx",
      "https://gfw2-data.s3.amazonaws.com/country-pages/country_stats/download/2025/global.xlsx",
      "satellite", "Global Forest Watch / UMD GLAD (Landsat), 2025 release", "not stated in the file"),
+    # the maps behind this series are 30 m rasters; the yearly world totals are published only inside this chart,
+    # which sits in https://www.wri.org/insights/global-trends-forest-fires
+    ("umd_fire_yearly", "forests", "umd_fire_loss_yearly_chart.html", "https://flo.uri.sh/visualisation/28787896/embed",
+     "satellite", "UMD GLAD, tree-cover loss due to fire (Tyukavina et al. 2022, updated to 2025), chart data published by WRI",
+     "not stated in the file"),
     ("faostat_landuse", "forests", "Inputs_LandUse_E_All_Data_(Normalized).zip",
      "https://bulks-faostat.fao.org/production/Inputs_LandUse_E_All_Data_(Normalized).zip",
      "reported", "FAOSTAT Land Use", "see FAO terms"),

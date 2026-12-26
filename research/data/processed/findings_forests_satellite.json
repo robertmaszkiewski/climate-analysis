@@ -76,6 +76,79 @@
   "Shifting cultivation": 10.7,
   "Wildfire": 43.3
  },
+ "rise_by_cause": {
+  "mean_2001_2010": {
+   "fire": 4.02,
+   "shifting": 1.06,
+   "logging": 4.97,
+   "permanent": 6.87,
+   "other": 0.24
+  },
+  "mean_2016_2025": {
+   "fire": 9.24,
+   "shifting": 3.18,
+   "logging": 5.89,
+   "permanent": 7.72,
+   "other": 0.47
+  },
+  "rise_mha_per_yr": 9.34,
+  "share_pct": {
+   "fire": 55.8,
+   "shifting": 22.7,
+   "logging": 9.9,
+   "permanent": 9.1,
+   "other": 2.5
+  },
+  "share_pct_if_late_is_2016_2020": {
+   "fire": 40.6,
+   "shifting": 25.0,
+   "logging": 14.7,
+   "permanent": 15.4,
+   "other": 4.3
+  },
+  "share_pct_if_late_is_2021_2025": {
+   "fire": 71.8,
+   "shifting": 20.2,
+   "logging": 4.8,
+   "permanent": 2.5,
+   "other": 0.7
+  },
+  "fire_share_pct_yearly_umd_series": 56.8,
+  "trend_since_2015_mha_per_yr": {
+   "fire": [
+    0.58,
+    0.17
+   ],
+   "shifting": [
+    -0.06,
+    0.04
+   ],
+   "logging": [
+    -0.11,
+    0.05
+   ],
+   "permanent": [
+    -0.16,
+    0.1
+   ],
+   "other": [
+    -0.03,
+    0.04
+   ],
+   "total": [
+    0.21,
+    0.31
+   ]
+  },
+  "shifting_by_year": {
+   "2010": 1.42,
+   "2011": 1.01,
+   "2012": 1.36,
+   "2013": 2.4,
+   "2014": 3.12,
+   "2015": 2.69
+  }
+ },
  "top_loss_2001_2025": {
   "Russia": {
    "tree_cover_2000_mha": 761.23,

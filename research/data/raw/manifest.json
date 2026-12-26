@@ -746,5 +746,16 @@
   "source_last_modified": null,
   "bytes": 9454,
   "sha256": "0ccb2104b03f2f0c4ad151c97f8721139414cae288a039cdeb37ee36c9e35b6d"
+ },
+ "umd_fire_yearly": {
+  "file": "forests/umd_fire_loss_yearly_chart.html",
+  "url": "https://flo.uri.sh/visualisation/28787896/embed",
+  "kind": "satellite",
+  "publisher": "UMD GLAD, tree-cover loss due to fire (Tyukavina et al. 2022, updated to 2025), chart data published by WRI",
+  "licence": "not stated in the file",
+  "retrieved_utc": "2026-12-26T16:48:51+00:00",
+  "source_last_modified": "Thu, 06 Aug 2026 20:21:36 GMT",
+  "bytes": 858705,
+  "sha256": "3bdd796b6eb118f83fabfcf099b3ae3ed3773f3fbfb46f30336be3b48d7fd579"
  }
 }

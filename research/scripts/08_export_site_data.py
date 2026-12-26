@@ -112,6 +112,10 @@ gfw = pd.read_csv(P / "gfw_world_annual.csv", index_col=0)
 FAO, SAT = findings("forests_fao"), findings("forests_satellite")
 years_fra = [1990, 2000, 2010, 2015, 2020, 2025]
 regions = {r: [round(float(reg.loc[r, f"area_{y}_mha"]), 1) for y in years_fra] for r in reg.index if r != "WORLD"}
+RISE, SAME = SAT["rise_by_cause"], FAO["deforestation_same_countries"]
+# FAO's own world estimate of deforestation, million ha a year. The bulk file holds only what countries reported, so these
+# three are copied from the report: https://openknowledge.fao.org/server/api/core/bitstreams/2dee6e93-1988-4659-aa89-30dd20b43b15/content/FRA-2025/key-findings.html
+FAO_DEFORESTATION = {"1990-2000": 17.6, "2000-2015": 13.6, "2015-2025": 10.9}
 drivers = {c.replace("driver_", ""): [round(float(v), 2) for v in gfw[c]] for c in gfw.columns if c.startswith("driver_")}
 
 # ---------------------------------------------------------------- forest change against warming, by country
@@ -237,6 +241,15 @@ numbers = {
     "loss_pct_of_2000": SAT["loss_pct_of_2000_cover"],
     "driver_agri": SAT["drivers_share_2001_2025_pct"]["Permanent agriculture"], "driver_fire": SAT["drivers_share_2001_2025_pct"]["Wildfire"],
     "driver_logging": SAT["drivers_share_2001_2025_pct"]["Logging"], "driver_fire_2025": SAT["drivers_share_2025_pct"]["Wildfire"],
+    "rise_total": RISE["rise_mha_per_yr"], **{f"rise_{k}_pct": v for k, v in RISE["share_pct"].items()},
+    "rise_fire_lo": RISE["share_pct_if_late_is_2016_2020"]["fire"], "rise_fire_hi": RISE["share_pct_if_late_is_2021_2025"]["fire"],
+    "rise_fire_yearly": RISE["fire_share_pct_yearly_umd_series"],
+    "perm_early": RISE["mean_2001_2010"]["permanent"], "perm_late": RISE["mean_2016_2025"]["permanent"],
+    "shifting_2012": RISE["shifting_by_year"]["2012"], "shifting_2014": RISE["shifting_by_year"]["2014"],
+    "fao_def_1990s": FAO_DEFORESTATION["1990-2000"], "fao_def_2000_2015": FAO_DEFORESTATION["2000-2015"], "fao_def_2015_2025": FAO_DEFORESTATION["2015-2025"],
+    "fao_same_n": SAME["countries"], "fao_same_1990s": SAME["deforestation_mha_per_yr"]["1990-2000"],
+    "fao_same_2015_2025": round((SAME["deforestation_mha_per_yr"]["2015-2020"] + SAME["deforestation_mha_per_yr"]["2020-2025"]) / 2, 2),
+    "forest_net_2000_2015": round(float(fra.forest_mha[2015] - fra.forest_mha[2000]) / 15, 2),
     "scatter_n": xc["n"], "scatter_pearson": xc["pearson"][0], "scatter_spearman": xc["spearman"][0],
     "scatter_x_lat": xc["x_vs_abs_latitude"][0], "scatter_y_lat": xc["y_vs_abs_latitude"][0],
     "scatter_partial": xc["partial_given_latitude"][0], "scatter_partial_p": xc["partial_given_latitude"][1],
@@ -353,6 +366,7 @@ out = dict(
     forests=dict(years=years_fra, regions=regions,
                  natural=[round(float(v), 0) for v in fra.natural_mha_panel], planted=[round(float(v), 0) for v in fra.planted_mha_panel],
                  loss_years=[int(y) for y in gfw.index], drivers=drivers,
+                 rise=[[k, RISE["mean_2001_2010"][k], RISE["mean_2016_2025"][k]] for k in ("fire", "shifting", "logging", "permanent", "other")],
                  losers=[[r["name"], round(r["net_kha_per_yr_2015_2025"] / 1000, 2)] for r in FAO["top_net_losers_2015_2025"][:10]],
                  gainers=[[r["name"], round(r["net_kha_per_yr_2015_2025"] / 1000, 2)] for r in FAO["top_net_gainers_2015_2025"][:10]],
                  sat_top=[[k, v["loss_2001_2025_mha"], round(100 * v["loss_2001_2025_mha"] / v["tree_cover_2000_mha"], 1)]

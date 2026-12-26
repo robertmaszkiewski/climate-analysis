@@ -74,6 +74,10 @@ flows.round(3).to_csv(OUT / "fra_gross_flows_reported.csv", index=False)
 # ---- countries -------------------------------------------------------------
 defo = iv.pivot(index="iso3", columns="year", values="1d_deforestation")
 expa = iv.pivot(index="iso3", columns="year", values="1d_expansion")
+# the totals above mix different sets of countries; this one keeps the countries that report deforestation for every period
+every = defo.notna().all(axis=1)
+same = dict(countries=int(every.sum()), share_of_world_forest_2025_pct=round(100 * float(area.loc[every[every].index, 2025].sum() / area[2025].sum()), 1),
+            deforestation_mha_per_yr=(defo[every].sum() / 1000).round(2).to_dict())
 c = meta.join(pd.DataFrame({
     "area_1990_kha": area[1990], "area_2015_kha": area[2015], "area_2025_kha": area[2025],
     "net_kha_per_yr_2015_2025": (area[2025] - area[2015]) / 10,
@@ -104,6 +108,7 @@ findings = dict(
     natural_planted_panel_countries=int(both.sum()),
     regions=reg.round(2).to_dict("index"),
     gross_flows_reported=flows.round(2).to_dict("records"),
+    deforestation_same_countries=same,
     carbon_panel_countries=int(panel.sum()),
     carbon_panel_share_of_forest_2025_pct=round(100 * area.loc[panel, 2025].sum() / area[2025].sum(), 1),
     carbon=carbon.round(2).to_dict("index"),
@@ -120,6 +125,7 @@ print("\n--- regions ---")
 print(reg[["area_1990_mha", "area_2025_mha", "pct_change_1990_2025", "net_mha_per_yr_1990-2000",
            "net_mha_per_yr_2015-2025"]].round(2))
 print("\n--- gross flows as reported (incomplete: see coverage) ---"); print(flows.round(2).to_string(index=False))
+print("\n--- deforestation, same countries in every period ---"); print(same)
 print(f"\n--- carbon in living forest biomass, {int(panel.sum())} countries reporting every year "
       f"({findings['carbon_panel_share_of_forest_2025_pct']}% of world forest) ---"); print(carbon.round(2))
 print("\n--- top net losers 2015-2025 (1000 ha/yr) ---"); print(top("net_kha_per_yr_2015_2025", 12, True).round(1).to_string())

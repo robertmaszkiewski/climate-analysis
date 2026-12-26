@@ -7,7 +7,7 @@ A two-part data study built from raw public files. No conclusion is assumed: eve
 | | Page | What it covers |
 |---|---|---|
 | **Part one** | [rmportfolio.co.uk/case-studies/climate.html](https://rmportfolio.co.uk/case-studies/climate.html) | How fast the surface warms, whether records from different teams agree, 194 countries and territories one by one, and the Sun, CO₂ and El Niño put through the same tests |
-| **Part two** | [rmportfolio.co.uk/case-studies/climate-forests-carbon.html](https://rmportfolio.co.uk/case-studies/climate-forests-carbon.html) | Where emitted carbon goes, what logging and planting do to CO₂ and local temperature, ice, sea level, and what net zero has delivered. Ten hypotheses, 35 charts. Details: [research/README.md](research/README.md) |
+| **Part two** | [rmportfolio.co.uk/case-studies/climate-forests-carbon.html](https://rmportfolio.co.uk/case-studies/climate-forests-carbon.html) | Where emitted carbon goes, what logging and planting do to CO₂ and local temperature, ice, sea level, and what net zero has delivered. Ten hypotheses, 36 charts. Details: [research/README.md](research/README.md) |
 
 Both pages are bilingual (EN/PL). Both parts are also Kaggle notebooks ([part one](https://www.kaggle.com/code/robertmaszkiewski/climate-7-claims-vs-raw-temperature-records), [part two](https://www.kaggle.com/code/robertmaszkiewski/climate-ii-10-claims-on-forests-ice-and-net-zero)) that download every file from its publisher and run from start to finish. The notebook for part two holds the main charts; the page has all 35.
 
@@ -122,7 +122,7 @@ Dwuczęściowe badanie danych zbudowane z surowych plików publicznych. Żaden w
 | | Strona | Co obejmuje |
 |---|---|---|
 | **Część pierwsza** | [rmportfolio.co.uk/case-studies/climate.html](https://rmportfolio.co.uk/case-studies/climate.html) | Jak szybko ociepla się powierzchnia, czy zapisy różnych zespołów są zgodne, 194 kraje i terytoria jeden po drugim oraz Słońce, CO₂ i El Niño sprawdzone tymi samymi testami |
-| **Część druga** | [rmportfolio.co.uk/case-studies/climate-forests-carbon.html](https://rmportfolio.co.uk/case-studies/climate-forests-carbon.html) | Dokąd trafia emitowany węgiel, co wycinka i sadzenie robią z CO₂ i lokalną temperaturą, lód, poziom mórz i co dało net zero. Dziesięć hipotez, 35 wykresów. Szczegóły: [research/README.md](research/README.md#wersja-polska) |
+| **Część druga** | [rmportfolio.co.uk/case-studies/climate-forests-carbon.html](https://rmportfolio.co.uk/case-studies/climate-forests-carbon.html) | Dokąd trafia emitowany węgiel, co wycinka i sadzenie robią z CO₂ i lokalną temperaturą, lód, poziom mórz i co dało net zero. Dziesięć hipotez, 36 wykresów. Szczegóły: [research/README.md](research/README.md#wersja-polska) |
 
 Obie strony są dwujęzyczne (EN/PL). Obie części są też notebookami na Kaggle ([część pierwsza](https://www.kaggle.com/code/robertmaszkiewski/climate-7-claims-vs-raw-temperature-records), [część druga](https://www.kaggle.com/code/robertmaszkiewski/climate-ii-10-claims-on-forests-ice-and-net-zero)), które pobierają każdy plik od wydawcy i uruchamiają się od początku do końca. Notebook części drugiej zawiera najważniejsze wykresy; strona ma wszystkie 35.
 
